@@ -191,7 +191,9 @@ class Store:
         return self.db.execute("SELECT * FROM cards WHERE updated_at >= ?", (iso(since),)).fetchall()
 
     def pending_cards(self) -> list[sqlite3.Row]:
-        return self.db.execute("SELECT * FROM cards WHERE ai_status != 'done' ORDER BY updated_at DESC").fetchall()
+        return self.db.execute(
+            "SELECT * FROM cards WHERE ai_status IN ('pending', 'failed') ORDER BY updated_at DESC"
+        ).fetchall()
 
     def save_summary(self, card_id: str, summary: dict | None, status: str, error: str = "") -> None:
         self.db.execute(

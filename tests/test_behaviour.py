@@ -248,3 +248,48 @@ def test_old_publications_outside_the_window_are_skipped(cfg, sources, fake_ai):
     )
     run(cfg)
     assert read_issue(cfg)["cards"] == [] and read_issue(cfg)["excluded"]["stale"] == 1
+
+
+def test_busy_day_keeps_page_short_and_spends_quota_on_top_topics(cfg, sources, fake_ai):
+    cfg.raw["issue"]["max_cards"] = 2
+    cfg.ai.max_cards_per_run = 2
+    big = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/ButcherHero_HooknChew/comments/kk1111/x/",
+        title="Boss Tower floor 14 wall",
+        text="Is it the build or the levels?",
+        num_comments=40,
+    )
+    replies = [
+        make_item(
+            "reddit",
+            "comment",
+            f"https://www.reddit.com/r/ButcherHero_HooknChew/comments/kk1111/x/c{n}/",
+            text=f"reply {n}: levels matter more",
+            thread_url=big.url,
+            days_ago=0,
+        )
+        for n in range(5)
+    ]
+    small = [
+        make_item(
+            "youtube",
+            "video",
+            f"https://www.youtube.com/watch?v=small{n:06d}",
+            title=t,
+            author=f"ch{n}",
+        )
+        for n, t in enumerate(
+            ["Butcher Hero blacksmith tips", "Butcher Hero golem farming route", "Butcher Hero promo codes december"]
+        )
+    ]
+    sources.set("reddit", [big, *replies])
+    sources.set("youtube", small)
+    result = run(cfg)
+    issue = read_issue(cfg)
+    assert result["ai"]["ok"] is True and result["ai"]["done"] == 2
+    assert len(issue["cards"]) == 2 and len(issue["more"]) == 2
+    assert issue["cards"][0]["items"][0]["url"] == big.url  # the busiest topic leads and has a summary
+    assert issue["cards"][0]["ai_status"] == "done"
+    assert "ИИ недоступен" not in (cfg.site_dir / "index.html").read_text("utf-8")

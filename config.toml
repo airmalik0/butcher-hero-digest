@@ -52,7 +52,7 @@ mirror_min_new_share = 0.25
 
 [sources.reddit]
 enabled = true
-queries = ["\"butcher hero\"", "\"hook'n'chew\"", "\"butcher hero\" boss tower", "\"butcher hero\" gems"]
+queries = ["\"butcher hero\"", "\"hook n chew\"", "\"butcher hero\" boss tower"]
 subreddits = ["ButcherHero_HooknChew", "ButcherHero", "Butcher_hero_ViRoMax", "DevourIdleRPG"]
 max_items = 100
 
@@ -75,7 +75,10 @@ app_id = 4744010
 enabled = true
 queries = ["\"butcher hero\" -is:retweet", "\"hook'n'chew\" -is:retweet"]
 
+[issue]
+max_cards = 30              # full cards on the page; the rest of the day's topics go to a compact list
+
 [ai]
-max_cards_per_run = 30
+max_cards_per_run = 30      # summaries per run, spent on the highest-ranked topics first
 min_interval_seconds = 4.5
 max_input_chars = 6000

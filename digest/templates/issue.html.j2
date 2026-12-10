@@ -78,4 +78,13 @@
   </details>
 </article>
 {% endfor %}
+{% if issue.more %}
+<section class="panel">
+  <h2>Ещё {{ issue.more|length }} {{ issue.more|length|plural("тема", "темы", "тем") }} дня, коротко</h2>
+  <ul style="margin:0;padding-left:18px">{% for m in issue.more %}
+    <li style="margin:0 0 6px"><a href="{{ m.url|safe_url }}">{{ m.headline|truncate(100) }}</a>
+    <span class="refline">· {{ m.type }} · {{ m.platforms|join(", ") }}{% if m.date %} · {{ m.date }}{% endif %}{% if m.count > 1 %} · {{ m.count }} {{ m.count|plural("публикация", "публикации", "публикаций") }}{% endif %}</span></li>
+  {%- endfor %}</ul>
+</section>
+{% endif %}
 {% endblock %}

@@ -35,6 +35,25 @@ KIND_LABEL = {
 }
 
 
+def score_items(items: list[Item]) -> float:
+    """How much a topic deserves a place on the page: reach across platforms, new messages, discussion size."""
+    platforms = {i.platform for i in items}
+    comments = sum(1 for i in items if i.kind == "comment")
+    substantial = sum(1 for i in items if i.kind in ("video", "article", "review") and not i.only_title)
+    reddit_comments = max((int(i.extra.get("num_comments") or 0) for i in items), default=0)
+    views = max((int(i.extra.get("views") or 0) for i in items), default=0)
+    replies = max((int(i.extra.get("replies") or 0) for i in items), default=0)
+    return (
+        3 * (len(platforms) - 1)
+        + min(comments, 12) * 0.75
+        + 2 * substantial
+        + min(reddit_comments, 20) / 4
+        + min(replies, 20) / 4
+        + (2 if views >= 10_000 else 1 if views >= 1_000 else 0)
+        + (1.5 if any(i.is_thread_update for i in items) else 0)
+    )
+
+
 def day_bounds(now: datetime) -> tuple[str, str, str]:
     day = now.astimezone(UTC).date()
     start = datetime(day.year, day.month, day.day, tzinfo=UTC)
@@ -102,6 +121,7 @@ def card_view(row, store: Store, day_start: str) -> dict:
         "new_items": sum(1 for v in views if v["new_today"]),
         "thread_updates": sum(1 for v in views if v["is_thread_update"] and v["new_today"]),
         "reacts_to": next((v["reacts_to"] for v in views if v["reacts_to"]), None),
+        "score": round(score_items(items), 2),
     }
     if not card["added_by_author"]:
         added = next((v["added_by_author"] for v in views if v["added_by_author"]), [])
@@ -127,7 +147,21 @@ def build_issue(cfg: Config, store: Store, now: datetime) -> dict:
         for status, count in store.status_counts(r["run_id"]).items():
             excluded[status] = excluded.get(status, 0) + count
     cards = [card_view(row, store, start) for row in store.cards_updated_between(start, end)]
-    cards.sort(key=lambda c: (c["is_update"], -(c["new_items"]), c["headline"]))
+    cards.sort(key=lambda c: (c["summary"] is None and c["ai_status"] == "skipped", -c["score"], c["headline"]))
+    limit = int(cfg.raw.get("issue", {}).get("max_cards", 30))
+    more = [
+        {
+            "card_id": c["card_id"],
+            "headline": c["headline"],
+            "url": c["items"][0]["url"] if c["items"] else "",
+            "platforms": c["platforms"],
+            "date": c["last_date"],
+            "count": len(c["items"]),
+            "type": c["type"],
+        }
+        for c in cards[limit:]
+    ]
+    cards = cards[:limit]
     failed = [{"name": k, **v} for k, v in sources.items() if not v.get("ok")]
     issue = {
         "date": date,
@@ -139,6 +173,7 @@ def build_issue(cfg: Config, store: Store, now: datetime) -> dict:
         "all_checked": bool(sources) and not failed,
         "ai": ai,
         "cards": cards,
+        "more": more,
         "no_news": bool(sources) and not failed and not cards,
         "excluded": {k: v for k, v in excluded.items() if k != "kept"},
     }

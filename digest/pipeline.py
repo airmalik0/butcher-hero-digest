@@ -11,7 +11,7 @@ from .cluster import Clusterer
 from .config import Config
 from .fetcher import Fetcher
 from .filters import Classifier, near_duplicate
-from .issue import build_issue
+from .issue import build_issue, score_items
 from .models import SourceResult
 from .sources import SourceContext, all_sources
 from .store import Store, iso
@@ -122,14 +122,18 @@ def summarize(cfg: Config, store: Store, record: bool) -> dict:
         "failed": 0,
         "pending": 0,
     }
-    pending = store.pending_cards()
+    pending = [(row, store.card_items(row["card_id"])) for row in store.pending_cards()]
+    pending.sort(key=lambda p: -score_items(p[1]))  # the free quota goes to the topics that make the page
     budget = cfg.ai.max_cards_per_run
     stopped = ""
-    for row in pending:
-        if stopped or budget <= 0:
-            store.save_summary(row["card_id"], None, "pending", stopped or "лимит карточек на прогон")
+    for row, card_items in pending:
+        if stopped:
+            store.save_summary(row["card_id"], None, "pending", stopped)
             continue
-        items = select_for_ai(store.card_items(row["card_id"]))
+        if budget <= 0:
+            store.save_summary(row["card_id"], None, "skipped", "вне лимита пересказов на прогон")
+            continue
+        items = select_for_ai(card_items)
         if not items:
             continue
         budget -= 1
