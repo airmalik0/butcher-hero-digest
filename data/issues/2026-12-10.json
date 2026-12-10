@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:29:09+00:00",
- "runs": 5,
+ "generated_at": "2026-12-10T15:41:15+00:00",
+ "runs": 6,
  "mode": "live",
  "sources": {
   "reddit": {
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа 1 запросов (HTTP 400)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 3 (HTTP 503)",
    "backend": "pullpush",
-   "found": 441,
+   "found": 352,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 2, без даты отложено 16",
+   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 5, без даты отложено 20",
    "backend": "yt-dlp + rss",
-   "found": 2,
+   "found": 5,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -29,7 +29,7 @@
    "error": "",
    "note": "",
    "backend": "google+bing rss",
-   "found": 17,
+   "found": 16,
    "fresh_until": null,
    "title": "Игровые сайты и блоги",
    "checked_ok_earlier": true
@@ -73,9 +73,9 @@
    "name": "reddit",
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа 1 запросов (HTTP 400)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 3 (HTTP 503)",
    "backend": "pullpush",
-   "found": 441,
+   "found": 352,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -88,11 +88,11 @@
   "provider": "generativelanguage.googleapis.com",
   "model": "gemini-3.5-flash-lite",
   "mode": "live",
-  "ok": true,
-  "error": "",
+  "ok": false,
+  "error": "ключ ИИ отклонён (HTTP 400)",
   "done": 0,
-  "failed": 30,
-  "pending": 0
+  "failed": 0,
+  "pending": 33
  },
  "cards": [
   {
@@ -2858,6 +2858,147 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "b530af6deb63",
+   "headline": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+   "type": "ролик",
+   "summary": null,
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [],
+   "ai_status": "pending",
+   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-03",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=kY55yDlH1Dk",
+     "title": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo vou te ensinar a enfrentar ilhas mais fortes que você no butcher hero, esse é um tutorial bem completo que te ensina passo a passo.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "aa591ac3a95c",
+   "headline": "Butcher Hero: Hook'n'Chew RPG 🔴 LIVE | Gameplay & Secrets",
+   "type": "ролик",
+   "summary": null,
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [],
+   "ai_status": "pending",
+   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-05",
+   "last_date": "2026-12-05",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "J.L- Game Videos",
+     "date": "2026-12-05",
+     "url": "https://www.youtube.com/watch?v=tIJtYsZTBhc",
+     "title": "Butcher Hero: Hook'n'Chew RPG 🔴 LIVE | Gameplay & Secrets",
+     "excerpt": "This stream is created with #PRISMLiveStudio",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a1edbb61109a",
+   "headline": "САМЫЙ ЛУЧШИЙ ТОПОР В Butcher hero: Выживание RPG?!",
+   "type": "ролик",
+   "summary": null,
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [],
+   "ai_status": "pending",
+   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-08",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=dWyLqHi7cbM",
+     "title": "САМЫЙ ЛУЧШИЙ ТОПОР В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "aef6d8744f79",
    "headline": "Новое мифическое оружие Titan's Fury в Butcher Hero",
    "type": "ролик",
@@ -3208,184 +3349,42 @@
    "reacts_to": null,
    "score": 3.0,
    "added_by_author_raw": []
-  },
+  }
+ ],
+ "more": [
   {
    "card_id": "b86cbc67fece",
    "headline": "Гайд по убийству драконов, душам и аксессуарам в Butcher Hero",
-   "type": "ролик",
-   "summary": "В видеоролике показано, как побеждать драконов и других сложных боссов вроде гоблинов в Butcher Hero: Hook ‘n Chew RPG. Автор также разбирает эволюцию оружия, навыки, аксессуары и души разной редкости от необычных до мифических.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "В игре есть сложные боссы, включая драконов и гоблинов.",
-     "refs": []
-    },
-    {
-     "text": "В игре присутствует механика душ различной редкости: uncommon, rare, epic и mythic.",
-     "refs": []
-    }
-   ],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": "Автор видео подготовил подробный гайд по прохождению сложных боссов, эволюции снаряжения и использованию душ.",
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.youtube.com/watch?v=avwc6PbBabU",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-02",
-   "last_date": "2026-12-02",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Game Hydro",
-     "date": "2026-12-02",
-     "url": "https://www.youtube.com/watch?v=avwc6PbBabU",
-     "title": "Guide to Dragon Slaying, Souls, Evolution, and Accessories! || Butcher Hero: Hook ‘n Chew RPG",
-     "excerpt": "We show you how to kill dragons (and other tough bosses such as goblins), a guide to accessories, evolution of weapons, skills and souls (including uncommon, rare, epic, and mythic souls), and more in Butcher Hero: Hook ‘n Chew RPG!",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0
+   "date": "2026-12-02",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "1440bef51242",
    "headline": "Прохождение всей карты Butcher Hero за 15 минут",
-   "type": "ролик",
-   "summary": "Автор видео демонстрирует полное прохождение всей карты в Butcher Hero от первого до последнего боя под динамичный саундтрек. В конце он задает зрителям вопрос о том, каково их личное рекордное время полной зачистки.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "Автор полностью зачистил всю карту в Butcher Hero за 15 минут",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.youtube.com/watch?v=8s9yCY5L5Ac",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-07",
-   "last_date": "2026-12-07",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Simargl Svarozhich",
-     "date": "2026-12-07",
-     "url": "https://www.youtube.com/watch?v=8s9yCY5L5Ac",
-     "title": "I Cleared the Entire Map in 15 Minutes | Butcher Hero",
-     "excerpt": "Turn up the volume and enjoy the run 🎧 I’m clearing the whole map in Butcher Hero, from the first fight to the last enemy, with a fast-paced soundtrack to match.\n\nWhat’s your fastest full clear?",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0,
-   "added_by_author_raw": []
+   "date": "2026-12-07",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "7a23b54afa1e",
    "headline": "Гайд по фарму здоровья и регенерации в Butcher Hero",
-   "type": "ролик",
-   "summary": "Авторы видео показывают, как быстро увеличить здоровье в Butcher Hero. Также в ролике есть отдельный сегмент, посвященный усилению регенерации в ответ на вопрос зрителя.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "В видео показан способ быстрого увеличения здоровья в Butcher Hero",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Материал содержит сегмент об усилении регенерации в ответ на вопрос зрителя",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.youtube.com/watch?v=dg9K0HIq2Io",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-09",
-   "last_date": "2026-12-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Game Hydro",
-     "date": "2026-12-09",
-     "url": "https://www.youtube.com/watch?v=dg9K0HIq2Io",
-     "title": "ULTIMATE Health and Regen Farming Guide!! - Butcher Hero: Hook ‘n Chew RPG",
-     "excerpt": "We show you how we boosted our health so fast in Butcher Hero, with a segment about boosting regen too, in response to a viewer question!",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0,
-   "added_by_author_raw": []
-  }
- ],
- "more": [
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
   {
    "card_id": "bd5b80895e3f",
    "headline": "Топ-7 советов для новичков и опытных игроков в Butcher Hero",
@@ -4899,6 +4898,6 @@
   "duplicate": 1,
   "homonym": 4,
   "official": 16,
-  "stale": 236
+  "stale": 238
  }
 }
