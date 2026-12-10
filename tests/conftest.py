@@ -112,8 +112,16 @@ class FakeAI:
             return httpx.Response(
                 429, json={"error": {"status": "RESOURCE_EXHAUSTED", "message": "Quota exceeded"}}, request=request
             )
-        if self.mode == "badkey":
-            return httpx.Response(401, json={"error": {"message": "API key not valid"}}, request=request)
+        if self.mode == "badkey":  # what Gemini actually answers to a wrong key
+            body = {
+                "error": {
+                    "code": 400,
+                    "message": "API key not valid. Please pass a valid API key.",
+                    "status": "INVALID_ARGUMENT",
+                    "details": [{"reason": "API_KEY_INVALID"}],
+                }
+            }
+            return httpx.Response(400, json=body, request=request)
         prompt = json["messages"][1]["content"]
         first_title = next(
             (line[len("Заголовок: ") :] for line in prompt.splitlines() if line.startswith("Заголовок: ")), "тема"

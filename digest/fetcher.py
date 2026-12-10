@@ -59,10 +59,29 @@ def embedded_ipv4(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> ipaddres
     return None
 
 
+IPV4_COMPATIBLE = ipaddress.ip_network("::/8")
+
+
+def _blocked(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
+    return (
+        not ip.is_global
+        or ip.is_private
+        or ip.is_loopback
+        or ip.is_link_local
+        or ip.is_reserved
+        or ip.is_multicast
+        or ip.is_unspecified
+    )
+
+
 def is_public_ip(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
     """Allowlist: only globally routable addresses, including any IPv4 embedded in an IPv6 address."""
+    if ip.version == 6 and ip in IPV4_COMPATIBLE:
+        return False  # ::/8 holds IPv4-compatible (::7f00:1) and other legacy forms: never fetch from it
+    if _blocked(ip):
+        return False
     inner = embedded_ipv4(ip)
-    return ip.is_global and not ip.is_multicast and (inner is None or (inner.is_global and not inner.is_multicast))
+    return inner is None or not _blocked(inner)
 
 
 def check_public_url(url: str) -> httpx.URL:

@@ -22,6 +22,7 @@ from digest.textutil import safe_url
         "http://[::1]/",
         "http://[::ffff:127.0.0.1]/",
         "http://[64:ff9b::7f00:1]/",
+        "http://[::7f00:1]/",
         "http://[::ffff:169.254.169.254]/",
         "http://100.64.0.1/",
         "file:///etc/passwd",
@@ -34,7 +35,9 @@ def test_untrusted_fetch_rejects_internal_and_non_http_urls(url):
         check_public_url(url)
 
 
-@pytest.mark.parametrize("addr", ["::ffff:127.0.0.1", "64:ff9b::7f00:1", "2002:7f00:1::1", "::ffff:10.0.0.1"])
+@pytest.mark.parametrize(
+    "addr", ["::ffff:127.0.0.1", "64:ff9b::7f00:1", "2002:7f00:1::1", "::ffff:10.0.0.1", "::7f00:1"]
+)
 def test_ipv6_wrapped_private_ipv4_is_rejected(monkeypatch, addr):
     monkeypatch.setattr(fetcher_mod, "resolve_host", lambda host, port: [addr])
     with pytest.raises(FetchError, match="non-public"):

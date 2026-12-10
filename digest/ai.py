@@ -20,6 +20,7 @@ class AIBadAnswer(Exception):
     """The model answered, but not with usable JSON. Only this card is affected."""
 
 
+KEY_MARKERS = ("api key not valid", "api_key_invalid", "invalid api key", "invalid_api_key", "unauthorized")
 QUOTA_MARKERS = ("resource_exhausted", "quota", "rate limit", "rate_limit", "exceeded", "insufficient")
 
 
@@ -64,7 +65,7 @@ class AIClient:
             raise AIUnavailable(f"провайдер ИИ недоступен: {type(exc).__name__}") from exc
         if r.status_code == 429 or (r.status_code >= 400 and any(m in r.text.lower() for m in QUOTA_MARKERS)):
             raise AIUnavailable(f"квота ИИ исчерпана (HTTP {r.status_code})")
-        if r.status_code in (401, 403):
+        if r.status_code in (401, 403) or (r.status_code == 400 and any(m in r.text.lower() for m in KEY_MARKERS)):
             raise AIUnavailable(f"ключ ИИ отклонён (HTTP {r.status_code})")
         if r.status_code >= 500:
             raise AIUnavailable(f"провайдер ИИ вернул HTTP {r.status_code}")
