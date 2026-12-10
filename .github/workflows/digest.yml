@@ -24,6 +24,8 @@ jobs:
       contents: write   # commit the archive in data/
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false   # no token in .git/config while third-party packages and data are processed
 
       - uses: actions/setup-python@v5
         with:
@@ -47,16 +49,23 @@ jobs:
         run: python -m digest run
 
       - name: Commit the archive
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          # hooks and fsmonitor off: the collection step above ran code over third-party data in this checkout
+          # hooks and fsmonitor off: the collection step above ran code over third-party data in this checkout;
+          # the token goes only into this step's git calls as a header, never into a URL or .git/config
           g() { git -c core.hooksPath=/dev/null -c core.fsmonitor=false "$@"; }
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')"
+          ga() { g -c "http.https://github.com/.extraheader=${auth}" "$@"; }
           g config user.name "digest-bot"
           g config user.email "digest-bot@users.noreply.github.com"
           g add data
-          if g diff --cached --quiet; then echo "nothing new"; exit 0; fi
-          g commit -m "Digest $(date -u +%F)"
-          g pull --rebase --autostash
-          g push
+          if g diff --cached --quiet; then echo "nothing new"; else
+            g commit -m "Digest $(date -u +%F)"
+            ga pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            ga push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+          git config --get-regexp 'http.*extraheader' || echo "no extraheader in git config"
 
       - uses: actions/upload-pages-artifact@v3
         with:
