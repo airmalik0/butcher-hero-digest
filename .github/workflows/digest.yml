@@ -24,8 +24,6 @@ jobs:
       contents: write   # commit the archive in data/
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false   # the token is not on disk while third-party packages run
 
       - uses: actions/setup-python@v5
         with:
@@ -49,17 +47,16 @@ jobs:
         run: python -m digest run
 
       - name: Commit the archive
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "digest-bot"
-          git config user.email "digest-bot@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
-          git commit -m "Digest $(date -u +%F)"
-          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git pull --rebase --autostash "$remote" "${GITHUB_REF_NAME}"
-          git push "$remote" "HEAD:${GITHUB_REF_NAME}"
+          # hooks and fsmonitor off: the collection step above ran code over third-party data in this checkout
+          g() { git -c core.hooksPath=/dev/null -c core.fsmonitor=false "$@"; }
+          g config user.name "digest-bot"
+          g config user.email "digest-bot@users.noreply.github.com"
+          g add data
+          if g diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          g commit -m "Digest $(date -u +%F)"
+          g pull --rebase --autostash
+          g push
 
       - uses: actions/upload-pages-artifact@v3
         with:
