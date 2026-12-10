@@ -1,35 +1,40 @@
-PY ?= $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || echo python3)
+PY := .venv/bin/python
 PORT ?= 8000
 
-.PHONY: install run record demo demo-build serve render test lint docker
+.PHONY: install run record demo demo-build serve render summarize test lint docker
 
-install:            ## create .venv and install dependencies
-	python3.12 -m venv .venv || python3 -m venv .venv
-	.venv/bin/pip install -q -e '.[dev]'
+$(PY):              # virtualenv on Python 3.12+ (no 3.12 on the machine -> use `docker compose up`)
+	python3.12 -m venv .venv 2>/dev/null || python3 -m venv .venv
+	@$(PY) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 12) else "Python 3.12+ is required: install it or run docker compose up")' || { rm -rf .venv; exit 1; }
+	$(PY) -m pip install -q -e '.[dev]'
 
-run:                ## live run: collect today's publications, summarize, rebuild data/ and site/
+install: $(PY)      ## create .venv and install dependencies
+
+run: $(PY)          ## live run: collect today's publications, summarize, rebuild data/ and site/
 	$(PY) -m digest run
 
-record:             ## live run that also saves every source and AI answer to fixtures/ (refreshes the demo data)
+record: $(PY)       ## live run that also saves every source and AI answer to fixtures/ (refreshes the demo data)
 	$(PY) -m digest record
 
-demo:               ## no keys, no network: replay saved answers into ./demo and serve http://localhost:$(PORT)
-	@[ -x .venv/bin/python ] || $(MAKE) install
+summarize: $(PY)    ## only the AI step for cards left pending (quota ran out, provider was down)
+	$(PY) -m digest summarize
+
+demo: $(PY)         ## no keys, no network: replay saved answers into ./demo and serve http://localhost:$(PORT)
 	$(PY) -m digest demo --port $(PORT)
 
-demo-build:         ## build the demo site without serving it
+demo-build: $(PY)   ## build the demo site without serving it
 	$(PY) -m digest demo --no-serve
 
-render:             ## rebuild site/ from data/issues
+render: $(PY)       ## rebuild site/ from data/issues
 	$(PY) -m digest render
 
-serve:              ## serve site/
+serve: $(PY)        ## serve site/
 	$(PY) -m digest serve --port $(PORT)
 
-test:
+test: $(PY)
 	$(PY) -m pytest -q
 
-lint:
+lint: $(PY)
 	$(PY) -m ruff check .
 	$(PY) -m ruff format --check .
 
