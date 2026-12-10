@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:14:57+00:00",
- "runs": 3,
+ "generated_at": "2026-12-10T15:22:04+00:00",
+ "runs": 4,
  "mode": "live",
  "sources": {
   "reddit": {
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "",
-   "backend": "yt-dlp",
-   "found": 0,
+   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 8, без даты отложено 17",
+   "backend": "yt-dlp + rss",
+   "found": 8,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -90,7 +90,7 @@
   "mode": "live",
   "ok": true,
   "error": "",
-  "done": 3,
+  "done": 8,
   "failed": 0,
   "pending": 0
  },
@@ -1349,6 +1349,93 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "e31c7c7b6882",
+   "headline": "Гайды по поиску секретных сундуков в Butcher Hero",
+   "type": "гайд",
+   "summary": "Авторы видеоматериалов публикуют подробные руководства по поиску секретных сундуков. Первый материал охватывает начальные сундуки на островах с первого по седьмой и десятый. Второй гайд расширяет список до 27 сундуков, включая локации с первого по десятый острова и арены Башни Боссов.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео показано расположение первых 12 секретных сундуков на островах 1, 2, 3, 4, 5, 6, 7 и 10.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Во втором гайде продемонстрировано нахождение 27 сундуков на островах с первого по десятый (Meadowlands, Dusty Gulch, Crystal Tundra, Desert Mines, Sun Isles, Candyland, Pirate Shores, Shroomvale, Ember Isles, Abandoned Polar Outpost).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Второй гайд также включает сундуки в Башне Боссов на уровнях Primal Lava Crab, Slime King, Vikings и Demonic Berserker, а также в аренах Atlantic Arena и Valhalla Arena.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-01",
+   "last_date": "2026-12-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-01",
+     "url": "https://www.youtube.com/watch?v=IfGc6-kU59A",
+     "title": "First 12 Secret Chests Guide! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how to get the first 12 treasure chests in islands 1, 2, 3, 4, 5, 6, 7, and 10 in Butcher Hero: Hook ‘n Chew RPG!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=IrZHvXgAy2c",
+     "title": "First 27 Secret Chests Guide!! 🪎 - Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how to find the first 27 treasure chests in islands 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10, and in Boss Tower’s Atlantic Arena and Valhalla Arena in Butcher Hero: Hook ‘n Chew RPG! \n\nContains all chests from: Meadowlands, Dusty Gulch, Crystal Tundra, Desert Mines, Sun…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 6.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "72298e8506c1",
    "headline": "Гайды по Butcher Hero от Game Hydro с советами и стратегиями",
    "type": "гайд",
@@ -1440,67 +1527,6 @@
    "reacts_to": null,
    "score": 6.0,
    "added_by_author_raw": []
-  },
-  {
-   "card_id": "832dfef1eb09",
-   "headline": "Быстрый фарм големов в Butcher Hero",
-   "type": "ролик",
-   "summary": "В видео показан способ быстрого фарма 800 кристаллических големов за 40 минут в ежедневном ивенте. Автор предупреждает, что этот метод работает в версии 2.0.4, но уже неактуален для версии 2.1.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "Метод быстрого фарма 800 кристаллических големов за 40 минут работает в версии 2.0.4",
-     "refs": [
-      1
-     ]
-    },
-    {
-     "text": "Метод фарма големов не работает в версии 2.1",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": "Показан способ быстрого фарма големов в ежедневном ивенте и указано ограничение по версиям игры",
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
-   "platforms": [
-    "YouTube"
-   ],
-   "first_date": "2026-10-06",
-   "last_date": "2026-10-06",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Simargl Svarozhich",
-     "date": "2026-10-06",
-     "url": "https://www.youtube.com/watch?v=8SlnTxgu4l0",
-     "title": "Butcher Hero 800 Golems in 40 minutes",
-     "excerpt": "⚠️ Notice: this method works in version 2.0.4, but no longer works in version 2.1.\n\nHow to quickly farm Crystal Golems in the daily event.",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 4.0
   },
   {
    "card_id": "c2f69b9c7777",
@@ -2327,6 +2353,67 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "832dfef1eb09",
+   "headline": "Быстрый фарм големов в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показан способ быстрого фарма 800 кристаллических големов за 40 минут в ежедневном ивенте. Автор предупреждает, что этот метод работает в версии 2.0.4, но уже неактуален для версии 2.1.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Метод быстрого фарма 800 кристаллических големов за 40 минут работает в версии 2.0.4",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Метод фарма големов не работает в версии 2.1",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Показан способ быстрого фарма големов в ежедневном ивенте и указано ограничение по версиям игры",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-10-06",
+   "last_date": "2026-10-06",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Simargl Svarozhich",
+     "date": "2026-10-06",
+     "url": "https://www.youtube.com/watch?v=8SlnTxgu4l0",
+     "title": "Butcher Hero 800 Golems in 40 minutes",
+     "excerpt": "⚠️ Notice: this method works in version 2.0.4, but no longer works in version 2.1.\n\nHow to quickly farm Crystal Golems in the daily event.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0
+  },
+  {
    "card_id": "be20c1a31e39",
    "headline": "Ваншот боссов с броней Cogsmith Plate в Butcher Hero",
    "type": "ролик",
@@ -2381,61 +2468,6 @@
      "url": "https://www.youtube.com/watch?v=GJtz1_C_IBE",
      "title": "One-Shot Bosses! Insane Damage with Cogsmith Plate | Butcher Hero",
      "excerpt": "Stack your blocks, unleash massive damage, and take down bosses in a single hit! Here’s how to use the Cogsmith Plate from island 16, choose your hammer, and hit for trillions of damage. Works in the Boss Tower too!",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 4.0
-  },
-  {
-   "card_id": "e31c7c7b6882",
-   "headline": "Гид по поиску первых 12 секретных сундуков в Butcher Hero",
-   "type": "ролик",
-   "summary": "В видео показано, как получить первые 12 сокровищ в мирах с первого по седьмой и на десятом острове. Автор демонстрирует расположение секретных сундуков на локациях.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "В видео демонстрируются первые 12 сундуков на островах 1, 2, 3, 4, 5, 6, 7 и 10.",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": "Автор подготовил видеоинструкцию по сбору секретных сундуков на конкретных островах игры.",
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
-   "platforms": [
-    "YouTube"
-   ],
-   "first_date": "2026-12-01",
-   "last_date": "2026-12-01",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Game Hydro",
-     "date": "2026-12-01",
-     "url": "https://www.youtube.com/watch?v=IfGc6-kU59A",
-     "title": "First 12 Secret Chests Guide! || Butcher Hero: Hook ‘n Chew RPG",
-     "excerpt": "We show you how to get the first 12 treasure chests in islands 1, 2, 3, 4, 5, 6, 7, and 10 in Butcher Hero: Hook ‘n Chew RPG!",
      "only_title": false,
      "is_thread_update": false,
      "new_today": true,
@@ -2826,6 +2858,289 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "aef6d8744f79",
+   "headline": "Новое мифическое оружие Titan's Fury в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео рассматривает характеристики и способности нового мифического оружия Titan's Fury. Оружие дает бонус к урону в Башне Боссов и защитные эффекты при получении ярости.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Titan's Fury — это мифическое оружие типа Cutting с уроном 17.1M и перезарядкой атаки 1.3 секунды.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Способность Titan's Legacy дает 10 000 опыта при получении Rage, а заполнение шкалы прогресса дает +2% Inherits.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Способность Tower Breaker наносит 500% урона в Boss Tower.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Способность Fury Guard при повышении уровня Rage блокирует следующий входящий удар и восстанавливает 70% от максимального здоровья.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Обзор характеристик и способностей нового мифического оружия Titan's Fury.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-18",
+   "last_date": "2026-11-18",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "J.L- Game Videos",
+     "date": "2026-11-18",
+     "url": "https://www.youtube.com/watch?v=SHTMyNTRkP4",
+     "title": "Butcher Hero: Hook'n'Chew RPG | NEW MYTHIC WEAPON: TITAN'S FURY! 500% BOSS TOWER DAMAGE! ⚔️🔥",
+     "excerpt": "⚔️ NEW MYTHIC WEAPON: TITAN'S FURY!\n\nLet's take a closer look at Titan's Fury and its powerful abilities!\n\n🔥 1. TITAN'S LEGACY\n\n- When you gain Rage, the weapon gains 10,000 EXP.\n- Fill the progress bar to gain +2% Inherits.\n\n💥 2. TOWER BREAKER\n\n- Deals 500% damage in the Boss…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "6166c865e80b",
+   "headline": "Гайд по быстрому фарму в Butcher Hero: Hook 'n Chew RPG",
+   "type": "ролик",
+   "summary": "В видеоролике представлен подробный разбор способов максимально быстрого фарма ресурсов. Автор рассказывает, как получить больше улучшений для ускорения общего прогресса в игре.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор канала Game Hydro подготовил гайд по быстрому фарму для ускорения прогресса в игре.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-03",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=TCyT7unvWT0",
+     "title": "Daily Farming Guide!! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We give you the low down on how to farm as fast as possible for as many upgrades as possible for faster progression in Butcher Hero: Hook ‘n Chew RPG!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "415c88262993",
+   "headline": "Разбор лучших внутриигровых покупок в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео рассматривает все доступные внутриигровые покупки в Butcher Hero: Hook 'n Chew RPG. Материал призван помочь игрокам с разным бюджетом — от крупных до умеренных трат — сделать наиболее разумный выбор.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero: Hook 'n Chew RPG есть различные внутриигровые покупки.",
+     "refs": []
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Покупки можно разделить по степени выгодности для игроков с разным бюджетом.",
+     "refs": []
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор анализирует внутриигровые покупки с точки зрения эффективности для разных типов игроков.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-03",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=aNjMWC1LRbM",
+     "title": "What are the best in-app purchases?? | Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We go over all of the in-app purchases to help you make the smartest choices whether you’re a whale, a small spender, or somewhere in between in Butcher Hero: Hook ‘n Chew RPG!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "367a5493be8f",
+   "headline": "Гайд по фарму сложных островов в Butcher Hero",
+   "type": "гайд",
+   "summary": "В видео показано, как фармить ресурсы на сложных островах в Butcher Hero: Hook ‘n Chew RPG. Это позволяет продвигаться по игре гораздо быстрее обычного.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero: Hook ‘n Chew RPG есть механика фарма ресурсов на сложных островах для ускоренного прогресса",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-03",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=jnLfdabB4Ek",
+     "title": "HARD Island Farming Guide!! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how to farm difficult and hard islands for resources in order to progress much faster than usual in Butcher Hero: Hook ‘n Chew RPG!￼",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "829a3f83a16d",
+   "headline": "Гайд по получению и прокачке сета Mushroommancer",
+   "type": "ролик",
+   "summary": "В видео подробно рассказывается, как получить головной убор и щит Mushroommancer в Butcher Hero. Автор объясняет, как максимизировать здоровье и регенерацию от этих предметов.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Инструкция по максимизации здоровья и регенерации от предметов Mushroommancer Cap and Shield.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-08",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=hZuJ8UmOuHY",
+     "title": "Mushroommancer Cap and Shield Guide! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We tell you how to get the Mushroommancer Cap and Shield, how to maximize the amount of health and regen that you get from them, and more in Butcher Hero!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
    "card_id": "a2c28e8b8ce7",
    "headline": "Новые обсуждения обновления Butcher Hero в сообществе",
    "type": "обсуждение",
@@ -3068,471 +3383,64 @@
    "reacts_to": null,
    "score": 3.0,
    "added_by_author_raw": []
-  },
+  }
+ ],
+ "more": [
   {
    "card_id": "bd5b80895e3f",
    "headline": "Топ-7 советов для новичков и опытных игроков в Butcher Hero",
-   "type": "ролик",
-   "summary": "В видео представлены семь главных рекомендаций для новичков и игроков среднего уровня. Авторы рассказывают об эффективном гринде, вторичных характеристиках редкой экипировки и способах победы над сложными боссами.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": "Автор ролика поделился советами для быстрого и эффективного грінда, подбора статов экипировки и прохождения боссов.",
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.youtube.com/watch?v=6siZRHQZLsA",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-09",
-   "last_date": "2026-12-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Game Hydro",
-     "date": "2026-12-09",
-     "url": "https://www.youtube.com/watch?v=6siZRHQZLsA",
-     "title": "Top 7 BEST Tips for Beginners and Intermediate Players!! // Butcher Hero: Hook ‘n Chew RPG",
-     "excerpt": "We share the 7 BEST tips for beginners and intermediate players for fast efficient grinding, rare equipment secondary stats, easy ways to defeat tough bosses, and a whole lot more in Butcher Hero!",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "4e96bebfa6b5",
    "headline": "Ролик о взломе Butcher Hero на бесконечные гемы и режим бога",
-   "type": "ролик",
-   "summary": "В видео автор тестирует модифицированную версию Butcher Hero для iOS и Android. Демонстрируется способ получения бесконечных гемов и режима бога для быстрого прохождения сюжетной части без ожидания.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "В видео тестируется мод-APK и взлом Butcher Hero для iOS и Android с функциями бесконечных гемов и режима бога",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "opinions": [
-    {
-     "text": "Автор отмечает, что игроки часто устают от нехватки гемов прямо перед началом игры",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "bugs": [],
-   "added_by_author": "Инструкция и обзор стороннего мода на бесконечные ресурсы и режим бога.",
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.youtube.com/watch?v=F7BnidLLK44",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-09",
-   "last_date": "2026-12-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Patrulla81commx",
-     "date": "2026-12-09",
-     "url": "https://www.youtube.com/watch?v=F7BnidLLK44",
-     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
-     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "bdf694389352",
    "headline": "Как выбраться, если застрял за сундуком",
-   "type": "гайд",
-   "summary": "Игроки делятся решением проблемы для тех, кто застрял за сундуком в игре. Чтобы выбраться, нужно зайти в настройки и нажать кнопку 'desatascar' или 'unstuck'.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [
-    {
-     "text": "Игрок застрял за сундуком и не понимает, как туда попал.",
-     "refs": [
-      3
-     ]
-    }
-   ],
-   "added_by_author": null,
-   "key_refs": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexscay/",
    "platforms": [
     "r/ButcherHero_HooknChew"
    ],
-   "first_date": "2026-10-09",
-   "last_date": "2026-10-10",
-   "items": [
-    {
-     "n": 1,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "United-Skirt-3315",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexscay/",
-     "title": "",
-     "excerpt": "Ajustes(símbolo de engrane esquina superior izquierda) y le das desatascar",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 2,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "United-Skirt-3315",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexsiu2/",
-     "title": "",
-     "excerpt": "En ajustes y le das desatascar",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 3,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Tight_Revenue_9533",
-     "date": "2026-10-10",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/peymgoy/",
-     "title": "",
-     "excerpt": "ขึ้นไปยังไงงคับ",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 4,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Electrical_Weird_628",
-     "date": "2026-10-10",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pez4u6s/",
-     "title": "",
-     "excerpt": "Lol settings click unstuck",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 4,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0,
-   "added_by_author_raw": []
+   "date": "2026-10-10",
+   "count": 4,
+   "type": "гайд"
   },
   {
    "card_id": "b3bafe79eec2",
    "headline": "Возможность игры для F2P-игроков",
-   "type": "обсуждение",
-   "summary": "Игроки обсуждают, реально ли играть без вложений и насколько оправданы цены на питомцев и VIP-статусы. Участники делятся мнением о высокой стоимости прогресса и доната.",
-   "debate": null,
-   "facts": [],
-   "opinions": [
-    {
-     "text": "Void pet ориентирован на китов, готовых тратить тысячи долларов, и цены на него запредельные.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Цены на обычные апгрейды при нежелании ждать и гриндить являются возмутительно высокими.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Хотелось бы получить VIP 8, но для достижения хотя бы 7 уровня придется заплатить 50 евро, в частности ради пятого оружия и шлема гриба-чародея.",
-     "refs": [
-      3,
-      4
-     ]
-    }
-   ],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/",
    "platforms": [
     "r/ButcherHero_HooknChew"
    ],
-   "first_date": "2026-10-08",
-   "last_date": "2026-10-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "post",
-     "kind_label": "пост",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "BrokenBaby_Bird",
-     "date": "2026-10-08",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/",
-     "title": "Option for F2P?",
-     "excerpt": "I am really trying hard to play for free, and I was wondering if it’s possible to get this type of soul without making a purchase, or cheating. I don’t really want to do either of those things.",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 2,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Dasherdoy50",
-     "date": "2026-10-08",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pen2cnf/",
-     "title": "Option for F2P?",
-     "excerpt": "There's absolutely no anger or combativeness\nBut you can spend 900 On void pet To only have a guaranteed pull of 1 event pet.\nVoid pet is literally marketed to Wales willing to spend Thousands of dollars.\nI broke down the numbers a good couple of months back but even just…",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 3,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "ElRodoKlk07",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2qr2/",
-     "title": "Option for F2P?",
-     "excerpt": "A mi me gustaría tener el vip 8 pero claro tendría que pagar 50€ para llegar almenos al 7",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 4,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "ElRodoKlk07",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2yw0/",
-     "title": "Option for F2P?",
-     "excerpt": "Más que nada para tener la 5 arma y tener el casco del hongohechicero",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 4,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 2.25,
-   "added_by_author_raw": []
+   "date": "2026-10-09",
+   "count": 4,
+   "type": "обсуждение"
   },
   {
    "card_id": "2c5577ca3d76",
    "headline": "Проблема с разблокировкой навыка Rage Wind",
-   "type": "обсуждение",
-   "summary": "Игрок столкнулся с тем, что способность Rage Wind не разблокировалась на 3 звездах предмета. В комментариях пояснили механику звезд: серебряные соответствуют уровням 1–5, а золотые — уровням 6–10, поэтому способность откроется на 6 уровне.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [
-    {
-     "text": "Способность Rage Wind не разблокируется, несмотря на достижение 3 звезд у предмета.",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "added_by_author": null,
-   "key_refs": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/",
    "platforms": [
     "r/ButcherHero_HooknChew"
    ],
-   "first_date": "2026-10-09",
-   "last_date": "2026-10-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "post",
-     "kind_label": "пост",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "shagguu",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/",
-     "title": "New ability not unlocked",
-     "excerpt": "Why the rage wind ability is not unlocked at it says will unlock at 1 star even though I'm at 3 star of this item",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 2,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Specialist-Ability91",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petopwc/",
-     "title": "New ability not unlocked",
-     "excerpt": "The gold stars are levels 6-10. Silver stars are 1-5.",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 3,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "shagguu",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petuggn/",
-     "title": "New ability not unlocked",
-     "excerpt": "So this means that the ability will unlock at level 6",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 4,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Specialist-Ability91",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petv1eu/",
-     "title": "New ability not unlocked",
-     "excerpt": "Correct!",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 4,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 2.25,
-   "added_by_author_raw": []
-  }
- ],
- "more": [
+   "date": "2026-10-09",
+   "count": 4,
+   "type": "обсуждение"
+  },
   {
    "card_id": "22cb0a3e119b",
    "headline": "Советы по прохождению сложных противников в Butcher Hero",
@@ -3543,6 +3451,28 @@
    "date": "2026-10-09",
    "count": 3,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "ed2f43b13d7f",
+   "headline": "Эволюция оружия Crimson Thunder до 2 уровня и разблокировка молний",
+   "url": "https://www.youtube.com/watch?v=6E5RRP5VbQg",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "54d4c6918ae6",
+   "headline": "Прохождение башни боссов в Butcher Hero",
+   "url": "https://www.youtube.com/watch?v=yOQxe6tTEHw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "9cc9098c93f8",
