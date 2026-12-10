@@ -1,0 +1,81 @@
+# Butcher Hero digest configuration.
+# Everything the collector searches for and everything it treats as "official" lives here.
+
+[game]
+name = "Butcher Hero: Hook'n'Chew RPG"
+# Any of these phrases (case-insensitive, punctuation-insensitive) marks a text as being about the game.
+name_variants = [
+  "butcher hero", "butcher's hero", "butchers hero", "butcherhero",
+  "hook'n'chew", "hook n chew", "hook'n chew", "hook and chew",
+  "butcher hero monster idle", "butcher hero survival rpg",
+  "мясник герой",
+]
+# Strong game-specific signals. A text that also matches a homonym is kept only if it has one of these.
+strong_signals = [
+  "hook'n'chew", "hook n chew", "multicast", "idle rpg", "monster idle", "survival rpg",
+  "boss tower", "gems", "mythic", "chests", "golem", "blacksmith", "island", "promo code",
+]
+# Mechanics and topics players discuss; used to widen search queries.
+mechanics = ["boss tower", "gems", "mythic items", "chests map", "blacksmith", "promo codes", "save file"]
+# Homonyms: other games, shows and people sharing the name.
+homonyms = [
+  "billy butcher", "the boys", "homelander", "jim butcher", "dresden", "harry dresden",
+  "dota", "pudge", "diablo", "heroes of the storm", "hero siege", "transhuman design",
+  "butcher (2016)", "mark butcher", "susan butcher", "terry butcher", "butcher grid", "iditarod",
+]
+
+[search]
+lookback_days = 75           # ignore publications older than this on the first run
+thread_update_days = 3       # a comment this much newer than its thread is an "update in an old thread"
+topic_merge_days = 14        # a new publication joins an existing card on the same topic from the last N days
+
+[official]
+domains = ["multicastgames.com", "aimulticast.org"]
+# Per platform: account handles / channel ids / subreddit names that belong to the studio.
+reddit_subreddits = ["ButcherHeroOfficial"]
+reddit_users = []
+youtube_channels = ["@butcherheroplay", "UCCQfX0E5CQm-JsJxJSO-VZg", "Butcher Hero Play"]
+x_accounts = ["multicast_games"]
+steam_authors = ["Multicast Games"]
+other_links = [
+  "https://t.me/butcherheroofficial",
+  "https://www.facebook.com/ButcherHeroofficial/",
+  "https://www.instagram.com/butcher_official_hero/",
+  "https://www.tiktok.com/@multicast_games",
+  "https://discord.gg/VnESabRtfF",
+  "https://play.google.com/store/apps/details?id=com.multicastgames.butcher",
+  "https://apps.apple.com/us/app/butcher-hero-monster-idle-rpg/id6757722046",
+]
+# A third-party text this similar to an official post, without enough new material, is a mirror/repost.
+mirror_similarity = 0.6
+mirror_min_new_share = 0.25
+
+[sources.reddit]
+enabled = true
+queries = ["\"butcher hero\"", "\"hook'n'chew\"", "\"butcher hero\" boss tower", "\"butcher hero\" gems"]
+subreddits = ["ButcherHero_HooknChew", "ButcherHero", "Butcher_hero_ViRoMax", "DevourIdleRPG"]
+max_items = 100
+
+[sources.youtube]
+enabled = true
+queries = ["butcher hero", "butcher hero hook'n'chew", "butcher hero guide", "butcher hero boss tower"]
+max_per_query = 20
+details_limit = 25
+
+[sources.news]
+enabled = true
+queries = ["\"Butcher Hero\" game", "\"Butcher Hero\" Multicast", "\"Butcher Hero\" RPG", "\"Hook'n'Chew\""]
+fetch_articles = true
+
+[sources.steam]
+enabled = true
+app_id = 4744010
+
+[sources.x]
+enabled = true
+queries = ["\"butcher hero\" -is:retweet", "\"hook'n'chew\" -is:retweet"]
+
+[ai]
+max_cards_per_run = 30
+min_interval_seconds = 4.5
+max_input_chars = 6000
