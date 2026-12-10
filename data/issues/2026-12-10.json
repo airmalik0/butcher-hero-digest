@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T16:45:54+00:00",
- "runs": 10,
+ "generated_at": "2026-12-10T17:15:08+00:00",
+ "runs": 11,
  "mode": "live",
  "sources": {
   "reddit": {
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "найдено 148, новых с датой 1",
+   "note": "найдено 149, новых с датой 2",
    "backend": "youtube data api",
-   "found": 1,
+   "found": 2,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -88,11 +88,14 @@
   "provider": "generativelanguage.googleapis.com",
   "model": "gemini-3.5-flash-lite",
   "mode": "live",
-  "ok": false,
-  "error": "провайдер ИИ вернул HTTP 503",
-  "done": 5,
+  "ok": true,
+  "error": "",
+  "done": 30,
+  "by_model": {
+   "gemini-3.5-flash-lite": 30
+  },
   "failed": 0,
-  "pending": 76
+  "pending": 0
  },
  "cards": [
   {
@@ -137,6 +140,7 @@
     5
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -286,6 +290,7 @@
     4
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -419,6 +424,7 @@
     4
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -537,6 +543,7 @@
     5
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -705,6 +712,7 @@
     14
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1049,6 +1057,7 @@
     10
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1286,6 +1295,7 @@
     7
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1500,6 +1510,7 @@
     9
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1721,6 +1732,7 @@
     3
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1813,6 +1825,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1869,6 +1882,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -1968,6 +1982,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2042,6 +2057,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2154,6 +2170,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2215,6 +2232,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2264,6 +2282,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2336,6 +2355,7 @@
     3
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2465,6 +2485,7 @@
     4
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2598,6 +2619,7 @@
     4
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2748,6 +2770,7 @@
     7
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2920,6 +2943,7 @@
     2
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -2997,6 +3021,7 @@
     2
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -3073,6 +3098,7 @@
     2
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -3153,6 +3179,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -3209,6 +3236,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -3264,6 +3292,7 @@
     1
    ],
    "ai_status": "done",
+   "ai_model": "",
    "ai_error": "",
    "stale_summary": false,
    "is_update": false,
@@ -3300,17 +3329,27 @@
   },
   {
    "card_id": "1df39420597f",
-   "headline": "How to Easily Beat the Miner's Quest Boss in Butcher Hero (Working Glitch) #butcherhero",
+   "headline": "Как легко победить босса квеста Шахтера в Butcher Hero",
    "type": "ролик",
-   "summary": null,
+   "summary": "Автор показывает рабочий глитч для победы над боссом квеста Шахтера без получения урона. Утверждается, что этот трюк также работает против некоторых других сложных мобов в игре.",
    "debate": null,
    "facts": [],
    "opinions": [],
-   "bugs": [],
+   "bugs": [
+    {
+     "text": "Существует глитч, позволяющий победить босса квеста Шахтера и других мобов без получения урона",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3347,17 +3386,52 @@
   },
   {
    "card_id": "f4a725a78721",
-   "headline": "Butcher Hero: hook'n'chew RPG Island 4. All 4 chests.",
+   "headline": "Гайды по поиску сундуков на разных островах в Butcher Hero",
    "type": "ролик",
-   "summary": null,
+   "summary": "Авторы YouTube-каналов публикуют видеоинструкции по сбору всех скрытых сундуков на различных островах игры. В материалах демонстрируются локации для достижения 100% прогресса на островах 4, 9, 10, 11 и 17.",
    "debate": null,
-   "facts": [],
+   "facts": [
+    {
+     "text": "Доступны видеоролики с гайдами по поиску всех 4 сундуков на островах 4, 10 и 11 от автора Gabriel Abdellah",
+     "refs": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Gabriel Abdellah выпустил видео с расположением всех 4 сундуков на острове 9",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Канал Vexori_Shorts опубликовал краткий гайд по поиску всех сундуков на острове 11 для закрытия уровня на 100%",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "text": "J.L- Game Videos выложил ролик с поиском всех скрытых сундуков на острове 17",
+     "refs": [
+      6
+     ]
+    }
+   ],
    "opinions": [],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3484,17 +3558,42 @@
   },
   {
    "card_id": "92a30f91b52e",
-   "headline": "Butcher Hero Codes Part 11 - Testing 6EPA, 77XQ, 6S45 😬 Hook'n'Chew #shorts",
+   "headline": "Проверка новых промокодов для Butcher Hero в роликах Cruz Control",
    "type": "ролик",
-   "summary": null,
+   "summary": "Автор протестировал очередные промокоды для Butcher Hero. Коды из обоих роликов не сработали у автора, при этом отмечено, что большинство аккаунтов может активировать только один код за всё время.",
    "debate": null,
-   "facts": [],
-   "opinions": [],
+   "facts": [
+    {
+     "text": "Большинство аккаунтов могут активировать только один промокод за всё время.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор не смог активировать коды 6EPA, 77XQ и 6S45 и предполагает, что игрокам может повезти больше.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Автор не смог активировать коды 4TDS, 6JBK и 7BKZ и призывает зрителей проверить свою удачу.",
+     "refs": [
+      2
+     ]
+    }
+   ],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3549,17 +3648,29 @@
   },
   {
    "card_id": "ce7240b6d4d7",
-   "headline": "Butcher Hero",
+   "headline": "Прохождение Butcher Hero по дням в видеороликах",
    "type": "ролик",
-   "summary": null,
+   "summary": "В видеоматериалах демонстрируется ежедневный игровой прогресс в Butcher Hero. Авторы отмечают медленный темп прохождения приключенческой игры.",
    "debate": null,
    "facts": [],
-   "opinions": [],
+   "opinions": [
+    {
+     "text": "Игровой процесс идет медленно",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
    "bugs": [],
-   "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "added_by_author": "Автор канала New Gaming Zone R показывает свой ежедневный игровой прогресс в игре Butcher Hero.",
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3609,14 +3720,13 @@
    "new_items": 2,
    "thread_updates": 0,
    "reacts_to": null,
-   "score": 4.0,
-   "added_by_author_raw": []
+   "score": 4.0
   }
  ],
  "more": [
   {
    "card_id": "56cb0361025a",
-   "headline": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 78 - Twisted Island (Android IOS)",
+   "headline": "Новые видео по Butcher Hero: прохождение Twisted Island и игровой процесс",
    "url": "https://www.youtube.com/watch?v=q-c8ChUeMDs",
    "platforms": [
     "YouTube"
@@ -3671,7 +3781,7 @@
   },
   {
    "card_id": "cd677458fe28",
-   "headline": "Butcher hero: Вскрываем 1.5к жиодов, точим кристаллы. Обзор",
+   "headline": "Открытие 1500 жеод, заточка кристаллов и тесты билдов",
    "url": "https://www.youtube.com/watch?v=VLFgQXzCUMo",
    "platforms": [
     "YouTube"
@@ -3682,7 +3792,7 @@
   },
   {
    "card_id": "a3c180695fdb",
-   "headline": "Butcher Hero: Hook'n'Chew RPG | NEW UPDATE! Bug Fixes, Optimizations ! 2 New Avatars + Gem Ring! 💎🔥",
+   "headline": "Вышло обновление для Butcher Hero: новые аватары, багфиксы и кольцо самоцветов",
    "url": "https://www.youtube.com/watch?v=FZVTNIGBRBw",
    "platforms": [
     "YouTube"
@@ -3693,7 +3803,7 @@
   },
   {
    "card_id": "6226d8accecc",
-   "headline": "ЗНАЙШОВ СПОСІБ ПЕРЕМАГАТИ БОСІВ У BUTCHER HERO! 🛡️😱",
+   "headline": "Тактика против боссов с щитом в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=r5w7bGcbLyw",
    "platforms": [
     "YouTube"
@@ -3704,7 +3814,7 @@
   },
   {
    "card_id": "0ec32dd192ce",
-   "headline": "Butcher Hero: Hook'n'Chew RPG | EVOLVING LEGENDARY RUNEKEEPER FACE HELMET! 🛡️ 5M ARMOR! 🔥",
+   "headline": "Эволюция легендарного шлема RuneKeeper в игре Butcher Hero",
    "url": "https://www.youtube.com/watch?v=yAUVhcw-GxM",
    "platforms": [
     "YouTube"
@@ -3715,7 +3825,7 @@
   },
   {
    "card_id": "4f5ae1b97cdd",
-   "headline": "Butcher Hero #11 ⚔️ ¿EVOLUCIONAR ARMAS BAJA el DAÑO? 😱",
+   "headline": "Влияет ли эволюция оружия на урон в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=Py7IVvDJj3I",
    "platforms": [
     "YouTube"
@@ -3726,7 +3836,7 @@
   },
   {
    "card_id": "3c7f77d7fcf7",
-   "headline": "Butcher Hero: Hook'n'Chew RPG | LEGENDARY COGSMITH PLATE EVOLVED SHIELD! 🛡️ 5.05M ARMOR! 🔥",
+   "headline": "Эволюция брони Cogsmith Plate в ролике по Butcher Hero",
    "url": "https://www.youtube.com/watch?v=0ZIi45QgyCA",
    "platforms": [
     "YouTube"
@@ -3737,7 +3847,7 @@
   },
   {
    "card_id": "ec45b58ad873",
-   "headline": "БОСС-ВИКИНГ ПАЛ! 20 этаж пройден! Butcher Hero",
+   "headline": "Прохождение 20 этажа Butcher Hero: победа над боссом-викингом",
    "url": "https://www.youtube.com/watch?v=h-69zqv7Kq0",
    "platforms": [
     "YouTube"
@@ -3748,7 +3858,7 @@
   },
   {
    "card_id": "7d10cf2a2d93",
-   "headline": "Easy Boss Killing Cheat!! || Butcher Hero: Hook ‘n Chew RPG",
+   "headline": "Трюк для легкого убийства боссов в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=6F8_ayR81Rk",
    "platforms": [
     "YouTube"
@@ -3759,7 +3869,7 @@
   },
   {
    "card_id": "b4badd2fac25",
-   "headline": "ANOTHER Easy Boss Trick + Three More Chests! || Butcher Hero: Hook ‘n Chew RPG",
+   "headline": "Новый способ победить босса и найти сундуки в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=l_2cQtL5Bn8",
    "platforms": [
     "YouTube"
@@ -3770,7 +3880,7 @@
   },
   {
    "card_id": "1f9964d88da2",
-   "headline": "Butcher Hero Mod Menu v2.1.3: Gems, Top Weapons, Royal Chests & more",
+   "headline": "Ролик с демонстрацией мода Butcher Hero Mod Menu v2.1.3",
    "url": "https://www.youtube.com/watch?v=ao-pgpMFc_g",
    "platforms": [
     "YouTube"
@@ -3781,7 +3891,7 @@
   },
   {
    "card_id": "40c6476949b0",
-   "headline": "Butcher Hero #14 ⚡ El truco para farmear copias del mazo",
+   "headline": "Трюк для фарма копий колоды в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=-gb6stHU6F8",
    "platforms": [
     "YouTube"
@@ -3792,7 +3902,7 @@
   },
   {
    "card_id": "fa43fce0db58",
-   "headline": "Butcher Hero: The Masked Brute Dodged EVERYTHING 😤💀 New Quest #shorts",
+   "headline": "Новый квест The Mask's Guard в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=rJAfFCdfpEY",
    "platforms": [
     "YouTube"
@@ -3803,7 +3913,7 @@
   },
   {
    "card_id": "0dc835b34a1a",
-   "headline": "Butcher Hero: 3rd Secret Chest Location in Boss Tower #butcherhero #gaming",
+   "headline": "Где найти третий секретный сундук в Boss Tower",
    "url": "https://www.youtube.com/watch?v=NMpsRkKMDQc",
    "platforms": [
     "YouTube"
@@ -3814,7 +3924,7 @@
   },
   {
    "card_id": "0000ebbb7f5d",
-   "headline": "ТИ ПРОПУСТИВ ЦЮ СЕКРЕТНУ СКРИНЮ?! 😱 BUTCHER HERO",
+   "headline": "Как найти секретную сундуку в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=l1XJHYHCc14",
    "platforms": [
     "YouTube"
@@ -4057,7 +4167,7 @@
   },
   {
    "card_id": "bf161869023d",
-   "headline": "Butcher Hero:hook'n'chew Zombie I Didn't Win #butcherhero @butcherheroplay",
+   "headline": "Ролик по Butcher Hero от GaddarPlays",
    "url": "https://www.youtube.com/watch?v=NT6pf3YvubY",
    "platforms": [
     "YouTube"
@@ -4068,7 +4178,7 @@
   },
   {
    "card_id": "b6210ee9527c",
-   "headline": "Butcher Hero Codes (22 Nov 2026) – I Tested Them 😬 Part 4 #shorts",
+   "headline": "Новые ролики с проверкой промокодов для Butcher Hero",
    "url": "https://www.youtube.com/watch?v=F4FCA0MLACA",
    "platforms": [
     "YouTube"
@@ -4079,7 +4189,7 @@
   },
   {
    "card_id": "21345932d275",
-   "headline": "butcher hero How to kill a boss that is stronger than you #butcherhero #music #гайд #guide",
+   "headline": "Как одолеть сильного босса",
    "url": "https://www.youtube.com/watch?v=gxbTKSQNTx4",
    "platforms": [
     "YouTube"
@@ -4090,7 +4200,7 @@
   },
   {
    "card_id": "40807a8354c2",
-   "headline": "Butcher Hero #14 💎 ¿Me sale daño extra % en el cristal?",
+   "headline": "Разбор бонусов кристалла для Башни Босса в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=k4NntrmpuOA",
    "platforms": [
     "YouTube"
@@ -4101,7 +4211,7 @@
   },
   {
    "card_id": "06979800dd05",
-   "headline": "Butcher Hero #14 💎 +36,5% contundente y +130% supercrítico",
+   "headline": "Разбор легендарного кристалла и бонусов для Башни Босса в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=eZjFG0islmE",
    "platforms": [
     "YouTube"
@@ -4112,7 +4222,7 @@
   },
   {
    "card_id": "f995d264faef",
-   "headline": "Butcher Hero: All Level 1 Soul Tree Upgrades (Full Overview) #ButcherHero #ButcherHeroRPG #SoulTree",
+   "headline": "Обзор улучшений дерева душ 1 уровня в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=Xn1KWfR05UU",
    "platforms": [
     "YouTube"
@@ -4123,7 +4233,7 @@
   },
   {
    "card_id": "13834d136966",
-   "headline": "Butcher Hero: Dragons, Tree Golems & I FINALLY Beat Lava Crab 6 🐉 (Full Gameplay)",
+   "headline": "Прохождение Butcher Hero: драконы, древесные големы и победа над Лавовым Крабом",
    "url": "https://www.youtube.com/watch?v=dsUihd_uP78",
    "platforms": [
     "YouTube"
@@ -4134,7 +4244,7 @@
   },
   {
    "card_id": "d8504dfd92c2",
-   "headline": "Butcher Hero: Beat 2 Viking Bosses… Then Vikings 6 Happened 💀 #shorts",
+   "headline": "Прохождение боссов в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=QMKXBJ1XQc8",
    "platforms": [
     "YouTube"
@@ -4145,7 +4255,7 @@
   },
   {
    "card_id": "86825ed7d8c9",
-   "headline": "Butcher Hero: 5 Bosses in 1 Day – Slime King & Vikings 💀 (Full Gameplay)",
+   "headline": "Прохождение боссов Butcher Hero: Slime King и Викинги",
    "url": "https://www.youtube.com/watch?v=tiF1rsn6dyI",
    "platforms": [
     "YouTube"
@@ -4156,7 +4266,7 @@
   },
   {
    "card_id": "20dc2c1946ac",
-   "headline": "Dusty Gulch Hidden Chest",
+   "headline": "Видеогайд по скрытому сундуку в локации Dusty Gulch",
    "url": "https://www.youtube.com/watch?v=9azYBQfc3OU",
    "platforms": [
     "YouTube"
@@ -4167,243 +4277,12 @@
   },
   {
    "card_id": "9d7c4e17961a",
-   "headline": "Butcher Hero: Hook'n'Chew - \"GOLEM GALORE\" STILL WORKS!!!",
+   "headline": "Разбор ролика по Butcher Hero: Hook'n'Chew",
    "url": "https://www.youtube.com/watch?v=84RwAiMHSj0",
    "platforms": [
     "YouTube"
    ],
    "date": "2026-12-03",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "0ad19376a207",
-   "headline": "Butcher Hero: Revenge on Lava Crab 7 & Slime King 6 – 4 Attempts 💀🔥 (Full Gameplay)",
-   "url": "https://www.youtube.com/watch?v=31RINMQ5prc",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-04",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "62fdbf4de286",
-   "headline": "Hidden Chest on Twisted Island 11 (24/57) 🗝️ Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=nhwazttGYqU",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-07",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "7e2ef04373da",
-   "headline": "Butcher Hero – Platinum League Event | Epic Boss Fights & Golem Hunt 🔥",
-   "url": "https://www.youtube.com/watch?v=4o_WvwcYmz0",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-07",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "e70d9cee3340",
-   "headline": "New Silver League Event: This Boss DODGES Everything 😭 | Butcher Hero: Hook'n'Chew",
-   "url": "https://www.youtube.com/watch?v=4vTLTAXi_HQ",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "fe1a6f6e25de",
-   "headline": "Butcher Hero: Hook’n’Chew RPG LIVE 🪝 What Should I Upgrade First?",
-   "url": "https://www.youtube.com/watch?v=dU0Z2wnnHaU",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "dbe6e93482a9",
-   "headline": "Butcher Hero Gems Hack: Tested",
-   "url": "https://www.youtube.com/watch?v=GEAX_x6axpg",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "d5f6b84ed888",
-   "headline": "It Took Me 5 Tries to Beat Lava Crab 8 😤🔥 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=LbTrVRWCheA",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "06fec435bc7c",
-   "headline": "Lava Crab 9 First Try… 116M HP 😭 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=fr0a2luRrCI",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "b20f9bcf7d12",
-   "headline": "Butcher Hero: Hook’n’Chew Hack — Unlimited Gems? Updated",
-   "url": "https://www.youtube.com/watch?v=Nh5T6rQdoO8",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-08",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "5c00f033b599",
-   "headline": "9 December 2026",
-   "url": "https://www.youtube.com/watch?v=o9sBQP3dmaQ",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-09",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "25cea92e63d8",
-   "headline": "Butcher hero: hook'n'chew RPG – Gameplay Walkthrough part 19 -  Pirates Shores (iOS, Android)",
-   "url": "https://www.youtube.com/watch?v=KiY5bvQSO-k",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-09",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "d78d1651ffc7",
-   "headline": "butcher Hero liberei o portal dos titans",
-   "url": "https://www.youtube.com/watch?v=QqIYcrfYF8w",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-09",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "ad2df725b284",
-   "headline": "BUTCHER HERO #2 TRASURES COFRES ISLAS 1-13 ",
-   "url": "https://www.youtube.com/watch?v=QHTGTv7L6sc",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-09",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "b2818aa6f5e0",
-   "headline": "Vikings 6 Killed Me Last Time… REVENGE 😤 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=xlD-hpdMu-c",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "85e85ebce834",
-   "headline": "Vikings 7 First Try… The Ghost Got Me 👻💀 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=6y09gM2Pxgs",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "b641d1f043e5",
-   "headline": "Slime King 7 DEFEATED! It Splits Into Smaller Slimes 🟢 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=twa3dH3jNCY",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "36b6daa3a870",
-   "headline": "Slime King 8 First Try… Too Many Slimes 😭 Butcher Hero: Hook'n'Chew #shorts",
-   "url": "https://www.youtube.com/watch?v=Gvyk22bYd28",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "b34bc3391591",
-   "headline": "Boss Tower Day: Vikings 6 REVENGE + Slime King 7 Beaten 😤 | Butcher Hero: Hook'n'Chew",
-   "url": "https://www.youtube.com/watch?v=qvPn5A10LWE",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "422f2f363d1a",
-   "headline": "Butcher Hero 스테이지 1 초원지대 보물상자 공략 루트",
-   "url": "https://www.youtube.com/watch?v=tUqgBFgt5Rs",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "c4f098048e6e",
-   "headline": "Butcher hero: hook'n'chew RPG#1",
-   "url": "https://www.youtube.com/watch?v=_EvnedSw_wc",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "6f93af1be752",
-   "headline": "10 December 2026",
-   "url": "https://www.youtube.com/watch?v=OXeugAkUyOw",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-10",
    "count": 1,
    "type": "ролик"
   },
@@ -4527,28 +4406,6 @@
    "date": "2026-10-09",
    "count": 2,
    "type": "обсуждение"
-  },
-  {
-   "card_id": "8a08e3a6cac2",
-   "headline": "Butcher Hero: This Boss Dodges EVERYTHING 😤 #shorts",
-   "url": "https://www.youtube.com/watch?v=WyCbN-VH-Yw",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-11-18",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "5100471d9eb5",
-   "headline": "When You Think You Can Solo the Boss #butcherhero",
-   "url": "https://www.youtube.com/watch?v=ydVikC2Cjyw",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-04",
-   "count": 1,
-   "type": "ролик"
   },
   {
    "card_id": "4699d77d1d04",
@@ -4837,6 +4694,380 @@
    "type": "баг-репорт"
   },
   {
+   "card_id": "54d4c6918ae6",
+   "headline": "Прохождение башни боссов в Butcher Hero",
+   "url": "https://www.youtube.com/watch?v=yOQxe6tTEHw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "9cc9098c93f8",
+   "headline": "Новый Discord-сервер для итальянских игроков Butcher Hero",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-03",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "305a5e521c8e",
+   "headline": "Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero",
+   "url": "https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/",
+   "platforms": [
+    "r/vivitech"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "e26c85f77f23",
+   "headline": "Промокоды для Butcher Hero: Monster Idle RPG на сентябрь 2026 года",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
+   "platforms": [
+    "GamingonPhone"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "817253d31947",
+   "headline": "Как получить фиолетовую душу в дереве душ?",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
+   "platforms": [
+    "PlayGround.ru"
+   ],
+   "date": "2026-10-15",
+   "count": 1,
+   "type": "вопрос"
+  },
+  {
+   "card_id": "d5399732e71d",
+   "headline": "Анонс статьи о Butcher Hero: hook'n'chew RPG",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
+   "platforms": [
+    "games.gg"
+   ],
+   "date": "2026-11-14",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "9bc579321d8b",
+   "headline": "Коды Butcher Hero — все рабочие промокоды на декабрь 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5",
+   "platforms": [
+    "VK Play"
+   ],
+   "date": "2026-11-30",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "0ad19376a207",
+   "headline": "Butcher Hero: Revenge on Lava Crab 7 & Slime King 6 – 4 Attempts 💀🔥 (Full Gameplay)",
+   "url": "https://www.youtube.com/watch?v=31RINMQ5prc",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-04",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "62fdbf4de286",
+   "headline": "Hidden Chest on Twisted Island 11 (24/57) 🗝️ Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=nhwazttGYqU",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-07",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "7e2ef04373da",
+   "headline": "Butcher Hero – Platinum League Event | Epic Boss Fights & Golem Hunt 🔥",
+   "url": "https://www.youtube.com/watch?v=4o_WvwcYmz0",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-07",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "e70d9cee3340",
+   "headline": "New Silver League Event: This Boss DODGES Everything 😭 | Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=4vTLTAXi_HQ",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "fe1a6f6e25de",
+   "headline": "Butcher Hero: Hook’n’Chew RPG LIVE 🪝 What Should I Upgrade First?",
+   "url": "https://www.youtube.com/watch?v=dU0Z2wnnHaU",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "dbe6e93482a9",
+   "headline": "Butcher Hero Gems Hack: Tested",
+   "url": "https://www.youtube.com/watch?v=GEAX_x6axpg",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "d5f6b84ed888",
+   "headline": "It Took Me 5 Tries to Beat Lava Crab 8 😤🔥 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=LbTrVRWCheA",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "06fec435bc7c",
+   "headline": "Lava Crab 9 First Try… 116M HP 😭 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=fr0a2luRrCI",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "b20f9bcf7d12",
+   "headline": "Butcher Hero: Hook’n’Chew Hack — Unlimited Gems? Updated",
+   "url": "https://www.youtube.com/watch?v=Nh5T6rQdoO8",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "5c00f033b599",
+   "headline": "9 December 2026",
+   "url": "https://www.youtube.com/watch?v=o9sBQP3dmaQ",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "25cea92e63d8",
+   "headline": "Butcher hero: hook'n'chew RPG – Gameplay Walkthrough part 19 -  Pirates Shores (iOS, Android)",
+   "url": "https://www.youtube.com/watch?v=KiY5bvQSO-k",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "d78d1651ffc7",
+   "headline": "butcher Hero liberei o portal dos titans",
+   "url": "https://www.youtube.com/watch?v=QqIYcrfYF8w",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "ad2df725b284",
+   "headline": "BUTCHER HERO #2 TRASURES COFRES ISLAS 1-13 ",
+   "url": "https://www.youtube.com/watch?v=QHTGTv7L6sc",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "b2818aa6f5e0",
+   "headline": "Vikings 6 Killed Me Last Time… REVENGE 😤 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=xlD-hpdMu-c",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "85e85ebce834",
+   "headline": "Vikings 7 First Try… The Ghost Got Me 👻💀 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=6y09gM2Pxgs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "b641d1f043e5",
+   "headline": "Slime King 7 DEFEATED! It Splits Into Smaller Slimes 🟢 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=twa3dH3jNCY",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "36b6daa3a870",
+   "headline": "Slime King 8 First Try… Too Many Slimes 😭 Butcher Hero: Hook'n'Chew #shorts",
+   "url": "https://www.youtube.com/watch?v=Gvyk22bYd28",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "b34bc3391591",
+   "headline": "Boss Tower Day: Vikings 6 REVENGE + Slime King 7 Beaten 😤 | Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=qvPn5A10LWE",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "422f2f363d1a",
+   "headline": "Butcher Hero 스테이지 1 초원지대 보물상자 공략 루트",
+   "url": "https://www.youtube.com/watch?v=tUqgBFgt5Rs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "c4f098048e6e",
+   "headline": "Butcher hero: hook'n'chew RPG#1",
+   "url": "https://www.youtube.com/watch?v=_EvnedSw_wc",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "6f93af1be752",
+   "headline": "10 December 2026",
+   "url": "https://www.youtube.com/watch?v=OXeugAkUyOw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "8a08e3a6cac2",
+   "headline": "Butcher Hero: This Boss Dodges EVERYTHING 😤 #shorts",
+   "url": "https://www.youtube.com/watch?v=WyCbN-VH-Yw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-11-18",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "5100471d9eb5",
+   "headline": "When You Think You Can Solo the Boss #butcherhero",
+   "url": "https://www.youtube.com/watch?v=ydVikC2Cjyw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-04",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "73978e2e406d",
+   "headline": "first issue is i can't access the data folder.. 😂 anyone know how to without roo",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w2ap3f/helping_out_fellow_players/pezo2hu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5b432345b954",
+   "headline": "https://preview.redd.it/lufr98s8qkuh1.jpeg?width=1320&format=pjpg&auto=webp&s=df",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vkpifv/how_to_defeat_the_crystal/pezq1xw/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "20cd1ed9a844",
+   "headline": "Previous progress",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x293l3/previous_progress/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "37c1ca5a6929",
+   "headline": "Butcher hero : kill dragon",
+   "url": "https://www.youtube.com/watch?v=u1bVZ2dGGkY",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-03",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
    "card_id": "0fddbd5a8a6a",
    "headline": "Butcher Hero section 12 chest 3 of 4 #butcherhero #gaming #mobilegaming #gameshorts",
    "url": "https://www.youtube.com/watch?v=0fqCFZtni-w",
@@ -5088,116 +5319,6 @@
    "date": "2026-12-10",
    "count": 1,
    "type": "ролик"
-  },
-  {
-   "card_id": "54d4c6918ae6",
-   "headline": "Прохождение башни боссов в Butcher Hero",
-   "url": "https://www.youtube.com/watch?v=yOQxe6tTEHw",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-10-13",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "9cc9098c93f8",
-   "headline": "Новый Discord-сервер для итальянских игроков Butcher Hero",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-03",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "305a5e521c8e",
-   "headline": "Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero",
-   "url": "https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/",
-   "platforms": [
-    "r/vivitech"
-   ],
-   "date": "2026-10-05",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "e26c85f77f23",
-   "headline": "Промокоды для Butcher Hero: Monster Idle RPG на сентябрь 2026 года",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
-   "platforms": [
-    "GamingonPhone"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "статья"
-  },
-  {
-   "card_id": "817253d31947",
-   "headline": "Как получить фиолетовую душу в дереве душ?",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
-   "platforms": [
-    "PlayGround.ru"
-   ],
-   "date": "2026-10-15",
-   "count": 1,
-   "type": "вопрос"
-  },
-  {
-   "card_id": "d5399732e71d",
-   "headline": "Анонс статьи о Butcher Hero: hook'n'chew RPG",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
-   "platforms": [
-    "games.gg"
-   ],
-   "date": "2026-11-14",
-   "count": 1,
-   "type": "статья"
-  },
-  {
-   "card_id": "9bc579321d8b",
-   "headline": "Коды Butcher Hero — все рабочие промокоды на декабрь 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5",
-   "platforms": [
-    "VK Play"
-   ],
-   "date": "2026-11-30",
-   "count": 1,
-   "type": "статья"
-  },
-  {
-   "card_id": "73978e2e406d",
-   "headline": "first issue is i can't access the data folder.. 😂 anyone know how to without roo",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w2ap3f/helping_out_fellow_players/pezo2hu/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "5b432345b954",
-   "headline": "https://preview.redd.it/lufr98s8qkuh1.jpeg?width=1320&format=pjpg&auto=webp&s=df",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vkpifv/how_to_defeat_the_crystal/pezq1xw/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "20cd1ed9a844",
-   "headline": "Previous progress",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x293l3/previous_progress/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "обсуждение"
   },
   {
    "card_id": "8b4fe33e57a8",
@@ -6094,7 +6215,7 @@
  "no_news": false,
  "excluded": {
   "duplicate": 7,
-  "homonym": 10,
+  "homonym": 11,
   "official": 25,
   "stale": 238
  }
