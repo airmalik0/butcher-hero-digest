@@ -1,7 +1,12 @@
-"""YouTube without an API key: yt-dlp reads the public search results and video pages."""
+"""YouTube without an API key: yt-dlp reads the public search results and video pages.
+
+From datacenter IPs (GitHub Actions) YouTube answers video pages with "Sign in to confirm you're not a bot", while
+search still works. Then the date and description come from the channel's public RSS feed (latest 15 videos).
+"""
 
 from __future__ import annotations
 
+import xml.etree.ElementTree as ET
 from datetime import UTC, datetime
 from urllib.parse import quote_plus
 
@@ -11,6 +16,41 @@ from ..textutil import canonical_url, extract_links
 from . import SourceContext
 
 SORT_BY_DATE = "CAI%253D"
+FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
+NS = {
+    "a": "http://www.w3.org/2005/Atom",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+    "media": "http://search.yahoo.com/mrss/",
+}
+
+
+def parse_feed(body: str) -> dict[str, dict]:
+    """Channel RSS feed -> {video_id: {timestamp, title, description, view_count}}."""
+    out = {}
+    for e in ET.fromstring(body).iterfind("a:entry", NS):
+        vid = e.findtext("yt:videoId", "", NS)
+        try:
+            stamp = datetime.fromisoformat(e.findtext("a:published", "", NS)).timestamp()
+        except ValueError:
+            continue
+        stats = e.find("media:group/media:community/media:statistics", NS)
+        views = stats.get("views") if stats is not None else None
+        out[vid] = {
+            "timestamp": stamp,
+            "title": e.findtext("a:title", "", NS),
+            "description": e.findtext("media:group/media:description", "", NS),
+            "view_count": int(views) if views and views.isdigit() else None,
+        }
+    return out
+
+
+def _channel_feed(ctx: SourceContext, channel_id: str, cache: dict) -> dict[str, dict]:
+    if channel_id not in cache:
+        try:
+            cache[channel_id] = parse_feed(ctx.fetcher.get("youtube", FEED.format(channel_id), retries=1).text)
+        except (FetchError, ET.ParseError):
+            cache[channel_id] = {}
+    return cache[channel_id]
 
 
 def _ydl(opts: dict):
@@ -106,6 +146,9 @@ def fetch(ctx: SourceContext) -> SourceResult:
 
     items = []
     detail_budget = int(conf.get("details_limit", 25))
+    feeds: dict[str, dict] = {}
+    page_errors: list[str] = []
+    via_feed = unresolved = 0
     for vid, e in found.items():
         url = f"https://www.youtube.com/watch?v={vid}"
         canon = canonical_url(url)
@@ -124,8 +167,14 @@ def fetch(ctx: SourceContext) -> SourceResult:
                         if v not in (None, "")
                     }
                 )
-            except FetchError:
-                continue
+            except FetchError as exc:
+                page_errors.append(str(exc))
+                feed = _channel_feed(ctx, e.get("channel_id") or "", feeds) if e.get("channel_id") else {}
+                if vid not in feed:
+                    unresolved += 1  # no date: tried again by the next run instead of guessing
+                    continue
+                d.update({k: v for k, v in feed[vid].items() if v not in (None, "")})
+                via_feed += 1
         description = (d.get("description") or "").strip()
         item = Item(
             source="youtube",
@@ -148,4 +197,20 @@ def fetch(ctx: SourceContext) -> SourceResult:
         )
         item.canonical_url = canon
         items.append(item)
-    return SourceResult("youtube", True, items, note="; ".join(errors), backend="yt-dlp")
+    if page_errors:
+        reason = "бот-проверка YouTube" if any("not a bot" in m for m in page_errors) else _short(page_errors[0])
+        if not via_feed and not any(not i.extra["official_feed"] for i in items):
+            error = f"страницы роликов не открылись ({reason}), ленты каналов их не содержат: проверено {unresolved}"
+            return SourceResult("youtube", False, error="; ".join([error, *errors]))
+        errors.insert(
+            0,
+            f"страницы роликов не открылись ({reason}): дата и описание из RSS-лент каналов у {via_feed}, "
+            f"без даты отложено {unresolved}",
+        )
+    return SourceResult(
+        "youtube", True, items, note="; ".join(errors), backend="yt-dlp" + (" + rss" if via_feed else "")
+    )
+
+
+def _short(message: str) -> str:
+    return message.split(":", 1)[0][:60]
