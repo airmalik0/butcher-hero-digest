@@ -149,3 +149,14 @@ def test_items_with_script_links_are_not_stored(cfg, sources, fake_ai):
     sources.set("news", [make_item("news", "article", "javascript:alert(1)", title="Butcher Hero codes", author="Bad")])
     run(cfg)
     assert read_issue(cfg)["cards"] == []
+
+
+def test_provider_error_body_is_not_copied_to_the_page():
+    from digest.ai import error_label
+
+    request = httpx.Request("POST", "https://ai.example/v1/chat/completions")
+    echo = httpx.Response(
+        400, json={"error": {"code": "bad_request", "message": "echo: secret-header-value"}}, request=request
+    )
+    assert error_label(echo) == " (bad_request)"
+    assert error_label(httpx.Response(502, text="<html>secret-header-value</html>", request=request)) == ""

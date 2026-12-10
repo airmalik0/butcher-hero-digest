@@ -92,7 +92,7 @@ class AIClient:
         }
         r = self._post_with_retries(body)
         if r.status_code != 200:
-            raise AIBadAnswer(f"HTTP {r.status_code}: {r.text[:200]}")
+            raise AIBadAnswer(f"HTTP {r.status_code}{error_label(r)}")
         payload = r.json()
         payload = payload[0] if isinstance(payload, list) else payload
         try:
@@ -106,6 +106,17 @@ class AIClient:
                 json.dumps({"model": self.s.model, "answer": answer}, ensure_ascii=False, indent=1), "utf-8"
             )
         return answer
+
+
+def error_label(r: httpx.Response) -> str:
+    """Only the provider's error code goes to the page and the committed state, never the raw body: a custom
+    AI_BASE_URL (a proxy, a self-hosted gateway) may echo anything back."""
+    try:
+        err = r.json().get("error") or {}
+    except (ValueError, AttributeError):
+        return ""
+    code = err.get("status") or err.get("code") or err.get("type") if isinstance(err, dict) else None
+    return f" ({code})" if isinstance(code, str | int) and re.fullmatch(r"[\w.-]{1,40}", str(code)) else ""
 
 
 def retry_delay(r: httpx.Response, default: float) -> float:

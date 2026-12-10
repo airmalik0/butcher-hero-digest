@@ -10,10 +10,7 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}   # each job asks only for what it needs
 
 concurrency:
   group: digest
@@ -23,8 +20,12 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: write   # commit the archive in data/
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false   # the token is not on disk while third-party packages run
 
       - uses: actions/setup-python@v5
         with:
@@ -48,16 +49,17 @@ jobs:
         run: python -m digest run
 
       - name: Commit the archive
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "digest-bot"
           git config user.email "digest-bot@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Digest $(date -u +%F)"
-          git pull --rebase --autostash
-          git push
-
-      - uses: actions/configure-pages@v5
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase --autostash "$remote" "${GITHUB_REF_NAME}"
+          git push "$remote" "HEAD:${GITHUB_REF_NAME}"
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -66,6 +68,9 @@ jobs:
   deploy:
     needs: collect
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
