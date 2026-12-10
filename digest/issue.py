@@ -54,6 +54,27 @@ def score_items(items: list[Item]) -> float:
     )
 
 
+def main_source(items: list[Item]) -> str:
+    main = next((i for i in items if i.kind != "comment"), items[0] if items else None)
+    return main.source if main else ""
+
+
+def prioritize(cards: list, items_of, per_source: int = 4) -> list:
+    """Order topics for the page and the AI quota: the best few of every source first, then the rest by score.
+    Without it a busy subreddit would take every slot and articles or Steam threads would never get a summary."""
+    scored = sorted(cards, key=lambda c: -score_items(items_of(c)))
+    taken: dict[str, int] = {}
+    head, tail = [], []
+    for c in scored:
+        src = main_source(items_of(c))
+        if taken.get(src, 0) < per_source:
+            taken[src] = taken.get(src, 0) + 1
+            head.append(c)
+        else:
+            tail.append(c)
+    return head + tail
+
+
 def day_bounds(now: datetime) -> tuple[str, str, str]:
     day = now.astimezone(UTC).date()
     start = datetime(day.year, day.month, day.day, tzinfo=UTC)
@@ -147,7 +168,8 @@ def build_issue(cfg: Config, store: Store, now: datetime) -> dict:
         for status, count in store.status_counts(r["run_id"]).items():
             excluded[status] = excluded.get(status, 0) + count
     cards = [card_view(row, store, start) for row in store.cards_updated_between(start, end)]
-    cards.sort(key=lambda c: (c["summary"] is None and c["ai_status"] == "skipped", -c["score"], c["headline"]))
+    cards = prioritize(cards, lambda c: store.card_items(c["card_id"]))
+    cards.sort(key=lambda c: c["summary"] is None and c["ai_status"] == "skipped")  # stable: keeps priority order
     limit = int(cfg.raw.get("issue", {}).get("max_cards", 30))
     more = [
         {

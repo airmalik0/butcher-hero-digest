@@ -21,7 +21,7 @@ mechanics = ["boss tower", "gems", "mythic items", "chests map", "blacksmith", "
 homonyms = [
   "billy butcher", "the boys", "homelander", "jim butcher", "dresden", "harry dresden",
   "dota", "pudge", "diablo", "heroes of the storm", "hero siege", "transhuman design",
-  "butcher (2016)", "mark butcher", "susan butcher", "terry butcher", "butcher grid", "iditarod",
+  "butcher (2016)", "devour idle", "mark butcher", "susan butcher", "terry butcher", "butcher grid", "iditarod",
 ]
 
 [search]
@@ -53,7 +53,9 @@ mirror_min_new_share = 0.25
 [sources.reddit]
 enabled = true
 queries = ["\"butcher hero\"", "\"hook n chew\"", "\"butcher hero\" boss tower"]
-subreddits = ["ButcherHero_HooknChew", "ButcherHero", "Butcher_hero_ViRoMax", "DevourIdleRPG"]
+# Game communities: everything posted here is about the game. r/DevourIdleRPG is a look-alike game, not this one:
+# its posts count only when they name Butcher Hero.
+subreddits = ["ButcherHero_HooknChew", "ButcherHero", "Butcher_hero_ViRoMax", "ButcherHero_SaveFile"]
 max_items = 100
 
 [sources.youtube]

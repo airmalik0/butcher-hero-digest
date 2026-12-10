@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from datetime import UTC, datetime
 
 from .ai import AIClient
@@ -11,7 +12,7 @@ from .cluster import Clusterer
 from .config import Config
 from .fetcher import Fetcher
 from .filters import Classifier, near_duplicate
-from .issue import build_issue, score_items
+from .issue import build_issue, prioritize
 from .models import SourceResult
 from .sources import SourceContext, all_sources
 from .store import Store, iso
@@ -123,7 +124,8 @@ def summarize(cfg: Config, store: Store, record: bool) -> dict:
         "pending": 0,
     }
     pending = [(row, store.card_items(row["card_id"])) for row in store.pending_cards()]
-    pending.sort(key=lambda p: -score_items(p[1]))  # the free quota goes to the topics that make the page
+    cached = dict(pending)
+    pending = [(row, cached[row]) for row in prioritize([r for r, _ in pending], lambda r: cached[r])]
     budget = cfg.ai.max_cards_per_run
     stopped = ""
     for row, card_items in pending:
@@ -165,7 +167,7 @@ def run(cfg: Config, now: datetime | None = None, only: list[str] | None = None,
         results = collect(cfg, fetcher, store, now, only)
         new_items = ingest(cfg, store, results, run_id, now)
         cl = cluster(cfg, store, new_items, run_id, now)
-        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record")
+        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record" or bool(os.environ.get("DIGEST_RECORD_AI")))
         sources = {
             r.name: {"ok": r.ok, "error": r.error, "note": r.note, "backend": r.backend, "found": len(r.items)}
             for r in results
