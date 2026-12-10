@@ -108,15 +108,46 @@ class AIClient:
         return answer
 
 
+# Error codes OpenAI-compatible providers (Gemini, Groq, OpenRouter, OpenAI, Ollama) put in error.status/code/type.
+KNOWN_ERROR_CODES = {
+    "RESOURCE_EXHAUSTED",
+    "INVALID_ARGUMENT",
+    "PERMISSION_DENIED",
+    "UNAUTHENTICATED",
+    "FAILED_PRECONDITION",
+    "NOT_FOUND",
+    "UNAVAILABLE",
+    "INTERNAL",
+    "DEADLINE_EXCEEDED",
+    "rate_limit_exceeded",
+    "invalid_request_error",
+    "insufficient_quota",
+    "invalid_api_key",
+    "authentication_error",
+    "permission_error",
+    "model_not_found",
+    "context_length_exceeded",
+    "server_error",
+    "service_unavailable",
+}
+
+
 def error_label(r: httpx.Response) -> str:
-    """Only the provider's error code goes to the page and the committed state, never the raw body: a custom
-    AI_BASE_URL (a proxy, a self-hosted gateway) may echo anything back."""
+    """Only a known provider error code goes to the page and the committed state, never the raw body or any other
+    string from it: a custom AI_BASE_URL (a proxy, a self-hosted gateway) may echo anything back, the key included."""
     try:
         err = r.json().get("error") or {}
     except (ValueError, AttributeError):
         return ""
-    code = err.get("status") or err.get("code") or err.get("type") if isinstance(err, dict) else None
-    return f" ({code})" if isinstance(code, str | int) and re.fullmatch(r"[\w.-]{1,40}", str(code)) else ""
+    if not isinstance(err, dict):
+        return ""
+    for field in ("status", "code", "type"):
+        value = err.get(field)
+        if isinstance(value, str) and value in KNOWN_ERROR_CODES:
+            return f" ({value})"
+        if isinstance(value, int) and not isinstance(value, bool) and 400 <= value <= 599:
+            return f" ({value})"
+    return " (ошибка провайдера)"
 
 
 def retry_delay(r: httpx.Response, default: float) -> float:

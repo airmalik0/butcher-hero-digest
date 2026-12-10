@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import dataclasses
+
 import httpx
 import pytest
 from conftest import make_item, read_issue, run
@@ -155,8 +157,26 @@ def test_provider_error_body_is_not_copied_to_the_page():
     from digest.ai import error_label
 
     request = httpx.Request("POST", "https://ai.example/v1/chat/completions")
-    echo = httpx.Response(
-        400, json={"error": {"code": "bad_request", "message": "echo: secret-header-value"}}, request=request
+    quota = httpx.Response(429, json={"error": {"code": 429, "status": "RESOURCE_EXHAUSTED"}}, request=request)
+    assert error_label(quota) == " (RESOURCE_EXHAUSTED)"
+    echo = httpx.Response(400, json={"error": {"code": "bad_request", "message": "echo"}}, request=request)
+    assert error_label(echo) == " (ошибка провайдера)"
+    assert error_label(httpx.Response(502, text="<html>gateway</html>", request=request)) == ""
+
+
+def test_key_echoed_by_the_provider_never_reaches_the_error_text(cfg, monkeypatch):
+    """A gateway that puts the key itself into every error field: the key must not reach the page or the state."""
+    from digest import ai
+    from digest.ai import AIBadAnswer, AIClient
+
+    key = "AIzaSyD-" + "x" * 31  # 39 characters, the shape of a Gemini key; not a real one
+    monkeypatch.setenv("AI_API_KEY", key)
+    body = {"error": {"status": key, "code": key, "type": key, "message": key}}
+    monkeypatch.setattr(
+        ai.httpx, "post", lambda *a, **kw: httpx.Response(418, json=body, request=httpx.Request("POST", "https://x"))
     )
-    assert error_label(echo) == " (bad_request)"
-    assert error_label(httpx.Response(502, text="<html>secret-header-value</html>", request=request)) == ""
+    settings = dataclasses.replace(cfg.ai, api_key=key, min_interval_seconds=0, replay=False)
+    client = AIClient(settings, cfg.fixtures_dir)
+    with pytest.raises(AIBadAnswer) as exc:
+        client.complete_json("system", "user", "k")
+    assert key not in str(exc.value) and "x" * 31 not in str(exc.value)
