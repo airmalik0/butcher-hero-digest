@@ -1,0 +1,4969 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T14:38:36+00:00",
+ "runs": 2,
+ "mode": "record:summarize",
+ "sources": {
+  "reddit": {
+   "ok": true,
+   "error": "",
+   "note": "reddit.com отказал (HTTP 403), данные через зеркало PullPush; без ответа 3 запросов (HTTP 503)",
+   "backend": "pullpush",
+   "found": 325,
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  },
+  "youtube": {
+   "ok": true,
+   "error": "",
+   "note": "",
+   "backend": "yt-dlp",
+   "found": 35,
+   "title": "YouTube",
+   "checked_ok_earlier": false
+  },
+  "news": {
+   "ok": true,
+   "error": "",
+   "note": "",
+   "backend": "google+bing rss",
+   "found": 19,
+   "title": "Игровые сайты и блоги",
+   "checked_ok_earlier": false
+  },
+  "steam": {
+   "ok": true,
+   "error": "",
+   "note": "обзоров нет: игра в Steam ещё не вышла",
+   "backend": "steamcommunity",
+   "found": 10,
+   "title": "Steam",
+   "checked_ok_earlier": false
+  },
+  "x": {
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ },
+ "unverified": [
+  {
+   "name": "x",
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ ],
+ "all_checked": false,
+ "ai": {
+  "provider": "generativelanguage.googleapis.com",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "live",
+  "ok": true,
+  "error": "",
+  "done": 1,
+  "failed": 0,
+  "pending": 0
+ },
+ "cards": [
+  {
+   "card_id": "fcbf55eb4b0f",
+   "headline": "Обсуждение бага с выпадением обычных предметов",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают проблему с перком Common Item Drops в Древе Душ после обновления 2.0.4, из-за которой после убийств выпадает меньше предметов, чем ожидалось. В ходе обсуждения выясняется, что это не баг, а механика: увеличенный дроп быстрее расходует заряды спавнера. Участники сходятся во мнении, что описание этого нюанса в игре недостаточно четкое.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Игрок Spare_Pride580 сообщил, что получал 4 копии предметов и 24 зеленые души, а стал получать 1 копию и 6 душ после обновления до версии 2.0.4",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Игрок Spare_Pride580 приложил две ссылки на изображения-скриншоты",
+     "refs": [
+      4,
+      5
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор поста считает проблему багом или по крайней мере недоработкой, так как нигде не написано, что расход зарядов зависит от улучшений дропа",
+     "refs": [
+      1,
+      8,
+      14
+     ]
+    },
+    {
+     "text": "Li21lt объясняет, что увеличение количества копий за убийство просто быстрее тратит заряды спавнера",
+     "refs": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "YoodelsTM считает хорошим то, что из-за повышенного дропа не приходится сидеть на одном враге по 15 раз",
+     "refs": [
+      11
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "После улучшения Common Item Drops (Lv. 1/1) в Древе Душ эффект срабатывает нестабильно, и после убийств выдается лишь одна копия предметов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    3,
+    8,
+    9,
+    14
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "notorious_jaywalker",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/",
+     "title": "Common items drop bug?",
+     "excerpt": "I'd like to call attention to the fact, that after you unlock/upgrade Common Item Drops (Lv. 1/1) in your Souls Tree, the effect oftentime fails to take place, and you get only one copy of the common items after kills. Is this intentional, or a bug?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Ok-Feedback-9776",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/pete8f1/",
+     "title": "Common items drop bug?",
+     "excerpt": "Mistery solved",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Spare_Pride580",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/petutw3/",
+     "title": "Common items drop bug?",
+     "excerpt": "I think it's bug because I remember very much that I was getting 4 copies and 24 green souls from these guys, now copy and 6souls \nand that all happened only after I updated to the new version 2.0.4",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Spare_Pride580",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/petuwwz/",
+     "title": "Common items drop bug?",
+     "excerpt": "https://preview.redd.it/1ap2ndrmifuh1.jpeg?width=1170&format=pjpg&auto=webp&s=5f0ec9c4dd66fccc341bacb0d9a7c244bac2e2fb",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Spare_Pride580",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/petuy3y/",
+     "title": "Common items drop bug?",
+     "excerpt": "https://preview.redd.it/ms4vrzloifuh1.jpeg?width=1170&format=pjpg&auto=webp&s=c91b96dcf731838f1ed0b6299469154042c65b80",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Li21lt",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peu9vjw/",
+     "title": "Common items drop bug?",
+     "excerpt": "Yup it’s depend on how many charges left 👏🏻",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "notorious_jaywalker",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peudbn0/",
+     "title": "Common items drop bug?",
+     "excerpt": "What, so the more items they drop after upgrades the fewer the respawn?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "notorious_jaywalker",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peudleb/",
+     "title": "Common items drop bug?",
+     "excerpt": "Thanks, looks right. Its still a problem in my opinion because its written nowhere that the last respawn should drop the original amounts.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Li21lt",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peuea1p/",
+     "title": "Common items drop bug?",
+     "excerpt": "Not exactly, but you do them faster each time they spawn. \nIf the spawner have 6 charges you kill them 6 times. \n After you increase the drop you can kill them 3 times total of 6 charges 2 per kill",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 10,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Li21lt",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peufvbw/",
+     "title": "Common items drop bug?",
+     "excerpt": "Yeah there some info are not clear enough",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 11,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "YoodelsTM",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peugqfg/",
+     "title": "Common items drop bug?",
+     "excerpt": "I mean you can upgrade the spawn amount quite a lot later on I would not want to camp one enemy 15 times",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 12,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "notorious_jaywalker",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peuttgn/",
+     "title": "Common items drop bug?",
+     "excerpt": "Really? How did you notice it?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 13,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Li21lt",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/peuwnyl/",
+     "title": "Common items drop bug?",
+     "excerpt": "More copies per kills = Consume More charges",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 14,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "notorious_jaywalker",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gd3j/common_items_drop_bug/pev5ih9/",
+     "title": "Common items drop bug?",
+     "excerpt": "Well, this is quite a significant detail; they really should have included it in the description of the upgrade.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 14,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 9.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a6389bdd2db0",
+   "headline": "Ролики о взломе и получении бесплатных гемов в Butcher Hero",
+   "type": "ролик",
+   "summary": "Авторы трех видео на YouTube обсуждают методы получения бесплатных гемов, промокоды и различные способы «взлома» для быстрой прокачки в Butcher Hero на iOS и Android. В роликах обещают подсказать способы обойти донат или получить крупные пакеты игровой валюты.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Автор gdoulou60 утверждает, что метода реального взлома нет, а бесплатные гемы удается раздавать благодаря спонсорам, купившим игровые пакеты для активации по кодам.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Автор BN Technique заявляет о 100% легитимности своего метода получения бесплатных гемов и обещает значительный прирост заработка в игре.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Автор MintMermaid исследует актуальные методы получения бесплатных гемов, промокоды и способы прогресса без реальных вложений.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-10-12",
+   "last_date": "2026-12-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "gdoulou60",
+     "date": "2026-10-12",
+     "url": "https://www.youtube.com/watch?v=JzFrwLelq8Y",
+     "title": "Butcher Hero Hack 2026 ✅ How to Get Unlimited Free Gems 🎁 Butcher Hero Promo Codes (iOS & Android)",
+     "excerpt": "Butcher Hero hack to get promo codes. Butcher Hero codes for free gems 2026. iOS & Android.\n\nYo guys, time to talk about how to get 900k free gems in butcher hero. I know i called it hack but i have to mention this is NOT a real hack. It just feels like cheating and that's why…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "BN Technique",
+     "date": "2026-11-04",
+     "url": "https://www.youtube.com/watch?v=QVjUJHToQns",
+     "title": "Butcher Hero Hack - Get Unlimited Gems In Butcher Hero . Butcher Hero Hack Ios & Android",
+     "excerpt": "Hi! Warm welcome to our channel. Are you finding the tricks to get Butcher Hero unlimited gems? How do you get them without paying anything. Today In my video tutorial, we will guide you on how to quickly and effortlessly how to get unlimited gems in Top Butcher Hero hack mod…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "MintMermaid",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=EeAS9-xQZVw",
+     "title": "Butcher Hero Hack 2026 💎 How to Get FREE Gems – Unlimited Gems? (iOS & Android)",
+     "excerpt": "Butcher Hero Hack 2026 💎 How to Get FREE Gems – Unlimited Gems? (iOS & Android)\n\nLooking for a Butcher Hero Hack 2026 and wondering how to get FREE Gems in Butcher Hero: Hook'n'Chew RPG on iOS and Android? In this video, we explore the latest gems methods, promo codes, rewards…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 3,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 8.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a5bd9a77c9bf",
+   "headline": "Гайды по старту, прокачке и кузнецу от ViRoMax",
+   "type": "гайд",
+   "summary": "Блогер ViRoMax выпустил серию видеороликов с руководствами по игре. В первом видео показан старт с нуля, поиск зелёного топора и ножа, а также битва с големом. Второй ролик посвящен актуальной версии 2.1.5: автор разбирает приоритеты прокачки характеристик, тактику кайта у фонстана и прохождение ивентов после нерфа Эгиды и молота. Третье видео представляет собой обзор механики кузнеца, где автор сравнивает две версии интерфейса из A/B-теста.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре доступен старт с базовым топором, поиск начальных квестов и секретного сундука.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "На локациях можно находить зелёный топор, второй слот для оружия, нож для двойного оружия и сундуки на скалах.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Вышло обновление 2.1.5, в котором был проведен нерф Эгиды и молота.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "В игре проводится A/B-тестирование: у игроков различается интерфейс кузнеца (первая версия с окном заточки и древом навыков за кружки против второй компактной версии за кристаллы).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-10-19",
+   "last_date": "2026-12-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ViRoMax",
+     "date": "2026-10-19",
+     "url": "https://www.youtube.com/watch?v=quAWoeQNQrw",
+     "title": "Butcher hero: Путь новичка №1 — С одним топором против всех. Гайд, старт",
+     "excerpt": "Всем привет! Подписывайте на канал, ставьте лайк, делитесь своим мнением в комментариях. Хорошего дня!\n\nЭто место, где игры становятся чем-то большим, чем просто картинка на экране. 🕹️ Мы исследуем удивительные миры, обсуждаем интересные сюжеты и отдыхаем в хорошей компании. ☕…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ViRoMax",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=dhdWSOE3sZ4",
+     "title": "Butcher hero: Гайд для новичков 2.0. Советы, прокачка",
+     "excerpt": "Всем привет! Подписывайте на канал, ставьте лайк, делитесь своим мнением в комментариях. Хорошего дня!\n\nЭто место, где игры становятся чем-то большим, чем просто картинка на экране. 🕹️ Мы исследуем удивительные миры, обсуждаем интересные сюжеты и отдыхаем в хорошей компании. ☕…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ViRoMax",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=Vgcqcrsyk2o",
+     "title": "Butcher hero: Гайд по кузнецу. Обзор",
+     "excerpt": "Всем привет! Подписывайте на канал, ставьте лайк, делитесь своим мнением в комментариях. Хорошего дня!\n\nЭто место, где игры становятся чем-то большим, чем просто картинка на экране. 🕹️ Мы исследуем удивительные миры, обсуждаем интересные сюжеты и отдыхаем в хорошей компании. ☕…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 3,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 8.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "d5bf3ac3316d",
+   "headline": "Проблемы с зачисткой 15-го острова и поиском вкладки бонусов",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают трудности с получением статуса полной зачистки на 15-м острове. Часть пользователей делится советами, где найти вкладку с боевыми бонусами в рюкзаке, а другие жалуются на бесконечный спавн скелетов и возможные баги.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Путь к боевым бустам: Backpack -> Info button -> Combat boost (last one).",
+     "refs": [
+      6
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Некоторые элементы на карте, например деревья, могут скрывать оставшиеся цели.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Возле босса на 15-м острове есть точка бесконечного спавна скелетов без таймера и счетчика оставшихся мобов.",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "text": "Смысл бонуса за зачистку непонятен, так как он дает прирост только для конкретного острова, а не для всей игры.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "text": "Игрок считает, что 15-й остров багнут, или что жнец засчитывается как часть острова.",
+     "refs": [
+      9
+     ]
+    },
+    {
+     "text": "Игрок на 14-м острове с трудом побеждает 7 противников из 26, боится 15-го острова и жалуется на смену типа оружия с молотов на adagas (кинжалы).",
+     "refs": [
+      10
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "Невозможно получить статус полного прохождения («all clear») на 15-м острове.",
+     "refs": [
+      5,
+      9
+     ]
+    },
+    {
+     "text": "Бесконечный спавн скелетов рядом с боссом на 15-м острове без счетчика оставшихся врагов.",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "1sh0t1b33r",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/peweubv/",
+     "title": "",
+     "excerpt": "Did you kill everything until nothing else can be killed?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Traditional-Prize696",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pewf0qk/",
+     "title": "",
+     "excerpt": "Yep",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "techierealtor",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pewfgj6/",
+     "title": "",
+     "excerpt": "I’m guessing there’s one thing left. Not you’re doing anything wrong but Ive seen some of the things on the map will hide a tree or something you might be missing",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Zippo963087",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pewl3y8/",
+     "title": "",
+     "excerpt": "Lol I have never even seen this tab before. Where is it?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "gorillamg",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pewq4q1/",
+     "title": "",
+     "excerpt": "I’ve got the same problem. Never get the “all clear” on island 15",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "xgtx14",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pewwlww/",
+     "title": "",
+     "excerpt": "Backpack -> Info button -> Combat boost (last one)",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "werewolfxs",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pex3bhy/",
+     "title": "",
+     "excerpt": "There is a spot that spawn Skelly's, close to the boss, they never stop, no matter how many you kill and doesn't show a timer with numbers of mobs left.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Frosty-Issue-5877",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pexng9l/",
+     "title": "",
+     "excerpt": "What’s the point of this. By the time we are clearing the island it’s giving us an increase on the specific island not the whole game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "mCopps",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/pey5o2j/",
+     "title": "",
+     "excerpt": "Island 15 is bugged from what I’ve seen on his sub. My other idea is hat the reaper counts as on island 15",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 10,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "paumos",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1suct/island_nr15/peyhtv6/",
+     "title": "",
+     "excerpt": "Ingresssei na ilha 14 tem 3 dias. Estou abismado com o nível de poder dos oponentes. São cerca de 26 inimigos e eu só consigo, com muita dificuldade, derrotar 7. 😂😂😂😂\nTenho até medo da ilha 15!\nQual é o tipo de arma que se usa na ilha 15? \nNa 13 eu apostei nos martelos, mas na…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 10,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 7.5,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "c41f965cbd53",
+   "headline": "Обсуждение бага с таймером голема и редактирования сейвов",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают баг с таймером голема и способы его изменения через редактирование файла game_data.bin с помощью ПК. Пользователи просят подсказать конкретные строки кода для правки, а владельцы iPhone отмечают, что на iOS этот метод не работает.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Too bad I’m on iPhone and it won’t work for me",
+     "refs": [
+      5
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "Butcherhero Golem Time Glitch",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero"
+   ],
+   "first_date": "2026-08-26",
+   "last_date": "2026-09-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "fjantelov",
+     "date": "2026-08-26",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p5z01su/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "How did you do it?",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "RideTimely1154",
+     "date": "2026-08-26",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p5z1jhe/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "By editing the game_data.bin file.\nYou need a pc for it.",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "fjantelov",
+     "date": "2026-08-26",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p61ncn7/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "Do you remember which lines?",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "Free_Isopod3551",
+     "date": "2026-08-27",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p69pdgw/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "How to fix it?",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "ikoss",
+     "date": "2026-08-28",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p6dp15e/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "He means editing the save file. But why stop there? Too bad I’m on iPhone and it won’t work for me",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "Free_Isopod3551",
+     "date": "2026-08-28",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p6ewhyu/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "But how editing it? What part of the code must be edited? Someone can show me???",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero",
+     "author": "idestro_12",
+     "date": "2026-09-09",
+     "url": "https://www.reddit.com/r/ButcherHero/comments/1vs7d2d/butcherhero_golem_time_glitch/p8o6ggm/",
+     "title": "Butcherhero Golem Time Glitch",
+     "excerpt": "Can you share it?",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 7,
+   "thread_updates": 7,
+   "reacts_to": null,
+   "score": 6.75,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "5a8c3b068e66",
+   "headline": "Обсуждение способа фарма големов через изменение времени",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают метод бесконечного спавна големов с помощью манипуляций с системным временем устройства во время события. Участники делятся советами по безопасному переведению часов и предупреждают о возможных проблемах с дейликами и рудой.",
+   "debate": {
+    "sides": [
+     {
+      "position": "Изменять время и дни для фарма големов удобно, если делать это через прошедшие даты",
+      "arguments": [
+       "Можно заспавнить много големов в одном месте, меняя время вперед и назад",
+       "Если включать событие задним числом, можно сохранить награды, камни и избежать сброса дейликов"
+      ],
+      "refs": [
+       2,
+       7,
+       8,
+       9
+      ]
+     },
+     {
+      "position": "Манипуляции со временем ломают прогресс в игре",
+      "arguments": [
+       "Изменение времени сбивает ежедневные задания (дейлики) и добычу руды",
+       "Смена лиги (например, переход из платиновой в алмазную) при манипуляциях со временем может оказаться ошибкой"
+      ],
+      "refs": [
+       5,
+       6
+      ]
+     }
+    ],
+    "new": null
+   },
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Фармить големов имеет смысл теоретически до бесконечности в рамках 2-часового лимита события, но после сбора всех наград это нужно только для массовой прокачки статов",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Менять дни проще, чем переводить час вперед, а затем назад",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "Манипуляции со временем сбивают дейлики и добычу руды",
+     "refs": [
+      5,
+      6
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "defiedxlogic",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peugsqe/",
+     "title": "",
+     "excerpt": "How many times can we do this at a time?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "ElRodoKlk07",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peuxzud/",
+     "title": "",
+     "excerpt": "No es necesario tener el portal abierto, solamente cuando empieces el evento te vas al jefe dejas que te mate y cuando te estes yendo al pozo cambias la hora a una más **(por ejemplo si son las 10 pones las 11)**, vuelves al juego y después vuelves a cambiar una hora antes…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "IWIKNataliePortman",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/pev4kxx/",
+     "title": "",
+     "excerpt": "Theoretically ad infinitum as long as you don't exceed the overarching event 2 hour time limit: however, once you have reaped all of the rewards from the event it's kind of pointless to keep spawning golems unless you're trying to farm stats en masse I suppiose.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Ymasake",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/pew9tky/",
+     "title": "",
+     "excerpt": "Дни проще менять, чем час в перёд, потом час назад.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "BicycleObjective6246",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peynm2h/",
+     "title": "",
+     "excerpt": "But this will mess up your dailies and ores, right?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "srgnsRdrs2",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peyoq5t/",
+     "title": "",
+     "excerpt": "Yea. I just did that for platinum league and now I’m in diamond. That was a mistake",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Ymasake",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peypcw2/",
+     "title": "",
+     "excerpt": "Событие включаю задним числом)",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Ymasake",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peyplr4/",
+     "title": "",
+     "excerpt": "Сначало включи прошедший день, не мотай дни в перёд и тогда сохранишь камни и прочее",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Ymasake",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0zglz/думаю_лучший_способ_фарма_големов_i_think_this_is/peypyym/",
+     "title": "",
+     "excerpt": "Снимал 8 числа, а событи было от 2 числа, то есть все награды сохранил",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 9,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 6.75,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "72298e8506c1",
+   "headline": "Гайды по Butcher Hero от Game Hydro с советами и стратегиями",
+   "type": "гайд",
+   "summary": "Авторы канала Game Hydro выпустили два видеоролика с советами, читами и стратегиями для Butcher Hero: Hook 'n Chew RPG. В первом гайде разбираются победы над сильными боссами, способы получения гемов, повышение здоровья и атаки, а также разблокировка оружия и зон. Второй ролик предлагает углубленные советы по фарму, использованию брони Mushroommancer, тактикам убийства боссов и переходу между лигами от бронзовой до алмазной.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видеоматериалах даются советы по победе над сложными боссами и способам получения гемов.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Первый гайд охватывает вопросы повышения здоровья и атаки, а также разблокировки всех областей и оружия.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Второй видеоролик содержит информацию о броне Mushroommancer и продвинутых техниках фарма.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Во втором гайде рассматриваются вопросы выбора брони для фарма, моменты перехода в серебряную, золотую или алмазную лиги, а также сведения о кристаллах и жеодах.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-19",
+   "last_date": "2026-12-06",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=T-inugKJx2k",
+     "title": "Butcher Hero: Hook ‘n Chew RPG - Tips, Cheats, and Strategy Guide!",
+     "excerpt": "We give tips for Butcher Hero: Hook ‘n Chew RPG including how to beat tough bosses that are stronger than you, more gems, how to boost your health and attack high, unlock all areas and weapons, and more!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-06",
+     "url": "https://www.youtube.com/watch?v=To2sE0K6N3o",
+     "title": "Butcher Hero: Hook ‘n Chew RPG: DEEPER Tips and Cheats Guide!",
+     "excerpt": "We give you more advanced tips for Butcher Hero including Mushroommancer armor, advanced farming techniques and more boss killing techniques, which armor to use when farming, when to advance to silver or gold or diamond league and when to stay bronze, crystal and geode info,…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 6.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "832dfef1eb09",
+   "headline": "Быстрый фарм големов в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показан способ быстрого фарма 800 кристаллических големов за 40 минут в ежедневном ивенте. Автор предупреждает, что этот метод работает в версии 2.0.4, но уже неактуален для версии 2.1.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Метод быстрого фарма 800 кристаллических големов за 40 минут работает в версии 2.0.4",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Метод фарма големов не работает в версии 2.1",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Показан способ быстрого фарма големов в ежедневном ивенте и указано ограничение по версиям игры",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-10-06",
+   "last_date": "2026-10-06",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Simargl Svarozhich",
+     "date": "2026-10-06",
+     "url": "https://www.youtube.com/watch?v=8SlnTxgu4l0",
+     "title": "Butcher Hero 800 Golems in 40 minutes",
+     "excerpt": "⚠️ Notice: this method works in version 2.0.4, but no longer works in version 2.1.\n\nHow to quickly farm Crystal Golems in the daily event.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0
+  },
+  {
+   "card_id": "c2f69b9c7777",
+   "headline": "Обсуждение даты выхода Butcher Hero на ПК",
+   "type": "обсуждение",
+   "summary": "Игроки в Steam обсуждают дату релиза игры на персональных компьютерах. Один из пользователей заметил появление информации о выходе в первом квартале 2027 года.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В Steam появилась информация о дате выхода: 1 квартал 2027 года",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Хочу сыграть на ПК, на телефоне уже открыл 9 мест",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Да ее бесконечно можно ждать",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Ураааа!!",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-10-06",
+   "last_date": "2026-11-18",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "БУДДА",
+     "date": "2026-10-06",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/563667534781547796/#c587313700791525802",
+     "title": "Дата выхода",
+     "excerpt": "Нету но тоже хочу сыграть на пк на телефоне уже 9 мест открыл",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "vasilevalex",
+     "date": "2026-11-13",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/563667534781547796/#c563673245657994954",
+     "title": "Дата выхода",
+     "excerpt": "да ее бесконечно можно ждать",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "Elastixman",
+     "date": "2026-11-18",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/563667534781547796/#c563673880625976426",
+     "title": "Дата выхода",
+     "excerpt": "Ураааа!! появилось \"1 КВАРТАЛ 2027 ГОДА\"\n «",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 3,
+   "thread_updates": 3,
+   "reacts_to": null,
+   "score": 3.75,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "1680f7a096a7",
+   "headline": "Связка Steam и мобильных сохранений",
+   "type": "обсуждение",
+   "summary": "Игрок предлагает связать версию игры в Steam с мобильными облачными сохранениями. Это позволит играть на телефоне в дороге и продолжать игру на ПК дома.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Нужно подключить стямовскую версию игры к мобильным облачным сохранениям для игры на ПК и телефоне",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-08-20",
+   "last_date": "2026-08-20",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "tumann93",
+     "date": "2026-08-20",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/582804312418466445/#c587309530805895282",
+     "title": "Коллекционные карточки",
+     "excerpt": "И ещё по поводу автосохранения - нужно подключить стимовскую версию игры к мобильным облячным сохранениям. Что бы можно было играть в дороге используя телефон, а дома продолжить игру на ПК.",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 1,
+   "reacts_to": null,
+   "score": 2.25,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "bbb48432ba0f",
+   "headline": "Реакция игрока на возможную версию для iOS",
+   "type": "обсуждение",
+   "summary": "Игрок оставил короткий комментарий в старой ветке обсуждения в Steam. Он выразил сожаление по поводу возможного появления игры на iOS.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Игрок считает, что выход игры на iOS был бы плохой идеей.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-11-05",
+   "last_date": "2026-11-05",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "boneking",
+     "date": "2026-11-05",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/216888303627085009/#c563672718158941374",
+     "title": "IOS user of this game",
+     "excerpt": "god that would suck",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 1,
+   "reacts_to": null,
+   "score": 2.25,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "1ce4d4b744af",
+   "headline": "Гайд по Butcher Hero: секретные сундуки, эволюция оружия и добыча геммов",
+   "type": "гайд",
+   "summary": "Во втором гайде по Butcher Hero рассматриваются продвинутые стратегии для ускорения прогресса. Автор рассказывает, как получить бесплатную премиум-валюту через профиль и события, найти спрятанные сундуки на старых островах и использовать механику эволюции оружия.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Достижение Crystal Hunter приносит 1000 геммов за победу над 50 кристальными големами в течение 30 дней подряд",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Достижение Metamorphosis дает 250 геммов за прохождение события с пятью различными перками",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Достижение Marathoner дает случайный мифический аксессуар после 50 успешных прохождений события",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Мифический аксессуар Gem Ring дает шанс зарабатывать бесплатные геммы при победе над врагами или боссами",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Бесплатно полученные геммы не повышают VIP-уровень игрока, так как он привязан к реальным покупкам",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Для эволюции обычного оружия требуется 100 экземпляров, зеленого и синего — по 130, эпического — 110",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Многие механики в игре объясняются на удивление плохо",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Возвращение в старые локации за оружием и исследование пропущенных областей дают полезные возможности для развития при застое на боссах",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Check-App"
+   ],
+   "first_date": "2026-11-27",
+   "last_date": "2026-11-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "article",
+     "kind_label": "статья",
+     "source": "news",
+     "platform": "Check-App",
+     "author": "Check-App",
+     "date": "2026-11-27",
+     "url": "https://www.check-app.de/2026/11/27/butcher-hero-kostenlose-gems-versteckte-schatztruhen-und-tricks-gegen-fast-unbesiegbare-bosse/",
+     "title": "Butcher Hero: Kostenlose Gems, versteckte Schatztruhen und Tricks gegen fast unbesiegbare Bosse",
+     "excerpt": "Irgendwann kommt in Butcher Hero: Hook ’n’ Chew RPG der Moment, an dem sich die bisherigen Spielgewohnheiten als ziemlich ineffizient herausstellen. Du hast zahlreiche Gegner besiegt, deine Waffen verbessert und mehrere Inseln freigeschaltet. Trotzdem steht da dieser eine Boss,…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b867e0e00dd4",
+   "headline": "Гайд по фарму в Butcher Hero: почему выгоднее бить деревья, а не боссов",
+   "type": "гайд",
+   "summary": "Авторы предлагают фармить постоянные улучшения на сложных островах, уничтожая деревья и объекты вместо сильных врагов. Это позволяет получать ценные бонусы к характеристикам вроде здоровья, защиты и уклонения без риска быстро погибнуть от сильных мобов. Также в материале разбираются особенности оружия, тактика Hit-and-Run и поведение разных типов противников при преследовании.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Деревья в игре могут иметь огромный запас здоровья, но не атакуют игрока в ответ.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "На отдаленных островах (например, в полярном аванпосте) можно получить деревья, дающие 600-700 HP, 50 к защите, 12 к регенерации здоровья или 4 очка уклонения.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В игре есть функция автоматического выбора оружия с высоким DPS через символ звезды в меню снаряжения.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Солдаты часто быстро прекращают преследование, в то время как конные противники, драконы и мобы с восклицательным знаком преследуют игрока дольше и настойчивее.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Подробный разбор стратегии раннего доступа к сложным островам ради фарма пассивных бонусов с объектов окружения.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Check-App"
+   ],
+   "first_date": "2026-12-07",
+   "last_date": "2026-12-07",
+   "items": [
+    {
+     "n": 1,
+     "kind": "article",
+     "kind_label": "статья",
+     "source": "news",
+     "platform": "Check-App",
+     "author": "Check-App",
+     "date": "2026-12-07",
+     "url": "https://www.check-app.de/2026/12/07/butcher-hero-farming-guide-warum-du-auf-schwierigen-inseln-zuerst-baeume-statt-bosse-farmen-solltest/",
+     "title": "Butcher Hero Farming Guide: Warum du auf schwierigen Inseln zuerst Bäume statt Bosse farmen solltest",
+     "excerpt": "Du kommst in Butcher Hero: Hook ’n’ Chew RPG einfach nicht mehr weiter? Der nächste Boss hat absurd viele Lebenspunkte, deine Waffen verursachen zu wenig Schaden und selbst nach mehreren Farming-Runden auf den bisherigen Inseln scheint sich dein Charakter kaum noch zu…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "665b38f2c2f2",
+   "headline": "Успех Butcher Hero и особенности геймплея",
+   "type": "статья",
+   "summary": "Игра Butcher Hero от Multicast Games стала хитом среди idle RPG с ежемесячным доходом более 16 миллионов долларов. Успех обусловлен механикой «抓取吞噬» (Hook’n’Chew), сочетающей автоматический и ручной геймплей. Авторы статьи анализируют ключевые особенности проекта, а также отмечают возникающие проблемы с балансом и монетизацией.",
+   "debate": {
+    "sides": [
+     {
+      "position": "Позиция критиков и части игроков",
+      "arguments": [
+       "Увеличение времени перезарядки спавна монстров в обновлениях создает нагрузку на бесплатных игроков",
+       "Длительное ожидание ресурсов (более 20 часов на некоторых точках) вызывает поток негативных отзывов в Google Play"
+      ],
+      "refs": [
+       1
+      ]
+     }
+    ],
+    "new": "Подняты вопросы о том, сможет ли студия справиться с неизбежным ростом числовых показателей и удержать интерес аудитории в будущем."
+   },
+   "facts": [
+    {
+     "text": "Разработчик игры — кипрская студия Multicast Games.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В американском магазине приложений игра занимает 5-е место в бесплатном сегменте RPG.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "За последние 30 дней игра набрала 1,75 млн загрузок, а месячный доход превысил 16 млн долларов.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В игре реализовано 17 независимых островов с фиксированными точками спавна монстров.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Каждые 10 уровней игры повышают силу босса, и его нужно победить один раз для разблокировки функции автозачистки.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Игра уже доступна для предварительной записи в Steam.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Механика Hook’n’Chew добавляет в жанр idle RPG интерактивность и снижает уровень однообразия по сравнению с классическими играми вроде AFK Arena.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Визуальная трансформация персонажа при поедании врагов дает сильную обратную связь и чувство прогресса.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор статьи провел детальный разбор причин финансового и игрового успеха Butcher Hero, выделив сильные стороны геймплея и обозначив потенциальные коммерческие и балансные риски для проекта.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "搜狐"
+   ],
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-08",
+   "items": [
+    {
+     "n": 1,
+     "kind": "article",
+     "kind_label": "статья",
+     "source": "news",
+     "platform": "搜狐",
+     "author": "搜狐",
+     "date": "2026-12-08",
+     "url": "https://www.sohu.com/a/1111782948_122001004",
+     "title": "月收入1600+万美元，小团队的“抓取吞噬”玩法凭什么在全球成为爆款？",
+     "excerpt": "在放置类RPG游戏的红海竞争中，塞浦路斯的小团队MulticastGames凭借其作品《Butcher Hero: Monster Idle RPG》脱颖而出，成为2026年下半年最引人注目的黑马。这款游戏在美区免费RPG榜单上稳居第5名，近30天的下载量达到了175万次，月收入更是超过了1600万美元。究竟是什么让这款小团队开发的游戏取得如此惊人的成绩？\n《Butcher…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": {
+      "url": "https://www.youtube.com/watch?v=qQJIBZlxNOo",
+      "title": "BC_SeedanceGameplay_001_UGC_001_1920x1080 | Butcher Hero Monster Idle RPG BC SeedanceGameplay 001"
+     },
+     "added_by_author": [
+      "月收入1600+万美元，小团队的“抓取吞噬”玩法凭什么在全球成为爆款？",
+      "在放置类RPG游戏的红海竞争中，塞浦路斯的小团队MulticastGames凭借其作品《Butcher Hero: Monster Idle RPG》脱颖而出，成为2026年下半年最引人注目的黑马。这款游戏在美区免费RPG榜单上稳居第5名，近30天的下载量达到了175万次，月收入更是超过了1600万美元。究竟是什么让这款小团队开发的游戏取得如此惊人的成绩？",
+      "《Butcher Hero》的核心机制是“抓取吞噬（Hook’n’Chew）”，这不仅是个简单的放置游戏，而是将挂机与手动操作结合的创新设计。玩家在游戏中扮演一位永远吃不饱的屠夫，通过甩出钩索将怪物拉入攻击范围，然后吞噬它们以获得永久属性加成。这种设定让玩家不仅能够享受挂机的轻松感，还能在关键时刻进行操作，增加了游戏的互动性。",
+      "与《AFKArena（剑与远征）》和《RAID：ShadowLegends》这类老牌放置RPG相比，后者主要依赖自动战斗和离线收益，而《Butcher Hero》则在玩法上实现了“半自动”的平衡，保证了玩家在战斗中的决策参与感。这种设计避免了传统放置游戏的乏味，增强了玩家的沉浸感和活跃度。",
+      "游戏的地图设计也极具特色，共设置了17座独立岛屿，每个岛屿都有固定的怪物生成点。玩家可以在这些岛屿上进行刷怪，获取资源，形成一个可以反复开采的“数值矿场”。这种设计保证了离线挂机状态下的收益，同时又能让玩家在主动游戏时体验到战斗的刺激。每个岛屿的Boss都有独特的战斗机制，迫使玩家必须亲自参与才能通关，这样的设计有效避免了游戏变成数值模拟器的可能。",
+      "吞噬机制的引入为游戏增添了新的层次，玩家在击杀怪物后不仅获得即时的属性加成，角色的外形也会随着吞噬数量的增加而发生变化，从小屠夫逐渐成长为巨型怪物。这样的视觉反馈让玩家体验到明显的成长感，增加了游戏的成就感和满足感。"
+     ]
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": {
+    "url": "https://www.youtube.com/watch?v=qQJIBZlxNOo",
+    "title": "BC_SeedanceGameplay_001_UGC_001_1920x1080 | Butcher Hero Monster Idle RPG BC SeedanceGameplay 001"
+   },
+   "score": 2.0
+  },
+  {
+   "card_id": "a7dc4f69f744",
+   "headline": "Скриншоты Butcher hero: hook'n'chew RPG",
+   "type": "статья",
+   "summary": "Доступен только заголовок материала, содержание не опубликовано.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "PlayGround.ru"
+   ],
+   "first_date": "2026-10-01",
+   "last_date": "2026-10-01",
+   "items": [
+    {
+     "n": 1,
+     "kind": "article",
+     "kind_label": "статья",
+     "source": "news",
+     "platform": "PlayGround.ru",
+     "author": "PlayGround.ru",
+     "date": "2026-10-01",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrMkd4QndwUkMwSFpyTlk5REpINzNLcDQ5M2lxQkdQMTlvMVU1RWdKNXM1d0NUVjAxcnpNZk02aUdVdFZmRDh2cXNsUWlpUkp5d05RNXNCRHZwM2w4NmNNX2lvaVFJMGZ0RFpWX3pFbDk?oc=5",
+     "title": "Скриншоты Butcher hero: hook'n'chew RPG",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "5b6bd07cbb99",
+   "headline": "Вопрос о привязке аккаунта между телефоном и Steam",
+   "type": "вопрос",
+   "summary": "Игрок интересуется, будет ли возможность связать мобильную версию Butcher Hero с версией игры в Steam.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-11-22",
+   "last_date": "2026-11-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "discussion",
+     "kind_label": "тема",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "buble_dudle",
+     "date": "2026-11-22",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/563674159937450289/",
+     "title": "Привязка",
+     "excerpt": "Возможно ли будет связать версию для телефона с версией в Steam?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "06e427cd4aed",
+   "headline": "Проблема с красной точкой уведомления напугала игроков",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают баг или странное поведение интерфейса, связанное с зависшей красной точкой уведомления, когда никого нет дома. Участники обсуждения сходятся во мнении, что это точка Жнеца (Reaper's dot), шутят про опасность и предлагают необычные способы решения проблемы.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Игроки определили зависшую красную точку как точку персонажа Reaper",
+     "refs": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Пользователь пошутил, что при виде этой точки можно умереть",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "text": "Игрок посоветовал шепнуть в микрофон телефона для решения проблемы",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "text": "Пользователь отметил, что движущиеся враги перемещаются, а точка нет, и посоветовал найти персонажа снаружи",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "Красная точка уведомления горит, но в интерфейсе никого нет",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "LecturePerfect6991",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/petxbdi/",
+     "title": "",
+     "excerpt": "That is the Reapers dot 😂",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "LecturePerfect6991",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/petxg7v/",
+     "title": "",
+     "excerpt": "That’s the Reapers dot. You‘ll notice him 😂",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Tasty-Fisherman9110",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/pety8qh/",
+     "title": "",
+     "excerpt": "Reaper. I hardly know her.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Relative_Candle_1921",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/petyq0t/",
+     "title": "",
+     "excerpt": "Reaper. I hardly know her.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "eamsdw",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/peugq5m/",
+     "title": "",
+     "excerpt": "when you see it, you might be dead",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "1sh0t1b33r",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/pexcpjl/",
+     "title": "",
+     "excerpt": "You need to whisper into your phones mic, mischief managed.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "imvijaygir",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1b8t4/who_is_missing_here_red_dot_but_nobody_home/pez2ne7/",
+     "title": "",
+     "excerpt": "The moving enemies move around but the dot does not, look around you will find someone, tell them to stay home, it's dangerous outside",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 7,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 5.25,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "be20c1a31e39",
+   "headline": "Ваншот боссов с броней Cogsmith Plate в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео показывает, как наносить триллионы урона и убивать боссов с одного удара в Butcher Hero. В гайде объясняется использование брони Cogsmith Plate с 16-го острова и выбор молота для максимального урона, что работает и в Башне боссов.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Броня Cogsmith Plate находится на 16-м острове",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Способ нанесения огромного урона с помощью брони Cogsmith Plate работает также в Башне боссов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Сборка блоков и использование брони Cogsmith Plate позволяют наносить триллионы урона и уничтожать боссов с одного удара",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор показал тактику ваншота боссов с использованием конкретного снаряжения с 16-го острова.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-06",
+   "last_date": "2026-11-06",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Simargl Svarozhich",
+     "date": "2026-11-06",
+     "url": "https://www.youtube.com/watch?v=GJtz1_C_IBE",
+     "title": "One-Shot Bosses! Insane Damage with Cogsmith Plate | Butcher Hero",
+     "excerpt": "Stack your blocks, unleash massive damage, and take down bosses in a single hit! Here’s how to use the Cogsmith Plate from island 16, choose your hammer, and hit for trillions of damage. Works in the Boss Tower too!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0
+  },
+  {
+   "card_id": "e31c7c7b6882",
+   "headline": "Гид по поиску первых 12 секретных сундуков в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показано, как получить первые 12 сокровищ в мирах с первого по седьмой и на десятом острове. Автор демонстрирует расположение секретных сундуков на локациях.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео демонстрируются первые 12 сундуков на островах 1, 2, 3, 4, 5, 6, 7 и 10.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор подготовил видеоинструкцию по сбору секретных сундуков на конкретных островах игры.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-01",
+   "last_date": "2026-12-01",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-01",
+     "url": "https://www.youtube.com/watch?v=IfGc6-kU59A",
+     "title": "First 12 Secret Chests Guide! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how to get the first 12 treasure chests in islands 1, 2, 3, 4, 5, 6, 7, and 10 in Butcher Hero: Hook ‘n Chew RPG!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0
+  },
+  {
+   "card_id": "a9e9c8ef254c",
+   "headline": "Игрок ищет аналоги без pay-to-win механик",
+   "type": "обсуждение",
+   "summary": "Игрок хвалит игровой процесс Butcher Hero за сходство с PVE-картами из Warcraft 3 и Dota 2, но критикует элементы, подталкивающие к донату, и просит посоветовать аналоги без «p2w-шлака». Участники обсуждения спорят о том, должны ли мобильные игры отнимать много времени, и приводят в пример другие проекты.",
+   "debate": {
+    "sides": [
+     {
+      "position": "Мобильные игры должны отнимать время",
+      "arguments": [
+       "Трата времени — это в принципе суть мобильных игр"
+      ],
+      "refs": [
+       2
+      ]
+     },
+     {
+      "position": "Игры не должны забирать всё свободное время и наказывать за прогресс",
+      "arguments": [
+       "Некоторые игры позволяют сделать прогресс за 10 минут и не требуют постоянного присутствия",
+       "С ростом уровня в Butcher Hero прохождение этажей начинает занимать слишком много времени (+20 минут)"
+      ],
+      "refs": [
+       3
+      ]
+     }
+    ],
+    "new": null
+   },
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Игровой процесс очень веселый и напоминает PVE-карты из Warcraft 3 / Dota 2, так как персонаж похож на Pudge",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Механики игры нацелены на пустую трату времени и подталкивают к микротранзакциям ради временного дофамина до следующего финансового барьера",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Раньше первый уровень можно было пройти за 5 минут четыре раза в день, но на 10 уровне на зачистку всех этажей приходится тратить больше 20 минут",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Автору комментария надоело играть в Butcher Hero, так как игра пытается выкачать каждую минуту жизни",
+     "refs": [
+      5
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-08",
+   "last_date": "2026-10-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "pm_me_succ",
+     "date": "2026-10-08",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "I find this gameplay loop very fun, reminds me a lot of wc3 / dota2 pve custom maps (maybe not surprising considering the character is just pudge). I dont like the predatory time wasting mechanics trying to push you to spend money. Luckily i’m past the point in my life where I…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Zippo963087",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/peucq7d/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "It started wasting time? Isn't that the whole point of a mobile game? To waste some time lol",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Far-Station8695",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/pevhlar/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "Okey let’s say I have 2 hours off my spare time from Monday to Friday.\nI can go play Adventure Communist, it will take me 10 minutes to allocate all gathered resources. There is no point opening this game again today. I did some progress. It doesn’t punish me with more tasks…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Zippo963087",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/pevq97w/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "Oh my that is some imagination. \nMaybe you just play too many games 😄",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Far-Station8695",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/pewhfnx/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "This is why I don’t play this one anymore and I try to pick games that don’t try to drain every minute of my life",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "BrokenBaby_Bird",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11p55/any_games_like_this_that_arent_p2w_slop/peyomwu/",
+     "title": "Any games like this that arent p2w slop?",
+     "excerpt": "Have you tried Alien Invasion Idle RPG? Might be your thing, although it’s at a stand still if you make it to a certain point which may get an update around Christmas.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 6,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.75,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "7a931e5b2921",
+   "headline": "Проблемы с таймером емкости геод и изменение системного времени",
+   "type": "обсуждение",
+   "summary": "Игрок жалуется на то, что таймер емкости геод постоянно сбрасывается и начинает отсчет заново после покупки улучшения и продажи камней на iOS. Участники обсуждения сходятся во мнении, что причиной проблемы стало изменение системного времени на мобильном устройстве.",
+   "debate": {
+    "sides": [
+     {
+      "position": "Игрок столкнулся с багом или сбросом таймера после покупок",
+      "arguments": [
+       "Таймер кристалла никогда не сбрасывается должным образом и запускается заново",
+       "После продажи купленных геод и покупки апгрейда камни больше не генерируются"
+      ],
+      "refs": [
+       1
+      ]
+     },
+     {
+      "position": "Другие игроки считают причиной манипуляции со временем",
+      "arguments": [
+       "Таймер сломался из-за путешествий во времени (перевода часов вперед)",
+       "Генерация геод возобновится только тогда, когда реальное время дойдет до той даты, на которую их «перемотали»"
+      ],
+      "refs": [
+       3,
+       4,
+       5
+      ]
+     }
+    ],
+    "new": null
+   },
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Cheaters get cheated.😂",
+     "refs": [
+      6
+     ]
+    }
+   ],
+   "bugs": [
+    {
+     "text": "Таймер емкости геод постоянно запускается заново, новые геоды не появляются после покупки апгрейда и продажи первых камней на iOS",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "cerryf",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "My crystal time never resets, it starts again every time, I sold the geot stones I bought for the first time, I bought an upgrade, then I didn’t get any geot stone, how can I fix this (ios)",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "cerryf",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/petukqd/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "https://preview.redd.it/6t2ruq8aifuh1.jpeg?width=1170&format=pjpg&auto=webp&s=63f3ec630d737f3286b95873e62841a59752f4d3",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "OkEgg6286",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/petuxih/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "Eso pasó por adelantar el tiempo. ¿Has adelantado el tiempo del móvil? Si por ejemplo adelantas el tiempo 1 semana y entras en el juego, creo que a partir de entonces tienes que esperar 1 semana para que genere de nuevo una geod.\nLo malo sería haberlo adelantado 1 año😅. Creo…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Jakob-xx23",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/peu4do7/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "Time travel has broken it you shouldn’t had done that’s",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Fitzerinoo",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/pevc6si/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "Wait until the furthest time you cheated to. Wont have any until then",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "1sh0t1b33r",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1j41h/my_geot_capacity_time_is_constantly_starting/pevxnpf/",
+     "title": "My geot capacity time is constantly starting again. How will I win this stone?",
+     "excerpt": "Cheaters get cheated.😂",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 6,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.75,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b86cbc67fece",
+   "headline": "Гайд по убийству драконов, душам и аксессуарам в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видеоролике показано, как побеждать драконов и других сложных боссов вроде гоблинов в Butcher Hero: Hook ‘n Chew RPG. Автор также разбирает эволюцию оружия, навыки, аксессуары и души разной редкости от необычных до мифических.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре есть сложные боссы, включая драконов и гоблинов.",
+     "refs": []
+    },
+    {
+     "text": "В игре присутствует механика душ различной редкости: uncommon, rare, epic и mythic.",
+     "refs": []
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор видео подготовил подробный гайд по прохождению сложных боссов, эволюции снаряжения и использованию душ.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-02",
+   "last_date": "2026-12-02",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-02",
+     "url": "https://www.youtube.com/watch?v=avwc6PbBabU",
+     "title": "Guide to Dragon Slaying, Souls, Evolution, and Accessories! || Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how to kill dragons (and other tough bosses such as goblins), a guide to accessories, evolution of weapons, skills and souls (including uncommon, rare, epic, and mythic souls), and more in Butcher Hero: Hook ‘n Chew RPG!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "1440bef51242",
+   "headline": "Прохождение всей карты Butcher Hero за 15 минут",
+   "type": "ролик",
+   "summary": "Автор видео демонстрирует полное прохождение всей карты в Butcher Hero от первого до последнего боя под динамичный саундтрек. В конце он задает зрителям вопрос о том, каково их личное рекордное время полной зачистки.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Автор полностью зачистил всю карту в Butcher Hero за 15 минут",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-07",
+   "last_date": "2026-12-07",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Simargl Svarozhich",
+     "date": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=8s9yCY5L5Ac",
+     "title": "I Cleared the Entire Map in 15 Minutes | Butcher Hero",
+     "excerpt": "Turn up the volume and enjoy the run 🎧 I’m clearing the whole map in Butcher Hero, from the first fight to the last enemy, with a fast-paced soundtrack to match.\n\nWhat’s your fastest full clear?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "7a23b54afa1e",
+   "headline": "Гайд по фарму здоровья и регенерации в Butcher Hero",
+   "type": "ролик",
+   "summary": "Авторы видео показывают, как быстро увеличить здоровье в Butcher Hero. Также в ролике есть отдельный сегмент, посвященный усилению регенерации в ответ на вопрос зрителя.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео показан способ быстрого увеличения здоровья в Butcher Hero",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Материал содержит сегмент об усилении регенерации в ответ на вопрос зрителя",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-09",
+   "last_date": "2026-12-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=dg9K0HIq2Io",
+     "title": "ULTIMATE Health and Regen Farming Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you how we boosted our health so fast in Butcher Hero, with a segment about boosting regen too, in response to a viewer question!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "bd5b80895e3f",
+   "headline": "Топ-7 советов для новичков и опытных игроков в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео представлены семь главных рекомендаций для новичков и игроков среднего уровня. Авторы рассказывают об эффективном гринде, вторичных характеристиках редкой экипировки и способах победы над сложными боссами.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор ролика поделился советами для быстрого и эффективного грінда, подбора статов экипировки и прохождения боссов.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-09",
+   "last_date": "2026-12-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=6siZRHQZLsA",
+     "title": "Top 7 BEST Tips for Beginners and Intermediate Players!! // Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We share the 7 BEST tips for beginners and intermediate players for fast efficient grinding, rare equipment secondary stats, easy ways to defeat tough bosses, and a whole lot more in Butcher Hero!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "4e96bebfa6b5",
+   "headline": "Ролик о взломе Butcher Hero на бесконечные гемы и режим бога",
+   "type": "ролик",
+   "summary": "В видео автор тестирует модифицированную версию Butcher Hero для iOS и Android. Демонстрируется способ получения бесконечных гемов и режима бога для быстрого прохождения сюжетной части без ожидания.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео тестируется мод-APK и взлом Butcher Hero для iOS и Android с функциями бесконечных гемов и режима бога",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор отмечает, что игроки часто устают от нехватки гемов прямо перед началом игры",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Инструкция и обзор стороннего мода на бесконечные ресурсы и режим бога.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-09",
+   "last_date": "2026-12-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Patrulla81commx",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=F7BnidLLK44",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "bdf694389352",
+   "headline": "Как выбраться, если застрял за сундуком",
+   "type": "гайд",
+   "summary": "Игроки делятся решением проблемы для тех, кто застрял за сундуком в игре. Чтобы выбраться, нужно зайти в настройки и нажать кнопку 'desatascar' или 'unstuck'.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [
+    {
+     "text": "Игрок застрял за сундуком и не понимает, как туда попал.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-10",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "United-Skirt-3315",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexscay/",
+     "title": "",
+     "excerpt": "Ajustes(símbolo de engrane esquina superior izquierda) y le das desatascar",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "United-Skirt-3315",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexsiu2/",
+     "title": "",
+     "excerpt": "En ajustes y le das desatascar",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Tight_Revenue_9533",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/peymgoy/",
+     "title": "",
+     "excerpt": "ขึ้นไปยังไงงคับ",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Electrical_Weird_628",
+     "date": "2026-10-10",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pez4u6s/",
+     "title": "",
+     "excerpt": "Lol settings click unstuck",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 4,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b3bafe79eec2",
+   "headline": "Возможность игры для F2P-игроков",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают, реально ли играть без вложений и насколько оправданы цены на питомцев и VIP-статусы. Участники делятся мнением о высокой стоимости прогресса и доната.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Void pet ориентирован на китов, готовых тратить тысячи долларов, и цены на него запредельные.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Цены на обычные апгрейды при нежелании ждать и гриндить являются возмутительно высокими.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Хотелось бы получить VIP 8, но для достижения хотя бы 7 уровня придется заплатить 50 евро, в частности ради пятого оружия и шлема гриба-чародея.",
+     "refs": [
+      3,
+      4
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-08",
+   "last_date": "2026-10-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "BrokenBaby_Bird",
+     "date": "2026-10-08",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/",
+     "title": "Option for F2P?",
+     "excerpt": "I am really trying hard to play for free, and I was wondering if it’s possible to get this type of soul without making a purchase, or cheating. I don’t really want to do either of those things.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Dasherdoy50",
+     "date": "2026-10-08",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pen2cnf/",
+     "title": "Option for F2P?",
+     "excerpt": "There's absolutely no anger or combativeness\nBut you can spend 900 On void pet To only have a guaranteed pull of 1 event pet.\nVoid pet is literally marketed to Wales willing to spend Thousands of dollars.\nI broke down the numbers a good couple of months back but even just…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "ElRodoKlk07",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2qr2/",
+     "title": "Option for F2P?",
+     "excerpt": "A mi me gustaría tener el vip 8 pero claro tendría que pagar 50€ para llegar almenos al 7",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "ElRodoKlk07",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2yw0/",
+     "title": "Option for F2P?",
+     "excerpt": "Más que nada para tener la 5 arma y tener el casco del hongohechicero",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 4,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.25,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "2c5577ca3d76",
+   "headline": "Проблема с разблокировкой навыка Rage Wind",
+   "type": "обсуждение",
+   "summary": "Игрок столкнулся с тем, что способность Rage Wind не разблокировалась на 3 звездах предмета. В комментариях пояснили механику звезд: серебряные соответствуют уровням 1–5, а золотые — уровням 6–10, поэтому способность откроется на 6 уровне.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [
+    {
+     "text": "Способность Rage Wind не разблокируется, несмотря на достижение 3 звезд у предмета.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-09",
+   "last_date": "2026-10-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "shagguu",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/",
+     "title": "New ability not unlocked",
+     "excerpt": "Why the rage wind ability is not unlocked at it says will unlock at 1 star even though I'm at 3 star of this item",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Specialist-Ability91",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petopwc/",
+     "title": "New ability not unlocked",
+     "excerpt": "The gold stars are levels 6-10. Silver stars are 1-5.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "shagguu",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petuggn/",
+     "title": "New ability not unlocked",
+     "excerpt": "So this means that the ability will unlock at level 6",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Specialist-Ability91",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petv1eu/",
+     "title": "New ability not unlocked",
+     "excerpt": "Correct!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 4,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.25,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "22cb0a3e119b",
+   "headline": "Советы по прохождению сложных противников в Butcher Hero",
+   "type": "обсуждение",
+   "summary": "Игроки обсуждают тактику победы над сильными врагами с большим запасом здоровья. Предлагается билд с зеленым молотом, фиолетовым шлемом на суперкрит и щитом для нанесения огромного урона за счет комбинации уворотов, критов и молний.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Игрок опубликовал скриншот с подтверждением того, что предложенная тактика сработала.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Метод с крит-фармом работает против врагов с большим запасом здоровья, уязвимых к дробящему урону, но сам процесс уныл, так как приходится умирать снова и снова в надежде на серию ударов.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Игрок отметил, что его устраивает медленный гринд в игре.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "first_date": "2026-10-04",
+   "last_date": "2026-10-09",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Middle_Key_1457",
+     "date": "2026-10-04",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pdqsd1i/",
+     "title": "",
+     "excerpt": "Not sure what \"wood\" is, but im good with the slow grind. The wife has \"the love hypothesis\" on TV now, so guess what - Reddit & Butcher Hero it is",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "clay12340",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pev6cj7/",
+     "title": "",
+     "excerpt": "Equip the green hammer and nothing else. Then equip the the purple helm that gives super crit, and the shield you are using. You can crit fish with that and kill most any of the huge HP enemies that are weak to smash damage. When you stack a dodge, with a super crit, and a…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "Middle_Key_1457",
+     "date": "2026-10-09",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pex2f70/",
+     "title": "",
+     "excerpt": "Should be highest. This WORKED\nhttps://preview.redd.it/jmuxzye71iuh1.png?width=1080&format=png&auto=webp&s=64297a441071b75824bfa865783e709caf1f8422",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 3,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.25,
+   "added_by_author_raw": []
+  }
+ ],
+ "more": [
+  {
+   "card_id": "92d2e82af19f",
+   "headline": "Absolutely. Here's the simple version, assuming you're on Android and don't have",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy6xsk/how_does_it_open/pe3nl5c/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "4c4bab4ca17b",
+   "headline": "lmao complaining about 4 days is crazy esp after getting 4 in a row which is a s",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11fol/how_can_i_contact_support_i_have_a_glitch_on/peuyhl6/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "cf88efb14f70",
+   "headline": "Dark Souls. There's a sword in the campfire.",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1qoly/easter_egg/pewcd2u/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "e1ee12aedccf",
+   "headline": "Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+   "url": "https://www.youtube.com/watch?v=n1GgKdlgbFM",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "a0443769758b",
+   "headline": "What am i doing wrong?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11ngo/what_am_i_doing_wrong/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "352cfef6c4da",
+   "headline": "Refund",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x238t8/refund/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7b003b0f30b5",
+   "headline": "It was very long time to wait for an update :)",
+   "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykfqn/the_most_uptodate_screenshots_of_the_new_update/pe3h7ga/",
+   "platforms": [
+    "r/Butcher_hero_ViRoMax"
+   ],
+   "date": "2026-10-05",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "40139862c7b2",
+   "headline": "There is idledevournpc or sth like that, which is the predecessor of butcher her",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0wnl6/what_to_do_now_when_is_the_update_coming/pep58gf/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "808ee38fcf0d",
+   "headline": "Where do they post them? Origin spot, I’m always a day late getting these",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x13ody/jaki_kod_dzisiaj_obowiązuje/peugea4/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "54e0f1d0d4e8",
+   "headline": "None of these worked for me, roughly how long after reset until they expire, 1 o",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wb0d69/best_code_8_sept_2026/peui3ta/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8ebeb343cb2a",
+   "headline": "I just did it took 5 hours lol",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzykjd/como_ter_gemas_infinitas_em_ios/peumlk2/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "fbc31b7fead8",
+   "headline": "What is the time glich you are talking about?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0jait/daily_leagues/peweyqn/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "4699d77d1d04",
+   "headline": "Gold boss tower drops",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzptk3/gold_boss_tower_drops/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "911f67d49302",
+   "headline": "Crystal advice",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0sqhf/crystal_advice/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7240aec16abf",
+   "headline": "Нет кэшбека",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gi9z/нет_кэшбека/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "ded973374828",
+   "headline": "Escudo cogumelo",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x20rdj/escudo_cogumelo/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "031d906ce570",
+   "headline": "New Shortcut but Closed!? 2.0.4",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x25vbk/new_shortcut_but_closed_204/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "de4f86027b8e",
+   "headline": "Butcher Hero\nDefinitely far from perfect but scratches an itch. Feels like one o",
+   "url": "https://www.reddit.com/r/IdleObeliskMiner/comments/1wqohwn/what_mobile_games_do_you_guys_play_besides_this/pc8gyt8/",
+   "platforms": [
+    "r/IdleObeliskMiner"
+   ],
+   "date": "2026-09-26",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "d9ef3ce715eb",
+   "headline": "Butcher's hero damage is sort of a great example of the misleading nature of the",
+   "url": "https://www.reddit.com/r/heroesofthestorm/comments/1wr3688/new_players_beware_of_scrublords_shaming_you_with/pc9wxh5/",
+   "platforms": [
+    "r/heroesofthestorm"
+   ],
+   "date": "2026-09-27",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "c7ee5959fab5",
+   "headline": "I’ve got another treasure for you. \nTo get those daily boss tower tickets plus t",
+   "url": "https://www.reddit.com/r/DevourIdleRPG/comments/1wi4ts1/any_suggestion_on_how_to_kill_this_mutt/pcg48ah/",
+   "platforms": [
+    "r/DevourIdleRPG"
+   ],
+   "date": "2026-09-27",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "f5d430b8d5b3",
+   "headline": "Dota is a cool game - reminds me of Butcher Hero: Monster Idle RPG😌",
+   "url": "https://www.reddit.com/r/DotA2/comments/1wsovzx/ok_at_this_point_they_are_doing_copyright/pcqj8o0/",
+   "platforms": [
+    "r/DotA2"
+   ],
+   "date": "2026-09-29",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1659c8c351c5",
+   "headline": "O último... Se for PS/Emulador, foi Samurai Warrios 2. Se for Mobile, foi Butche",
+   "url": "https://www.reddit.com/r/perguntas/comments/1wr1ds7/baseado_no_último_jogo_que_jogou_você_seria_preso/pcujo2i/",
+   "platforms": [
+    "r/perguntas"
+   ],
+   "date": "2026-09-29",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "4d0edbfc4097",
+   "headline": "Personally I like that Grok isn't heavily censored. \nThere's a pay to win cell p",
+   "url": "https://www.reddit.com/r/SpaceXBets/comments/1wty361/what_are_the_chances_elon_has_partied_before/pcylx8f/",
+   "platforms": [
+    "r/SpaceXBets"
+   ],
+   "date": "2026-09-30",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8e1cb434bfc3",
+   "headline": "Try butcher hero 😅",
+   "url": "https://www.reddit.com/r/AlienInvasionRPG/comments/1wswhqu/im_free/pd8yi80/",
+   "platforms": [
+    "r/AlienInvasionRPG"
+   ],
+   "date": "2026-10-01",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "b40954eec244",
+   "headline": "Watch the pinned video on the butcher hero page",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy1y9c/how_do_i_get_this_in_shroomvale8/pdyviq5/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "dea81008120b",
+   "headline": "Eu joguei Butcher Hero antes de ir dormir...",
+   "url": "https://www.reddit.com/r/jogosbrasil/comments/1wwnvha/baseado_no_último_jogo_que_jogou_você_seria_preso/pdzwlb7/",
+   "platforms": [
+    "r/jogosbrasil"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "9aa157ee686a",
+   "headline": "I foegot to say thanks! I thought I already did, I checkes the sxreenshots one b",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wybooo/best_use_for_legendary_soul_or_golden_soul_will/peu4nn5/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "2d13531cac4e",
+   "headline": "I think you mean the reaper not this one. Cuz this is boss form Previous Stage t",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wz0vq9/golem_boss_destroyed/peub6hu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "c9a43186a827",
+   "headline": "I've only gotten to the 2nd area with the desert, and things take 10 hrs to resp",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vjz688/respawn_timers/peujpk0/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "05d000cecdf5",
+   "headline": "Whats the value format for crystal\\_pass\\_purchase\\_time, its a date format, but",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w66rc7/editing_game_files/peup0vz/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "fc6fb11f564b",
+   "headline": "yup, just tried on android, works;) thanks for the tip",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vacu7b/respawn_where_you_died_with_full_health/peuvx9y/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5c328847d37b",
+   "headline": "Que aplicación es esa",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wynzdh/who_doesnt_cheat/pev21pc/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "4f3478551e25",
+   "headline": "lol what are these ? AI generated response to another AI generated comment ?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1v7uch2/why_i_personally_dont_spend_money_on_butcher_hero/pev9iw6/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "456a56d4c749",
+   "headline": "Thats very odd maybe he just spawned somewhere you havent unlocked yet?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0fozn/game_started_lagging_and_quest_wont_show_up/pevrwwu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7a5a866dce0c",
+   "headline": "Its good, except you will lose quite a bit of common souls, those continuously s",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wxkg4x/is_this_useful_upgrade/pewe7ku/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "de8e0bdabe1f",
+   "headline": "No.",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1kxbn/can_i_keep_progress_between_devices/pewhc25/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "6b9381b6737a",
+   "headline": "I am having the same problem. Thanks for this info. I hope you are right 👍🏻",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w5yj5m/new_glitch_preventing_island_clear/pexunyp/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "ff4994faf77a",
+   "headline": "This is how I broke it\nhttps://preview.redd.it/wyfugao6gjuh1.jpeg?width=1080&for",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vwjyww/demonic_crystal/peym93p/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "73978e2e406d",
+   "headline": "first issue is i can't access the data folder.. 😂 anyone know how to without roo",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w2ap3f/helping_out_fellow_players/pezo2hu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5b432345b954",
+   "headline": "https://preview.redd.it/lufr98s8qkuh1.jpeg?width=1320&format=pjpg&auto=webp&s=df",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vkpifv/how_to_defeat_the_crystal/pezq1xw/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "20cd1ed9a844",
+   "headline": "Previous progress",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x293l3/previous_progress/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "a2c28e8b8ce7",
+   "headline": "Butcher hero: Exclusive information regarding the update 2",
+   "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykbm4/butcher_hero_exclusive_information_regarding_the/",
+   "platforms": [
+    "r/Butcher_hero_ViRoMax"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8b4fe33e57a8",
+   "headline": "Acc is lost need to start over ore is there a fix ?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzauls/acc_is_lost_need_to_start_over_ore_is_there_a_fix/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-06",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5e3dbf347875",
+   "headline": "???",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzelqw/_/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-06",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "cb3e1d3dc1e9",
+   "headline": "Bugeado tu juego",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzo36i/bugeado_tu_juego/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-07",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "71d8191f70ec",
+   "headline": "Started a week ago, am I going good or slow?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzxpq0/started_a_week_ago_am_i_going_good_or_slow/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-07",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "689a5dedff2a",
+   "headline": "Restore data",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzxvtg/restore_data/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-07",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8a868261bbe7",
+   "headline": "Lamp of the Depths: Quest 4—enemy out of bounds?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0c5d1/lamp_of_the_depths_quest_4enemy_out_of_bounds/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-07",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "356c2bc7c913",
+   "headline": "Зачарование 2+ уровней",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0e9i6/зачарование_2_уровней/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "64dc5510c26d",
+   "headline": "Got stuck in the death animation",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0e9n4/got_stuck_in_the_death_animation/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "51263bdb0ab8",
+   "headline": "Secret chest",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0hsa4/secret_chest/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "a7d4f334c906",
+   "headline": "Opinion ~ Divine Soul",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0r35l/opinion_divine_soul/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "56ae36998002",
+   "headline": "На ивентах не работают бонусы. Даже за донат они не добавляются, полный ноль!",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0rc5k/на_ивентах_не_работают_бонусы_даже_за_донат_они/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8f764440282d",
+   "headline": "This chest? Has anyone gotten it?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0rheb/this_chest_has_anyone_gotten_it/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5c599bd34f51",
+   "headline": "Daily boss",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0ri7v/daily_boss/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "60acbfa5ea7a",
+   "headline": "VIP Increase",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0s3dd/vip_increase/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "c4bc97f35ea3",
+   "headline": "Hejka. Ta różdżka jest do zdobycia czy trzeba ją kupić ???",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0s88c/hejka_ta_różdżka_jest_do_zdobycia_czy_trzeba_ją/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-08",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8aa3aa33caab",
+   "headline": "Vip how do i get past vip level 10",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x19izd/vip_how_do_i_get_past_vip_level_10/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8c944b0f3c53",
+   "headline": "Edit File on Windows with Google",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1jk5g/edit_file_on_windows_with_google/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8ab6a9cf840e",
+   "headline": "Hola, alguna opción F2P para conseguir la gorra de hongohechicero?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1ktsk/hola_alguna_opción_f2p_para_conseguir_la_gorra_de/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "fe5a8aad1410",
+   "headline": "Новая дверь не открывается",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1nzdf/новая_дверь_не_открывается/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "02030f28d4be",
+   "headline": ")))",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x21hlw/_/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "0810336c35cb",
+   "headline": "Hola chicos Soy nuevo en el juego me gustaría saber si hay algún código para principiantes 😅 qué me ayude!",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x25mb6/hola_chicos_soy_nuevo_en_el_juego_me_gustaría/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "2c90a3682205",
+   "headline": "Is it worth upgrading to gold league or should I avoid upgrade?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x26oyx/is_it_worth_upgrading_to_gold_league_or_should_i/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "e26c85f77f23",
+   "headline": "Butcher Hero: Monster Idle RPG promo codes and how to use them (September 2026)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
+   "platforms": [
+    "GamingonPhone"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "7df014f73c4e",
+   "headline": "How/where can I use this?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2ahvp/howwhere_can_i_use_this/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "96e5c0ea9e29",
+   "headline": "How to open gates between 2 and 5 locations",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2am5t/how_to_open_gates_between_2_and_5_locations/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1dcb338df828",
+   "headline": "Found this cave",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2b43p/found_this_cave/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "196e8b07c1b8",
+   "headline": "Помилка с переводом",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2bdtp/помилка_с_переводом/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7fe471097517",
+   "headline": "Wydarzenie golemów",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2dvc9/wydarzenie_golemów/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "c46a0421c219",
+   "headline": "Cloud saving",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2ext3/cloud_saving/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "cfbabc022f4e",
+   "headline": "Butcher grinder",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2isrs/butcher_grinder/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1be4a460737d",
+   "headline": "Those who have achieved millions of heart health, what is most efficient way to do it?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2j1ut/those_who_have_achieved_millions_of_heart_health/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "bec45540f9bb",
+   "headline": "Any one give me free lv4 VIP my id 1KZB0C47VKAO 😶",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2jc4x/any_one_give_me_free_lv4_vip_my_id_1kzb0c47vkao/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "edec7d88efb7",
+   "headline": "Any gift? VIP? iOS user",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2l4a7/any_gift_vip_ios_user/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "a9ed77d3595b",
+   "headline": "¿Almas caóticas?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2ljbi/almas_caóticas/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1710d3e087ee",
+   "headline": "Gas mask event",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2mouj/gas_mask_event/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "232913a46d94",
+   "headline": "Diamond league",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2q3vy/diamond_league/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "f58361fe1b77",
+   "headline": "Problem goblin 4 candy land",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2qgcs/problem_goblin_4_candy_land/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "09fb88392bbd",
+   "headline": "What is promo for today?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2qqo8/what_is_promo_for_today/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 4,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "628d237a37cf",
+   "headline": "How to get mushroom shield??",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2qzbs/how_to_get_mushroom_shield/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "77e30a0236f4",
+   "headline": "Should i destroy Crystal tower or leave it be for golem exploit?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2rpoq/should_i_destroy_crystal_tower_or_leave_it_be_for/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7894099d0b0c",
+   "headline": "Last mine quest boss",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2wnvq/last_mine_quest_boss/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "4fd39e92841d",
+   "headline": "This game isn't friendly for old floks!",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2x7xv/this_game_isnt_friendly_for_old_floks/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "0dca753d68f9",
+   "headline": "Need help from developers",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2y2j9/need_help_from_developers/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "a5d7335e2c1e",
+   "headline": "Bug Report: Passage not unlocking after completing Island 2 and Island 5",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x31q0b/bug_report_passage_not_unlocking_after_completing/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5aa461cab9f2",
+   "headline": "這靈魂打的到嗎？",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x33jhd/這靈魂打的到嗎/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "e67eca747e30",
+   "headline": "이거 어떡게 올라가는지 아시는분",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x345f0/이거_어떡게_올라가는지_아시는분/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7898f25717cf",
+   "headline": "Is there a save feature somewhere I'm missing that would let my progress be used on another device, move progress from tablet to phone?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x35tem/is_there_a_save_feature_somewhere_im_missing_that/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "172494f75d96",
+   "headline": "Glitch",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x36n83/glitch/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8e166d0931b8",
+   "headline": "👏👏👏👏",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x37510/_/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "ae01cd0fed17",
+   "headline": "Butcher Hero Map Progress",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x379wh/butcher_hero_map_progress/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "cb796be868f6",
+   "headline": "What's the medal for",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x37cdm/whats_the_medal_for/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1be7665b3c01",
+   "headline": "Gnome",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x38bj1/gnome/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "b5e34354b89f",
+   "headline": "How i can kill this cristal?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3avrz/how_i_can_kill_this_cristal/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "d7f4ecbf6562",
+   "headline": "Tranferring game between iPhones",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3bbqh/tranferring_game_between_iphones/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "096ad2ca70aa",
+   "headline": "Cristal",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3bttx/cristal/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "fb35f3d2a226",
+   "headline": "Island 8 Shroomvale",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3hkfz/island_8_shroomvale/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7c4ab9d9e0d8",
+   "headline": "сундук",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3iykk/сундук/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-11",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "3f3117c32517",
+   "headline": "Bug",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3orag/bug/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "6ec71f653667",
+   "headline": "I can't exit from the box",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3ou98/i_cant_exit_from_the_box/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "97d55704e764",
+   "headline": "How ti get Level 2 Crystal ?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3s1zu/how_ti_get_level_2_crystal/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "75996b39f0ce",
+   "headline": "Boss is stuck",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3tyey/boss_is_stuck/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5e7d657ff8b3",
+   "headline": "Hi there. I have a question about account. How can i move my game account to other device ?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3v7lc/hi_there_i_have_a_question_about_account_how_can/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1e0d44dc23de",
+   "headline": "Where is my chaos soul",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x3zk0n/where_is_my_chaos_soul/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "079f6dfcb7df",
+   "headline": "ติดกล่อง",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x468gj/ตดกลอง/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "bbb95edb976a",
+   "headline": "Boss Tower: Lava Crab level 20 - how to beat it",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x46b2p/boss_tower_lava_crab_level_20_how_to_beat_it/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "b611536f7b7e",
+   "headline": "Anyone figure out how to reach this one yet?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x47qf3/anyone_figure_out_how_to_reach_this_one_yet/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "b2174d76df47",
+   "headline": "Notification: Geodes are full",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x48iqs/notification_geodes_are_full/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "d6e1729747ef",
+   "headline": "Area 1 question",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4bvou/area_1_question/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "a19341208574",
+   "headline": "How can I get to this chest?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4eoqd/how_can_i_get_to_this_chest/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-12",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1b8e7eb68193",
+   "headline": "Today’s code: 3PDW",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4isb4/todays_code_3pdw/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "8522340cd40f",
+   "headline": "Recomiendo este juego es muy entretenido",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4k2pj/recomiendo_este_juego_es_muy_entretenido/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "dc46bc12c0fa",
+   "headline": "Ok might be a dumb question but. Can I get these by killing something or do I have to buy them?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4mbs0/ok_might_be_a_dumb_question_but_can_i_get_these/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "47ca610aef32",
+   "headline": "Holy unemployment",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4o5zq/holy_unemployment/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "f7e611ce7da9",
+   "headline": "Как это исправить?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4q0ys/как_это_исправить/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 2,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "89d389f24749",
+   "headline": "Как исправить время в жеодах?",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4qkvk/как_исправить_время_в_жеодах/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1c6c9867cb7a",
+   "headline": "Crystals",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4qne1/crystals/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "29dad932d350",
+   "headline": "帳號！？如何回來？",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4tjrh/帳號如何回來/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "1645fcdffdcc",
+   "headline": "كيفية استعادة حسابي",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4tkqr/كيفية_استعادة_حسابي/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "2f9681b917fd",
+   "headline": "Ciao, come faccio ad aprire questa cassa? Qualcuno sa la strada? Mi può far vedere con un video? Grazie.",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4u361/ciao_come_faccio_ad_aprire_questa_cassa_qualcuno/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "3900998c80b6",
+   "headline": "Очередное обновление",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4uah9/очередное_обновление/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "07409f438b80",
+   "headline": "Beginner question about 24 hrs cooldown",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4w042/beginner_question_about_24_hrs_cooldown/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "2c1bbd9ee4c3",
+   "headline": "Mudar arquivo",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4wesn/mudar_arquivo/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "04141d630f36",
+   "headline": "Purchasing diamonds",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4xvx3/purchasing_diamonds/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "817253d31947",
+   "headline": "Как получить фиолетовую душу в дереве душ? - Форум Butcher hero: hook'n'chew RPG",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
+   "platforms": [
+    "PlayGround.ru"
+   ],
+   "date": "2026-10-15",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "d5399732e71d",
+   "headline": "Butcher hero: hook'n'chew RPG",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
+   "platforms": [
+    "games.gg"
+   ],
+   "date": "2026-11-14",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "9bc579321d8b",
+   "headline": "Коды Butcher Hero — все рабочие промокоды на декабрь 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5",
+   "platforms": [
+    "VK Play"
+   ],
+   "date": "2026-11-30",
+   "count": 1,
+   "type": "статья"
+  }
+ ],
+ "no_news": false,
+ "excluded": {
+  "duplicate": 1,
+  "homonym": 4,
+  "official": 16,
+  "stale": 120
+ }
+}
