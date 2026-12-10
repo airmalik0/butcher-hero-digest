@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:22:04+00:00",
- "runs": 4,
+ "generated_at": "2026-12-10T15:29:09+00:00",
+ "runs": 5,
  "mode": "live",
  "sources": {
   "reddit": {
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 8, без даты отложено 17",
+   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 2, без даты отложено 16",
    "backend": "yt-dlp + rss",
-   "found": 8,
+   "found": 2,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -90,8 +90,8 @@
   "mode": "live",
   "ok": true,
   "error": "",
-  "done": 8,
-  "failed": 0,
+  "done": 0,
+  "failed": 30,
   "pending": 0
  },
  "cards": [
@@ -3453,50 +3453,6 @@
    "type": "обсуждение"
   },
   {
-   "card_id": "ed2f43b13d7f",
-   "headline": "Эволюция оружия Crimson Thunder до 2 уровня и разблокировка молний",
-   "url": "https://www.youtube.com/watch?v=6E5RRP5VbQg",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-12-09",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "54d4c6918ae6",
-   "headline": "Прохождение башни боссов в Butcher Hero",
-   "url": "https://www.youtube.com/watch?v=yOQxe6tTEHw",
-   "platforms": [
-    "YouTube"
-   ],
-   "date": "2026-10-13",
-   "count": 1,
-   "type": "ролик"
-  },
-  {
-   "card_id": "9cc9098c93f8",
-   "headline": "Новый Discord-сервер для итальянских игроков Butcher Hero",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-03",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "305a5e521c8e",
-   "headline": "Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero",
-   "url": "https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/",
-   "platforms": [
-    "r/vivitech"
-   ],
-   "date": "2026-10-05",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
    "card_id": "92d2e82af19f",
    "headline": "Absolutely. Here's the simple version, assuming you're on Android and don't have",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy6xsk/how_does_it_open/pe3nl5c/",
@@ -3528,6 +3484,17 @@
    "date": "2026-10-09",
    "count": 3,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "ed2f43b13d7f",
+   "headline": "Эволюция оружия Crimson Thunder до 2 уровня и разблокировка молний",
+   "url": "https://www.youtube.com/watch?v=6E5RRP5VbQg",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-09",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "e1ee12aedccf",
@@ -3781,6 +3748,83 @@
    "date": "2026-10-05",
    "count": 1,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "54d4c6918ae6",
+   "headline": "Прохождение башни боссов в Butcher Hero",
+   "url": "https://www.youtube.com/watch?v=yOQxe6tTEHw",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-10-13",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "9cc9098c93f8",
+   "headline": "Новый Discord-сервер для итальянских игроков Butcher Hero",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-03",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "305a5e521c8e",
+   "headline": "Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero",
+   "url": "https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/",
+   "platforms": [
+    "r/vivitech"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "e26c85f77f23",
+   "headline": "Butcher Hero: Monster Idle RPG promo codes and how to use them (September 2026)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
+   "platforms": [
+    "GamingonPhone"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "817253d31947",
+   "headline": "Как получить фиолетовую душу в дереве душ? - Форум Butcher hero: hook'n'chew RPG",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
+   "platforms": [
+    "PlayGround.ru"
+   ],
+   "date": "2026-10-15",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "d5399732e71d",
+   "headline": "Butcher hero: hook'n'chew RPG",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
+   "platforms": [
+    "games.gg"
+   ],
+   "date": "2026-11-14",
+   "count": 1,
+   "type": "статья"
+  },
+  {
+   "card_id": "9bc579321d8b",
+   "headline": "Коды Butcher Hero — все рабочие промокоды на декабрь 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5",
+   "platforms": [
+    "VK Play"
+   ],
+   "date": "2026-11-30",
+   "count": 1,
+   "type": "статья"
   },
   {
    "card_id": "9aa157ee686a",
@@ -4188,17 +4232,6 @@
    "date": "2026-10-10",
    "count": 1,
    "type": "обсуждение"
-  },
-  {
-   "card_id": "e26c85f77f23",
-   "headline": "Butcher Hero: Monster Idle RPG promo codes and how to use them (September 2026)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
-   "platforms": [
-    "GamingonPhone"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "статья"
   },
   {
    "card_id": "7df014f73c4e",
@@ -4859,39 +4892,6 @@
    "date": "2026-10-13",
    "count": 1,
    "type": "обсуждение"
-  },
-  {
-   "card_id": "817253d31947",
-   "headline": "Как получить фиолетовую душу в дереве душ? - Форум Butcher hero: hook'n'chew RPG",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
-   "platforms": [
-    "PlayGround.ru"
-   ],
-   "date": "2026-10-15",
-   "count": 1,
-   "type": "статья"
-  },
-  {
-   "card_id": "d5399732e71d",
-   "headline": "Butcher hero: hook'n'chew RPG",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
-   "platforms": [
-    "games.gg"
-   ],
-   "date": "2026-11-14",
-   "count": 1,
-   "type": "статья"
-  },
-  {
-   "card_id": "9bc579321d8b",
-   "headline": "Коды Butcher Hero — все рабочие промокоды на декабрь 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5",
-   "platforms": [
-    "VK Play"
-   ],
-   "date": "2026-11-30",
-   "count": 1,
-   "type": "статья"
   }
  ],
  "no_news": false,
@@ -4899,6 +4899,6 @@
   "duplicate": 1,
   "homonym": 4,
   "official": 16,
-  "stale": 234
+  "stale": 236
  }
 }
