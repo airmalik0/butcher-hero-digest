@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:41:15+00:00",
- "runs": 6,
+ "generated_at": "2026-12-10T15:51:33+00:00",
+ "runs": 7,
  "mode": "live",
  "sources": {
   "reddit": {
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 3 (HTTP 503)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
    "backend": "pullpush",
-   "found": 352,
+   "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 5, без даты отложено 20",
+   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 1, без даты отложено 18",
    "backend": "yt-dlp + rss",
-   "found": 5,
+   "found": 1,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -29,7 +29,7 @@
    "error": "",
    "note": "",
    "backend": "google+bing rss",
-   "found": 16,
+   "found": 17,
    "fresh_until": null,
    "title": "Игровые сайты и блоги",
    "checked_ok_earlier": true
@@ -73,9 +73,9 @@
    "name": "reddit",
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 3 (HTTP 503)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
    "backend": "pullpush",
-   "found": 352,
+   "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -89,10 +89,10 @@
   "model": "gemini-3.5-flash-lite",
   "mode": "live",
   "ok": false,
-  "error": "ключ ИИ отклонён (HTTP 400)",
-  "done": 0,
+  "error": "провайдер ИИ вернул HTTP 503",
+  "done": 17,
   "failed": 0,
-  "pending": 33
+  "pending": 17
  },
  "cards": [
   {
@@ -2859,17 +2859,26 @@
   },
   {
    "card_id": "b530af6deb63",
-   "headline": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+   "headline": "Гайд по прохождению сложных островов в Butcher Hero",
    "type": "ролик",
-   "summary": null,
+   "summary": "В видео представлен подробный пошаговый туториал, который учит игроков правильно сражаться на островах, превосходящих их по силе.",
    "debate": null,
    "facts": [],
-   "opinions": [],
+   "opinions": [
+    {
+     "text": "Автор называет туториал по прохождению сложных островов очень полным.",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -2906,17 +2915,19 @@
   },
   {
    "card_id": "aa591ac3a95c",
-   "headline": "Butcher Hero: Hook'n'Chew RPG 🔴 LIVE | Gameplay & Secrets",
+   "headline": "Стрим по Butcher Hero: геймплей и секреты",
    "type": "ролик",
-   "summary": null,
+   "summary": "Доступен только заголовок материала. Автор проводит прямую трансляцию по игре Butcher Hero: Hook'n'Chew RPG, демонстрируя игровой процесс и секреты.",
    "debate": null,
    "facts": [],
    "opinions": [],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -2953,17 +2964,26 @@
   },
   {
    "card_id": "a1edbb61109a",
-   "headline": "САМЫЙ ЛУЧШИЙ ТОПОР В Butcher hero: Выживание RPG?!",
+   "headline": "Новый ролик по Butcher Hero от RANDOM GAMES",
    "type": "ролик",
-   "summary": null,
+   "summary": "Автор канала RANDOM GAMES выпустил 41-ю серию по Butcher Hero. В описании ролика подробно расписаны ключевые механики игры: использование Крюка Мясника, поглощение врагов и прокачка RPG-билда.",
    "debate": null,
-   "facts": [],
+   "facts": [
+    {
+     "text": "В описании ролика указана ссылка на загрузку игры в Google Play от издателя Multicast Games.",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "opinions": [],
    "bugs": [],
-   "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "ключ ИИ отклонён (HTTP 400)",
+   "added_by_author": "Автор опубликовал 41-ю серию прохождения и добавил рекламное описание механик выживания, боев с боссами и системы улучшений.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -2995,8 +3015,7 @@
    "new_items": 1,
    "thread_updates": 0,
    "reacts_to": null,
-   "score": 3.0,
-   "added_by_author_raw": []
+   "score": 3.0
   },
   {
    "card_id": "aef6d8744f79",
@@ -3453,18 +3472,18 @@
   },
   {
    "card_id": "92d2e82af19f",
-   "headline": "Absolutely. Here's the simple version, assuming you're on Android and don't have",
+   "headline": "Инструкция по ручному резервному копированию и правке сейвов на Android",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy6xsk/how_does_it_open/pe3nl5c/",
    "platforms": [
     "r/ButcherHero_HooknChew"
    ],
    "date": "2026-10-09",
    "count": 3,
-   "type": "обсуждение"
+   "type": "гайд"
   },
   {
    "card_id": "4c4bab4ca17b",
-   "headline": "lmao complaining about 4 days is crazy esp after getting 4 in a row which is a s",
+   "headline": "Обсуждение вероятностей выпадения золота для зачарования",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11fol/how_can_i_contact_support_i_have_a_glitch_on/peuyhl6/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3475,7 +3494,7 @@
   },
   {
    "card_id": "cf88efb14f70",
-   "headline": "Dark Souls. There's a sword in the campfire.",
+   "headline": "Обсуждение пасхалки с мечом в костре и здоровья персонажа",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1qoly/easter_egg/pewcd2u/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3483,6 +3502,17 @@
    "date": "2026-10-09",
    "count": 3,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "cefd10a72997",
+   "headline": "Прохождение Серебряной лиги: големы и Башня боссов",
+   "url": "https://www.youtube.com/watch?v=resFmbUoLCQ",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-08",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "ed2f43b13d7f",
@@ -3497,18 +3527,18 @@
   },
   {
    "card_id": "e1ee12aedccf",
-   "headline": "Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+   "headline": "Гайд по мифическим предметам и бесплатным гемам в Butcher Hero",
    "url": "https://www.youtube.com/watch?v=n1GgKdlgbFM",
    "platforms": [
     "YouTube"
    ],
    "date": "2026-12-10",
    "count": 1,
-   "type": "ролик"
+   "type": "гайд"
   },
   {
    "card_id": "a0443769758b",
-   "headline": "What am i doing wrong?",
+   "headline": "Проблемы с боссом-драконом и застреванием у сундука",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11ngo/what_am_i_doing_wrong/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3519,7 +3549,7 @@
   },
   {
    "card_id": "352cfef6c4da",
-   "headline": "Refund",
+   "headline": "Вопросы по возврату средств за покупки",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x238t8/refund/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3530,7 +3560,7 @@
   },
   {
    "card_id": "7b003b0f30b5",
-   "headline": "It was very long time to wait for an update :)",
+   "headline": "Обсуждение сроков выхода обновления Butcher Hero",
    "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykfqn/the_most_uptodate_screenshots_of_the_new_update/pe3h7ga/",
    "platforms": [
     "r/Butcher_hero_ViRoMax"
@@ -3541,7 +3571,7 @@
   },
   {
    "card_id": "40139862c7b2",
-   "headline": "There is idledevournpc or sth like that, which is the predecessor of butcher her",
+   "headline": "Судьба Butcher Hero и обсуждение похожих игр",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0wnl6/what_to_do_now_when_is_the_update_coming/pep58gf/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3552,7 +3582,7 @@
   },
   {
    "card_id": "808ee38fcf0d",
-   "headline": "Where do they post them? Origin spot, I’m always a day late getting these",
+   "headline": "Где искать актуальные промокоды в Butcher Hero",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x13ody/jaki_kod_dzisiaj_obowiązuje/peugea4/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3783,7 +3813,7 @@
   },
   {
    "card_id": "e26c85f77f23",
-   "headline": "Butcher Hero: Monster Idle RPG promo codes and how to use them (September 2026)",
+   "headline": "Промокоды для Butcher Hero: Monster Idle RPG на сентябрь 2026 года",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5",
    "platforms": [
     "GamingonPhone"
@@ -3794,18 +3824,18 @@
   },
   {
    "card_id": "817253d31947",
-   "headline": "Как получить фиолетовую душу в дереве душ? - Форум Butcher hero: hook'n'chew RPG",
+   "headline": "Как получить фиолетовую душу в дереве душ?",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5",
    "platforms": [
     "PlayGround.ru"
    ],
    "date": "2026-10-15",
    "count": 1,
-   "type": "статья"
+   "type": "вопрос"
   },
   {
    "card_id": "d5399732e71d",
-   "headline": "Butcher hero: hook'n'chew RPG",
+   "headline": "Анонс статьи о Butcher Hero: hook'n'chew RPG",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5",
    "platforms": [
     "games.gg"
