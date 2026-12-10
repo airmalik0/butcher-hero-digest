@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:51:33+00:00",
- "runs": 7,
+ "generated_at": "2026-12-10T16:05:59+00:00",
+ "runs": 8,
  "mode": "live",
  "sources": {
   "reddit": {
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503)",
    "backend": "pullpush",
-   "found": 441,
+   "found": 342,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -17,7 +17,7 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 1, без даты отложено 18",
+   "note": "страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 1, без даты отложено 15",
    "backend": "yt-dlp + rss",
    "found": 1,
    "fresh_until": null,
@@ -73,9 +73,9 @@
    "name": "reddit",
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503)",
    "backend": "pullpush",
-   "found": 441,
+   "found": 342,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -88,11 +88,11 @@
   "provider": "generativelanguage.googleapis.com",
   "model": "gemini-3.5-flash-lite",
   "mode": "live",
-  "ok": false,
-  "error": "провайдер ИИ вернул HTTP 503",
-  "done": 17,
+  "ok": true,
+  "error": "",
+  "done": 30,
   "failed": 0,
-  "pending": 17
+  "pending": 0
  },
  "cards": [
   {
@@ -2858,6 +2858,74 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "5d2adb4bd388",
+   "headline": "Путь новичка с нуля в Башне боссов Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео разбирает прохождение Башни боссов в Butcher Hero для новичков. В ролике показаны сражения с различными боссами, включая Краба, Короля слизней, викингов, демонического берсерка, вампира и лича. Также демонстрируется подбор экипировки, тактик, пассивок молотка и ножа, а также прокачка навыков персонажа.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео демонстрируется прохождение Башни боссов и сражения с такими противниками, как Краб, Король слизней (Гидра), викинги, демонический берсерк, вампир и лич.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В ролике разбираются пассивные навыки оружия: молотка и ножа.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В видео показывается процесс подбора экипировки, тактик и прокачки характеристик персонажа.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-26",
+   "last_date": "2026-11-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ViRoMax",
+     "date": "2026-11-26",
+     "url": "https://www.youtube.com/watch?v=QeJVJ3F3x2M",
+     "title": "Butcher hero: Путь новичка с нуля. Башня боссов",
+     "excerpt": "Всем привет! Подписывайте на канал, ставьте лайк, делитесь своим мнением в комментариях. Хорошего дня!\n\nЭто место, где игры становятся чем-то большим, чем просто картинка на экране. 🕹️ Мы исследуем удивительные миры, обсуждаем интересные сюжеты и отдыхаем в хорошей компании. ☕…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "b530af6deb63",
    "headline": "Гайд по прохождению сложных островов в Butcher Hero",
    "type": "ролик",
@@ -3299,78 +3367,21 @@
    "thread_updates": 0,
    "reacts_to": null,
    "score": 3.0
-  },
+  }
+ ],
+ "more": [
   {
    "card_id": "a2c28e8b8ce7",
    "headline": "Новые обсуждения обновления Butcher Hero в сообществе",
-   "type": "обсуждение",
-   "summary": "В реддите появились посты с обещаниями эксклюзивной инсайдерской информации по Butcher Hero. Автор второго поста интересуется у сообщества, чего именно игроки ждут от предстоящего обновления под номером 2.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1,
-    2
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wyd8ma/butcher_hero_exclusive_inside_information/",
    "platforms": [
     "r/ButcherHero_HooknChew",
     "r/Butcher_hero_ViRoMax"
    ],
-   "first_date": "2026-10-05",
-   "last_date": "2026-10-05",
-   "items": [
-    {
-     "n": 1,
-     "kind": "post",
-     "kind_label": "пост",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "ViRoMax",
-     "date": "2026-10-05",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wyd8ma/butcher_hero_exclusive_inside_information/",
-     "title": "Butcher hero: exclusive inside information",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 2,
-     "kind": "post",
-     "kind_label": "пост",
-     "source": "reddit",
-     "platform": "r/Butcher_hero_ViRoMax",
-     "author": "ViRoMax",
-     "date": "2026-10-05",
-     "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykbm4/butcher_hero_exclusive_information_regarding_the/",
-     "title": "Butcher hero: Exclusive information regarding the update 2",
-     "excerpt": "What do you expect from the next update?",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 2,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 3.0,
-   "added_by_author_raw": []
-  }
- ],
- "more": [
+   "date": "2026-10-05",
+   "count": 2,
+   "type": "обсуждение"
+  },
   {
    "card_id": "b86cbc67fece",
    "headline": "Гайд по убийству драконов, душам и аксессуарам в Butcher Hero",
@@ -3593,7 +3604,7 @@
   },
   {
    "card_id": "54e0f1d0d4e8",
-   "headline": "None of these worked for me, roughly how long after reset until they expire, 1 o",
+   "headline": "Проблемы с активацией промокодов в Butcher Hero",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wb0d69/best_code_8_sept_2026/peui3ta/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3604,7 +3615,7 @@
   },
   {
    "card_id": "8ebeb343cb2a",
-   "headline": "I just did it took 5 hours lol",
+   "headline": "Споры о получении бесконечных гемов на iOS",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzykjd/como_ter_gemas_infinitas_em_ios/peumlk2/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3615,7 +3626,7 @@
   },
   {
    "card_id": "fbc31b7fead8",
-   "headline": "What is the time glich you are talking about?",
+   "headline": "Обсуждение бага с изменением времени в Butcher Hero",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0jait/daily_leagues/peweyqn/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3626,7 +3637,7 @@
   },
   {
    "card_id": "4699d77d1d04",
-   "headline": "Gold boss tower drops",
+   "headline": "Вопросы игроков по механике улучшения Gold boss tower drops",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzptk3/gold_boss_tower_drops/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3637,7 +3648,7 @@
   },
   {
    "card_id": "911f67d49302",
-   "headline": "Crystal advice",
+   "headline": "Вопрос по приоритету прокачки кристаллов в Butcher Hero",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0sqhf/crystal_advice/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3648,7 +3659,7 @@
   },
   {
    "card_id": "7240aec16abf",
-   "headline": "Нет кэшбека",
+   "headline": "Проблемы с начислением кэшбека в Butcher Hero",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gi9z/нет_кэшбека/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3659,7 +3670,7 @@
   },
   {
    "card_id": "ded973374828",
-   "headline": "Escudo cogumelo",
+   "headline": "Прокачка грибного щита",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x20rdj/escudo_cogumelo/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3670,7 +3681,7 @@
   },
   {
    "card_id": "031d906ce570",
-   "headline": "New Shortcut but Closed!? 2.0.4",
+   "headline": "Проблема с закрытым срезом в версии 2.0.4",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x25vbk/new_shortcut_but_closed_204/",
    "platforms": [
     "r/ButcherHero_HooknChew"
@@ -3681,51 +3692,51 @@
   },
   {
    "card_id": "de4f86027b8e",
-   "headline": "Butcher Hero\nDefinitely far from perfect but scratches an itch. Feels like one o",
+   "headline": "Впечатления об idle RPG Butcher Hero",
    "url": "https://www.reddit.com/r/IdleObeliskMiner/comments/1wqohwn/what_mobile_games_do_you_guys_play_besides_this/pc8gyt8/",
    "platforms": [
     "r/IdleObeliskMiner"
    ],
    "date": "2026-09-26",
    "count": 1,
-   "type": "обсуждение"
+   "type": "мнение"
   },
   {
    "card_id": "d9ef3ce715eb",
-   "headline": "Butcher's hero damage is sort of a great example of the misleading nature of the",
+   "headline": "Урон Мясника и обманчивая статистика",
    "url": "https://www.reddit.com/r/heroesofthestorm/comments/1wr3688/new_players_beware_of_scrublords_shaming_you_with/pc9wxh5/",
    "platforms": [
     "r/heroesofthestorm"
    ],
    "date": "2026-09-27",
    "count": 1,
-   "type": "обсуждение"
+   "type": "мнение"
   },
   {
    "card_id": "c7ee5959fab5",
-   "headline": "I’ve got another treasure for you. \nTo get those daily boss tower tickets plus t",
+   "headline": "Как фармить билеты боссов и оранжевые души через смену даты",
    "url": "https://www.reddit.com/r/DevourIdleRPG/comments/1wi4ts1/any_suggestion_on_how_to_kill_this_mutt/pcg48ah/",
    "platforms": [
     "r/DevourIdleRPG"
    ],
    "date": "2026-09-27",
    "count": 1,
-   "type": "обсуждение"
+   "type": "гайд"
   },
   {
    "card_id": "f5d430b8d5b3",
-   "headline": "Dota is a cool game - reminds me of Butcher Hero: Monster Idle RPG😌",
+   "headline": "Игрок сравнил Dota 2 с Butcher Hero",
    "url": "https://www.reddit.com/r/DotA2/comments/1wsovzx/ok_at_this_point_they_are_doing_copyright/pcqj8o0/",
    "platforms": [
     "r/DotA2"
    ],
    "date": "2026-09-29",
    "count": 1,
-   "type": "обсуждение"
+   "type": "мнение"
   },
   {
    "card_id": "1659c8c351c5",
-   "headline": "O último... Se for PS/Emulador, foi Samurai Warrios 2. Se for Mobile, foi Butche",
+   "headline": "Упоминание Butcher Hero в обсуждении видеоигр",
    "url": "https://www.reddit.com/r/perguntas/comments/1wr1ds7/baseado_no_último_jogo_que_jogou_você_seria_preso/pcujo2i/",
    "platforms": [
     "r/perguntas"
@@ -3736,18 +3747,18 @@
   },
   {
    "card_id": "4d0edbfc4097",
-   "headline": "Personally I like that Grok isn't heavily censored. \nThere's a pay to win cell p",
+   "headline": "Мнение игрока о монетизации Butcher Hero и ИИ Grok",
    "url": "https://www.reddit.com/r/SpaceXBets/comments/1wty361/what_are_the_chances_elon_has_partied_before/pcylx8f/",
    "platforms": [
     "r/SpaceXBets"
    ],
    "date": "2026-09-30",
    "count": 1,
-   "type": "обсуждение"
+   "type": "мнение"
   },
   {
    "card_id": "8e1cb434bfc3",
-   "headline": "Try butcher hero 😅",
+   "headline": "Рекомендация попробовать Butcher Hero",
    "url": "https://www.reddit.com/r/AlienInvasionRPG/comments/1wswhqu/im_free/pd8yi80/",
    "platforms": [
     "r/AlienInvasionRPG"
@@ -3758,18 +3769,18 @@
   },
   {
    "card_id": "b40954eec244",
-   "headline": "Watch the pinned video on the butcher hero page",
+   "headline": "Как получить предмет в Shroomvale 8",
    "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy1y9c/how_do_i_get_this_in_shroomvale8/pdyviq5/",
    "platforms": [
     "r/ButcherHero_HooknChew"
    ],
    "date": "2026-10-05",
    "count": 1,
-   "type": "обсуждение"
+   "type": "вопрос"
   },
   {
    "card_id": "dea81008120b",
-   "headline": "Eu joguei Butcher Hero antes de ir dormir...",
+   "headline": "Игрок упомянул Butcher Hero в обсуждении на Reddit",
    "url": "https://www.reddit.com/r/jogosbrasil/comments/1wwnvha/baseado_no_último_jogo_que_jogou_você_seria_preso/pdzwlb7/",
    "platforms": [
     "r/jogosbrasil"
@@ -3777,6 +3788,138 @@
    "date": "2026-10-05",
    "count": 1,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "9aa157ee686a",
+   "headline": "Благодарность за подсказки по игре",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wybooo/best_use_for_legendary_soul_or_golden_soul_will/peu4nn5/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "2d13531cac4e",
+   "headline": "Уточнение по боссу Голему на Reddit",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wz0vq9/golem_boss_destroyed/peub6hu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "c9a43186a827",
+   "headline": "Долгая перезапуск локаций",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vjz688/respawn_timers/peujpk0/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "05d000cecdf5",
+   "headline": "Вопрос о формате даты для crystal_pass_purchase_time",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w66rc7/editing_game_files/peup0vz/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "вопрос"
+  },
+  {
+   "card_id": "fc6fb11f564b",
+   "headline": "Проверка воскрешения с полным здоровьем на Android",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vacu7b/respawn_where_you_died_with_full_health/peuvx9y/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "5c328847d37b",
+   "headline": "Вопрос игрока о стороннем ПО",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wynzdh/who_doesnt_cheat/pev21pc/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "вопрос"
+  },
+  {
+   "card_id": "4f3478551e25",
+   "headline": "Обсуждение ИИ-генерируемых комментариев на Reddit",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1v7uch2/why_i_personally_dont_spend_money_on_butcher_hero/pev9iw6/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "456a56d4c749",
+   "headline": "Пропажа квестового персонажа и лаги в Butcher Hero",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0fozn/game_started_lagging_and_quest_wont_show_up/pevrwwu/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "7a5a866dce0c",
+   "headline": "Польза апгрейда и проблема с душами обычных мобов",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wxkg4x/is_this_useful_upgrade/pewe7ku/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "de8e0bdabe1f",
+   "headline": "Сохранение прогресса между устройствами",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1kxbn/can_i_keep_progress_between_devices/pewhc25/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "вопрос"
+  },
+  {
+   "card_id": "6b9381b6737a",
+   "headline": "Проблема с прохождением островов в игре",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w5yj5m/new_glitch_preventing_island_clear/pexunyp/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "ff4994faf77a",
+   "headline": "Проблема с Демоническим кристаллом",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vwjyww/demonic_crystal/peym93p/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-10",
+   "count": 1,
+   "type": "баг-репорт"
   },
   {
    "card_id": "54d4c6918ae6",
@@ -3854,138 +3997,6 @@
    "date": "2026-11-30",
    "count": 1,
    "type": "статья"
-  },
-  {
-   "card_id": "9aa157ee686a",
-   "headline": "I foegot to say thanks! I thought I already did, I checkes the sxreenshots one b",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wybooo/best_use_for_legendary_soul_or_golden_soul_will/peu4nn5/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "2d13531cac4e",
-   "headline": "I think you mean the reaper not this one. Cuz this is boss form Previous Stage t",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wz0vq9/golem_boss_destroyed/peub6hu/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "c9a43186a827",
-   "headline": "I've only gotten to the 2nd area with the desert, and things take 10 hrs to resp",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vjz688/respawn_timers/peujpk0/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "05d000cecdf5",
-   "headline": "Whats the value format for crystal\\_pass\\_purchase\\_time, its a date format, but",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w66rc7/editing_game_files/peup0vz/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "fc6fb11f564b",
-   "headline": "yup, just tried on android, works;) thanks for the tip",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vacu7b/respawn_where_you_died_with_full_health/peuvx9y/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "5c328847d37b",
-   "headline": "Que aplicación es esa",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wynzdh/who_doesnt_cheat/pev21pc/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "4f3478551e25",
-   "headline": "lol what are these ? AI generated response to another AI generated comment ?",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1v7uch2/why_i_personally_dont_spend_money_on_butcher_hero/pev9iw6/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "456a56d4c749",
-   "headline": "Thats very odd maybe he just spawned somewhere you havent unlocked yet?",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0fozn/game_started_lagging_and_quest_wont_show_up/pevrwwu/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "7a5a866dce0c",
-   "headline": "Its good, except you will lose quite a bit of common souls, those continuously s",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wxkg4x/is_this_useful_upgrade/pewe7ku/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "de8e0bdabe1f",
-   "headline": "No.",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1kxbn/can_i_keep_progress_between_devices/pewhc25/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "6b9381b6737a",
-   "headline": "I am having the same problem. Thanks for this info. I hope you are right 👍🏻",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w5yj5m/new_glitch_preventing_island_clear/pexunyp/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-09",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "ff4994faf77a",
-   "headline": "This is how I broke it\nhttps://preview.redd.it/wyfugao6gjuh1.jpeg?width=1080&for",
-   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vwjyww/demonic_crystal/peym93p/",
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "date": "2026-10-10",
-   "count": 1,
-   "type": "обсуждение"
   },
   {
    "card_id": "73978e2e406d",
