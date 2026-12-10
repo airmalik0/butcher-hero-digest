@@ -84,3 +84,13 @@ max_cards = 30              # full cards on the page; the rest of the day's topi
 max_cards_per_run = 30      # summaries per run, spent on the highest-ranked topics first
 min_interval_seconds = 4.5
 max_input_chars = 6000
+# Fallback chain. A link that answers 5xx, 429 or times out hands the card to the next one; the AI stops only when
+# every link refused. A rejected key skips the remaining models of that provider.
+# Other models of the main provider (AI_BASE_URL, same AI_API_KEY), in order:
+fallback_models = ["gemini-flash-lite-latest"]
+
+# Other providers, in order; a provider is used only when the env variable named in key_env is set.
+[[ai.fallback_providers]]
+base_url = "https://api.groq.com/openai/v1"
+key_env = "GROQ_API_KEY"
+models = ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]

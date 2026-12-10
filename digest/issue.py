@@ -109,7 +109,8 @@ def card_view(row, store: Store, day_start: str) -> dict:
     summary = json.loads(row["summary"]) if row["summary"] else None
     if summary:
         order = summary.get("item_order")
-        summary = {**validate(summary, len(order or []) or 99), "item_order": order}
+        model = clip(str(summary.get("model") or ""), 80)
+        summary = {**validate(summary, len(order or []) or 99), "item_order": order, "model": model}
     order = (summary or {}).get("item_order") or []
     ordered = sorted(
         items,
@@ -135,6 +136,7 @@ def card_view(row, store: Store, day_start: str) -> dict:
         "added_by_author": (summary or {}).get("added_by_author"),
         "key_refs": [r for r in (summary or {}).get("key_refs") or [] if r in by_ref],
         "ai_status": "done" if summary and row["ai_status"] == "done" else row["ai_status"],
+        "ai_model": (summary or {}).get("model") or "",
         "ai_error": row["ai_error"] or "",
         "stale_summary": bool(summary) and row["ai_status"] != "done",
         "is_update": row["created_at"] < day_start,

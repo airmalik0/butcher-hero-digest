@@ -316,3 +316,57 @@ def test_later_run_spends_spare_quota_and_a_broken_key_keeps_old_summaries(cfg, 
     assert [c["ai_status"] for c in issue["cards"]].count("done") == 2  # earlier summaries are kept
     assert "ИИ недоступен" in (cfg.site_dir / "index.html").read_text("utf-8")
     assert fake_ai.calls == calls + 1  # stopped at the first refusal instead of failing card after card
+
+
+def _two_cards(sources):
+    sources.set(
+        "youtube",
+        [make_item("youtube", "video", "https://www.youtube.com/watch?v=ddddddddddd", title="Butcher Hero boss tower")],
+    )
+    sources.set(
+        "news", [make_item("news", "article", "https://site.com/butcher-hero-island", title="Butcher Hero island")]
+    )
+
+
+@pytest.mark.parametrize(("failure", "tries"), [("down", 3), ("timeout", 3), ("quota", 2)])
+def test_main_model_down_hands_the_cards_to_the_next_link(cfg, sources, fake_ai, failure, tries):
+    cfg.ai.fallback_models = ["backup-model"]
+    fake_ai.per_model = {"test-model": failure}
+    _two_cards(sources)
+    result = run(cfg)
+    assert result["ai"]["ok"] is True and result["ai"]["by_model"] == {"backup-model": 2}
+    assert fake_ai.models.count("test-model") == tries  # retried, then skipped for the rest of the run
+    cards = read_issue(cfg)["cards"]
+    assert all(c["ai_status"] == "done" and c["ai_model"] == "backup-model" for c in cards)
+    page = (cfg.site_dir / "index.html").read_text("utf-8")
+    assert "ИИ недоступен" not in page and "Пересказ ИИ: backup-model" in page
+
+
+def test_rejected_key_skips_its_provider_and_only_all_links_down_stop_the_ai(cfg, sources, fake_ai):
+    cfg.ai.fallback_models = ["backup-model"]
+    cfg.ai.fallback_providers = [{"base_url": "https://other.example/v1", "models": ["other-model"], "api_key": "k2"}]
+    fake_ai.per_model = {"test-model": "badkey_list"}
+    _two_cards(sources)
+    result = run(cfg)
+    assert result["ai"]["ok"] is True and result["ai"]["by_model"] == {"other-model": 2}
+    assert fake_ai.models.count("test-model") == 1
+    assert "backup-model" not in fake_ai.models  # same provider and key as the rejected link
+    summaries = {c["card_id"]: c["summary"] for c in read_issue(cfg)["cards"]}
+
+    # later the same day every link is down: the AI stops, earlier summaries stay, the page says so
+    fake_ai.per_model, fake_ai.mode = {}, "down"
+    new = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/ButcherHero_HooknChew/comments/ee5555/chest_map/",
+        title="Butcher Hero chest map",
+        text="Where is the chest on island 3?",
+    )
+    sources.set("reddit", [new])
+    result = run(cfg, now=NOW + timedelta(hours=2))
+    assert result["ai"]["ok"] is False
+    assert all(m in result["ai"]["error"] for m in ("test-model", "backup-model", "other-model"))
+    issue = read_issue(cfg)
+    assert {c["card_id"]: c["summary"] for c in issue["cards"] if c["card_id"] in summaries} == summaries
+    assert [c["ai_status"] for c in issue["cards"]].count("pending") == 1
+    assert "ИИ недоступен" in (cfg.site_dir / "index.html").read_text("utf-8")

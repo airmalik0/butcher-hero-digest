@@ -133,6 +133,7 @@ def summarize_card(
         # free models sometimes break the JSON; one more attempt is cheaper than a card without a summary
         result = validate(client.complete_json(SYSTEM, prompt + "\n\nОтвет — только валидный JSON.", key), len(items))
     result["item_order"] = [i.item_id for i in items]
+    result["model"] = client.last_model  # which link of the fallback chain wrote it, shown on the card
     return result
 
 

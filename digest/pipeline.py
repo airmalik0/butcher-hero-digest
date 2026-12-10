@@ -110,6 +110,12 @@ def cluster(cfg: Config, store: Store, new_items: list, run_id: int, now: dateti
     return cl
 
 
+def _count_done(status: dict, summary: dict) -> None:
+    status["done"] += 1
+    model = summary.get("model") or "?"
+    status["by_model"][model] = status["by_model"].get(model, 0) + 1
+
+
 def _summarize_spare(
     cfg: Config, store: Store, client, official: dict, now: datetime, budget: int, status: dict
 ) -> str:
@@ -124,7 +130,7 @@ def _summarize_spare(
         try:
             summary = summarize_card(client, row["card_id"], chosen, official, cfg.ai.max_input_chars)
             store.save_summary(row["card_id"], summary, "done")
-            status["done"] += 1
+            _count_done(status, summary)
         except AIUnavailable as exc:
             store.save_summary(row["card_id"], None, "skipped", str(exc))
             log.warning("AI stopped: %s", exc)
@@ -145,6 +151,7 @@ def summarize(cfg: Config, store: Store, record: bool, now: datetime | None = No
         "ok": True,
         "error": "",
         "done": 0,
+        "by_model": {},
         "failed": 0,
         "pending": 0,
     }
@@ -167,7 +174,7 @@ def summarize(cfg: Config, store: Store, record: bool, now: datetime | None = No
         try:
             summary = summarize_card(client, row["card_id"], items, official, cfg.ai.max_input_chars)
             store.save_summary(row["card_id"], summary, "done")
-            status["done"] += 1
+            _count_done(status, summary)
         except AIUnavailable as exc:
             stopped = str(exc)
             store.save_summary(row["card_id"], None, "pending", stopped)

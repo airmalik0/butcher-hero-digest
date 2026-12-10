@@ -68,6 +68,7 @@
     {% if card.facts %}<div class="block facts"><h4>Факты из материалов</h4><ul>{% for p in card.facts %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
     {% if card.opinions %}<div class="block"><h4>Мнения</h4><ul>{% for p in card.opinions %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
     {% if card.bugs %}<div class="block bugs"><h4>Сообщения об ошибках (не подтверждены)</h4><ul>{% for p in card.bugs %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if card.ai_model %}<p class="refline" style="margin:6px 0 0">Пересказ ИИ: {{ card.ai_model }}</p>{% endif %}
   {% else %}
     <p class="stats">Пересказ ИИ ещё не готов{% if card.ai_error %} ({{ card.ai_error }}){% endif %}. Исходный текст — в источниках ниже.</p>
     {% if card.added_by_author_raw %}<div class="block added"><h4>Что добавил автор</h4><ul>{% for s in card.added_by_author_raw %}<li>{{ s }}</li>{% endfor %}</ul>

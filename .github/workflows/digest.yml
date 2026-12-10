@@ -43,6 +43,8 @@ jobs:
           AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai' }}
           AI_MODEL: ${{ vars.AI_MODEL || 'gemini-3.5-flash-lite' }}
           AI_API_KEY: ${{ inputs.break_ai_key && 'invalid-key-failure-drill' || secrets.AI_API_KEY }}
+          # fallback provider (config.toml -> [[ai.fallback_providers]]); the drill breaks it too
+          GROQ_API_KEY: ${{ inputs.break_ai_key && 'invalid-key-failure-drill' || secrets.GROQ_API_KEY }}
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}

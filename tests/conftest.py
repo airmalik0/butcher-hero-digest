@@ -53,7 +53,7 @@ def cfg(tmp_path, monkeypatch):
     monkeypatch.setenv("AI_BASE_URL", "https://ai.example/v1")
     monkeypatch.setenv("AI_MODEL", "test-model")
     monkeypatch.setenv("AI_MIN_INTERVAL", "0")
-    for name in ("YOUTUBE_API_KEY", "REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET", "X_BEARER_TOKEN"):
+    for name in ("YOUTUBE_API_KEY", "REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET", "X_BEARER_TOKEN", "GROQ_API_KEY"):
         monkeypatch.delenv(name, raising=False)  # tests never reach real services, whatever the shell has
     return load_config(
         ROOT / "config.toml",
@@ -101,23 +101,41 @@ def sources(monkeypatch):
 
 
 class FakeAI:
-    """OpenAI-compatible endpoint. mode: 'ok' | 'quota' | 'badkey'."""
+    """OpenAI-compatible endpoint. mode: 'ok' | 'quota' | 'badkey' | 'badkey_list' | 'down' (503) | 'timeout';
+    `per_model` sets the mode of one model, the rest follow `mode`."""
 
     def __init__(self):
         self.mode = "ok"
+        self.per_model: dict[str, str] = {}
         self.calls = 0
+        self.models: list[str] = []  # model of every request, in order
 
     def post(self, url, json=None, timeout=None, headers=None):  # noqa: A002 - mirrors httpx.post
         self.calls += 1
+        self.models.append(json["model"])
         request = httpx.Request("POST", url)
-        if self.mode == "quota":
+        mode = self.per_model.get(json["model"], self.mode)
+        if mode == "timeout":
+            raise httpx.ReadTimeout("timed out", request=request)
+        if mode == "down":  # what Gemini Free answers under load
+            body = [
+                {
+                    "error": {
+                        "code": 503,
+                        "message": "This model is currently experiencing high demand.",
+                        "status": "UNAVAILABLE",
+                    }
+                }
+            ]
+            return httpx.Response(503, json=body, request=request)
+        if mode == "quota":
             return httpx.Response(
                 429, json={"error": {"status": "RESOURCE_EXHAUSTED", "message": "Quota exceeded"}}, request=request
             )
-        if self.mode == "badkey_list":  # what Gemini's OpenAI endpoint answers to a wrong key since late 2026
+        if mode == "badkey_list":  # what Gemini's OpenAI endpoint answers to a wrong key since late 2026
             body = [{"error": {"code": 400, "message": "Please pass a valid API key", "status": "INVALID_ARGUMENT"}}]
             return httpx.Response(400, json=body, request=request)
-        if self.mode == "badkey":  # what Gemini answered to a wrong key earlier
+        if mode == "badkey":  # what Gemini answered to a wrong key earlier
             body = {
                 "error": {
                     "code": 400,

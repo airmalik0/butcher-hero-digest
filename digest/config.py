@@ -15,10 +15,13 @@ class AISettings:
     min_interval_seconds: float = 4.5
     max_input_chars: int = 6000
     replay: bool = False  # demo mode: answers come from saved responses
+    # fallback chain: other models of the same provider and key, then other providers (base_url, models, api_key)
+    fallback_models: list[str] = field(default_factory=list)
+    fallback_providers: list[dict] = field(default_factory=list)
 
     @property
     def enabled(self) -> bool:
-        return bool(self.api_key) or self.replay
+        return bool(self.api_key) or any(p["api_key"] for p in self.fallback_providers) or self.replay
 
 
 @dataclass
@@ -72,6 +75,15 @@ def load_config(
         min_interval_seconds=float(os.environ.get("AI_MIN_INTERVAL", ai_raw.get("min_interval_seconds", 4.5))),
         max_input_chars=int(ai_raw.get("max_input_chars", 6000)),
         replay=mode == "replay" and not os.environ.get("AI_API_KEY"),
+        fallback_models=[str(m) for m in ai_raw.get("fallback_models", [])],
+        fallback_providers=[
+            {
+                "base_url": str(p["base_url"]).rstrip("/"),
+                "models": [str(m) for m in p.get("models", [])],
+                "api_key": os.environ.get(str(p.get("key_env", "")), ""),
+            }
+            for p in ai_raw.get("fallback_providers", [])
+        ],
     )
     return Config(
         raw=raw,
