@@ -53,6 +53,8 @@ def cfg(tmp_path, monkeypatch):
     monkeypatch.setenv("AI_BASE_URL", "https://ai.example/v1")
     monkeypatch.setenv("AI_MODEL", "test-model")
     monkeypatch.setenv("AI_MIN_INTERVAL", "0")
+    for name in ("YOUTUBE_API_KEY", "REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET", "X_BEARER_TOKEN"):
+        monkeypatch.delenv(name, raising=False)  # tests never reach real services, whatever the shell has
     return load_config(
         ROOT / "config.toml",
         data_dir=tmp_path / "data",

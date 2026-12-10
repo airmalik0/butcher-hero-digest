@@ -2,12 +2,16 @@
 
 From datacenter IPs (GitHub Actions) YouTube answers video pages with "Sign in to confirm you're not a bot", while
 search still works. Then the date and description come from the channel's public RSS feed (latest 15 videos).
+
+With YOUTUBE_API_KEY set, search goes through YouTube Data API v3 instead (search.list by date + videos.list), and
+yt-dlp stays the fallback when the API refuses (quota, wrong key).
 """
 
 from __future__ import annotations
 
+import os
 import xml.etree.ElementTree as ET
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from urllib.parse import quote_plus
 
 from ..fetcher import FetchError
@@ -16,6 +20,7 @@ from ..textutil import canonical_url, extract_links
 from . import SourceContext
 
 SORT_BY_DATE = "CAI%253D"
+API = "https://www.googleapis.com/youtube/v3"
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
 NS = {
     "a": "http://www.w3.org/2005/Atom",
@@ -116,7 +121,111 @@ def _published(d: dict) -> datetime | None:
     return None
 
 
+def _item(vid: str, d: dict, official: bool = False) -> Item:
+    url = f"https://www.youtube.com/watch?v={vid}"
+    description = (d.get("description") or "").strip()
+    item = Item(
+        source="youtube",
+        kind="video",
+        url=url,
+        title=d.get("title") or "",
+        text=description,
+        author=d.get("channel") or d.get("uploader_id") or "",
+        platform="YouTube",
+        published_at=_published(d),
+        only_title=len(description) < 40,
+        links=extract_links(description),
+        extra={
+            "channel_id": d.get("channel_id") or "",
+            "handle": d.get("uploader_id") or "",
+            "views": d.get("view_count"),
+            "duration": d.get("duration"),
+            "official_feed": official,
+        },
+    )
+    item.canonical_url = canonical_url(url)
+    return item
+
+
+def _official_uploads(ctx: SourceContext, found: dict, errors: list) -> None:
+    """Official channel uploads: excluded from the digest, but they let us recognise mirrors and reactions."""
+    for handle in ctx.cfg.official.get("youtube_channels", []):
+        if not handle.startswith("@"):
+            continue
+        url = f"https://www.youtube.com/{handle}/videos"
+        try:
+            for e in ctx.fetcher.call("youtube", f"channel:{handle}:10", lambda u=url: _search(u, 10)):
+                e.setdefault("channel", handle)
+                e["_official_feed"] = True
+                found.setdefault(e["id"], e)
+        except FetchError as exc:
+            errors.append(f"канал {handle}: {exc}")
+
+
+def _api_get(ctx: SourceContext, method: str, params: dict, key: str) -> dict:
+    # the key goes in a header: URLs end up in fixtures and error messages, headers do not
+    return ctx.fetcher.get(
+        "youtube", f"{API}/{method}", params=params, headers={"X-goog-api-key": key}, retries=1
+    ).json()
+
+
+def _fetch_api(ctx: SourceContext, key: str) -> SourceResult:
+    """Quota: search.list costs 100 units, videos.list 1 unit per 50 ids. A run with 4 queries spends ~402 of the
+    10 000 free daily units, so even ten manual runs a day leave more than half."""
+    conf = ctx.cfg.source("youtube")
+    after = ctx.now - timedelta(days=int(ctx.cfg.search.get("lookback_days", 75)))
+    ids: list[str] = []
+    for q in conf.get("queries", []):
+        params = {
+            "part": "snippet",
+            "q": q,
+            "type": "video",
+            "order": "date",
+            "publishedAfter": after.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "maxResults": min(int(conf.get("api_max_per_query", 50)), 50),
+        }
+        for hit in _api_get(ctx, "search", params, key).get("items", []):
+            vid = (hit.get("id") or {}).get("videoId")
+            if vid and vid not in ids:
+                ids.append(vid)
+    fresh = [v for v in ids if canonical_url(f"https://www.youtube.com/watch?v={v}") not in ctx.known_urls]
+    items = []
+    for start in range(0, len(fresh), 50):
+        params = {"part": "snippet,statistics", "id": ",".join(fresh[start : start + 50]), "maxResults": 50}
+        for v in _api_get(ctx, "videos", params, key).get("items", []):
+            sn, st = v.get("snippet") or {}, v.get("statistics") or {}
+            d = {
+                "title": sn.get("title"),
+                "description": sn.get("description"),
+                "channel": sn.get("channelTitle"),
+                "channel_id": sn.get("channelId"),
+                "timestamp": datetime.fromisoformat(sn["publishedAt"]).timestamp() if sn.get("publishedAt") else None,
+                "view_count": int(st["viewCount"]) if str(st.get("viewCount", "")).isdigit() else None,
+            }
+            items.append(_item(v["id"], d))
+    errors: list[str] = []
+    official: dict[str, dict] = {}
+    _official_uploads(ctx, official, errors)
+    items += [_item(vid, e, official=True) for vid, e in official.items() if vid not in ids]
+    items = [i for i in items if i.canonical_url not in ctx.known_urls]
+    note = f"найдено {len(ids)}, новых с датой {len(fresh)}"
+    return SourceResult("youtube", True, items, note="; ".join([note, *errors]), backend="youtube data api")
+
+
 def fetch(ctx: SourceContext) -> SourceResult:
+    key = os.environ.get("YOUTUBE_API_KEY", "")
+    if not key or ctx.fetcher.mode == "replay":
+        return _fetch_ytdlp(ctx)
+    try:
+        return _fetch_api(ctx, key)
+    except (FetchError, KeyError, ValueError) as exc:
+        res = _fetch_ytdlp(ctx)
+        reason = str(exc).split(" from ")[0][:60]  # "HTTP 403 from https://..." -> "HTTP 403"
+        res.note = "; ".join(x for x in (f"YouTube Data API отказал ({reason}), поиск через yt-dlp", res.note) if x)
+        return res
+
+
+def _fetch_ytdlp(ctx: SourceContext) -> SourceResult:
     conf = ctx.cfg.source("youtube")
     per_query = int(conf.get("max_per_query", 20))
     found: dict[str, dict] = {}
@@ -129,18 +238,7 @@ def fetch(ctx: SourceContext) -> SourceResult:
                 found.setdefault(e["id"], e)
         except FetchError as exc:
             errors.append(f"поиск «{q}»: {exc}")
-    # official channel uploads: they are excluded from the digest but let us recognise mirrors and reactions
-    for handle in ctx.cfg.official.get("youtube_channels", []):
-        if not handle.startswith("@"):
-            continue
-        url = f"https://www.youtube.com/{handle}/videos"
-        try:
-            for e in ctx.fetcher.call("youtube", f"channel:{handle}:10", lambda u=url: _search(u, 10)):
-                e.setdefault("channel", handle)
-                e["_official_feed"] = True
-                found.setdefault(e["id"], e)
-        except FetchError as exc:
-            errors.append(f"канал {handle}: {exc}")
+    _official_uploads(ctx, found, errors)
     if queries and len(errors) >= len(queries):
         return SourceResult("youtube", False, error="; ".join(errors))
 
@@ -175,27 +273,7 @@ def fetch(ctx: SourceContext) -> SourceResult:
                     continue
                 d.update({k: v for k, v in feed[vid].items() if v not in (None, "")})
                 via_feed += 1
-        description = (d.get("description") or "").strip()
-        item = Item(
-            source="youtube",
-            kind="video",
-            url=url,
-            title=d.get("title") or "",
-            text=description,
-            author=d.get("channel") or d.get("uploader_id") or "",
-            platform="YouTube",
-            published_at=_published(d),
-            only_title=len(description) < 40,
-            links=extract_links(description),
-            extra={
-                "channel_id": d.get("channel_id") or "",
-                "handle": d.get("uploader_id") or "",
-                "views": d.get("view_count"),
-                "duration": d.get("duration"),
-                "official_feed": bool(e.get("_official_feed")),
-            },
-        )
-        item.canonical_url = canon
+        item = _item(vid, d, official=bool(e.get("_official_feed")))
         items.append(item)
     if page_errors:
         reason = "бот-проверка YouTube" if any("not a bot" in m for m in page_errors) else _short(page_errors[0])

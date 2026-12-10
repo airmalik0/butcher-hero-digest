@@ -1,0 +1,270 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "vR9sAKRdx5zpe9m62yGAbpN8ZLM",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "K5qkWhslkfFh2XD9QZxj9KQGY-0",
+      "id": "AuQVwREWOSQ",
+      "snippet": {
+        "publishedAt": "2026-12-10T16:22:17Z",
+        "channelId": "UCegDy2wnV1FjOM4BBhVCCKA",
+        "title": "Butcher Hero: Hook'n'Chew - \"Tree Golems\" 🌳",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shin Igami",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Butcher Hero: Hook'n'Chew - \"Tree Golems\" 🌳",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "statistics": {
+        "viewCount": "1",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "qQhkKgxZby9Nu6XnkU942PZax10",
+      "id": "-E-7xnVbGHY",
+      "snippet": {
+        "publishedAt": "2026-12-10T15:39:25Z",
+        "channelId": "UCqK5a12otDdYMny_vjDY-Qg",
+        "title": "Butcher hero 57/57 gizli sandık yerleri",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "tuna65",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "tr",
+        "localized": {
+          "title": "Butcher hero 57/57 gizli sandık yerleri",
+          "description": ""
+        },
+        "defaultAudioLanguage": "tr"
+      },
+      "statistics": {
+        "viewCount": "4",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "3SAKBPx5Yu4g1Uxu7r0DJiOqsnk",
+      "id": "aGgUgmyBgcE",
+      "snippet": {
+        "publishedAt": "2026-12-10T12:34:59Z",
+        "channelId": "UCxeCUHKcL3tlrykj8MO8Eag",
+        "title": "Hidden Chest Location #3 - Butcher Hero: Hook'n'Chew RPG (Island 3 Crystal Tundra) 3/57 #butcherhero",
+        "description": "How to find the third hidden treasure chest (3/57) on Island 3 (Crystal Tundra) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️❄️\n• Chest Number: 3 / 57 (Third Secret Chest)\n• Location: Island 3 – Crystal Tundra\n• Rewards: Gems, Gear, Enchanting Crystals & Souls\nSubscribe for all 57 Butcher Hero secret chest locations, boss guides, and island walkthroughs!\n#butcherhero #butcherherohooknchew #butcherheroidlerpg #crystaltundra #chestlocation #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/sardefault.jpg",
+            "width": 1530,
+            "height": 2720
+          }
+        },
+        "channelTitle": "Shadic Gaming",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Hidden Chest Location #3 - Butcher Hero: Hook'n'Chew RPG (Island 3 Crystal Tundra) 3/57 #butcherhero",
+          "description": "How to find the third hidden treasure chest (3/57) on Island 3 (Crystal Tundra) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️❄️\n• Chest Number: 3 / 57 (Third Secret Chest)\n• Location: Island 3 – Crystal Tundra\n• Rewards: Gems, Gear, Enchanting Crystals & Souls\nSubscribe for all 57 Butcher Hero secret chest locations, boss guides, and island walkthroughs!\n#butcherhero #butcherherohooknchew #butcherheroidlerpg #crystaltundra #chestlocation #shorts"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "statistics": {
+        "viewCount": "34",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "9v4ra0uCa1gAnsax-4lC6p9OJ4E",
+      "id": "uzfQT4sO8oo",
+      "snippet": {
+        "publishedAt": "2026-12-10T09:14:58Z",
+        "channelId": "UCBSVd9U47eu28sQ2fSrvflQ",
+        "title": "ohh 🤗 great  this game # #butcherhero #gaming #games",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Butchers hero",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "ohh 🤗 great  this game # #butcherhero #gaming #games",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "statistics": {
+        "viewCount": "115",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "0mWISVwY29qIsUSBCPu7JAbWrTg",
+      "id": "n1GgKdlgbFM",
+      "snippet": {
+        "publishedAt": "2026-12-10T09:10:44Z",
+        "channelId": "UCoIYmBQNvtpRwUdJzjbeuCw",
+        "title": "Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+        "description": "We teach you how to unlock the Crystal Jar and Gem Ring for free, which strategies to use with them and which item is more important, how to unlock the rest of the mythical, how to get more achievements in the Soul Tree and Los dip on free gems, horseshoe items, how to make 400 Crystal Golems appear during the event, and more in Butcher Hero: Hook ‘n Chew RPG!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Game Hydro",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+          "description": "We teach you how to unlock the Crystal Jar and Gem Ring for free, which strategies to use with them and which item is more important, how to unlock the rest of the mythical, how to get more achievements in the Soul Tree and Los dip on free gems, horseshoe items, how to make 400 Crystal Golems appear during the event, and more in Butcher Hero: Hook ‘n Chew RPG!"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "391",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 5,
+    "resultsPerPage": 5
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "1EfDt87F4vKLl1fhV1VQp2zR70s",
+  "nextPageToken": "CAUQAA",
+  "regionCode": "UZ",
+  "pageInfo": {
+    "totalResults": 781502,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "RyR7UGmoJQ5Pnrf12cUlz9RMg-U",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AuQVwREWOSQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T16:22:17Z",
+        "channelId": "UCegDy2wnV1FjOM4BBhVCCKA",
+        "title": "Butcher Hero: Hook&#39;n&#39;Chew - &quot;Tree Golems&quot; 🌳",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AuQVwREWOSQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shin Igami",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T16:22:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nhz5GsBawSsZjTkj7Ippq6dfIAE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-E-7xnVbGHY"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T15:39:25Z",
+        "channelId": "UCqK5a12otDdYMny_vjDY-Qg",
+        "title": "Butcher hero 57/57 gizli sandık yerleri",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-E-7xnVbGHY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "tuna65",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T15:39:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DwLR3pjg82CLA0-1AjRnLrRM5pI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "aGgUgmyBgcE"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T12:34:59Z",
+        "channelId": "UCxeCUHKcL3tlrykj8MO8Eag",
+        "title": "Hidden Chest Location #3 - Butcher Hero: Hook&#39;n&#39;Chew RPG (Island 3 Crystal Tundra) 3/57 #butcherhero",
+        "description": "How to find the third hidden treasure chest (3/57) on Island 3 (Crystal Tundra) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/aGgUgmyBgcE/sardefault.jpg",
+            "width": 1530,
+            "height": 2720
+          }
+        },
+        "channelTitle": "Shadic Gaming",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T12:34:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "RTzt-v8q-Q18zTU9Cf6j-NtT4vQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uzfQT4sO8oo"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T09:14:58Z",
+        "channelId": "UCBSVd9U47eu28sQ2fSrvflQ",
+        "title": "ohh 🤗 great  this game # #butcherhero #gaming #games",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uzfQT4sO8oo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Butchers hero",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T09:14:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bTSqU0l4BkuP8ioDWW_51SGkaks",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "n1GgKdlgbFM"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T09:10:44Z",
+        "channelId": "UCoIYmBQNvtpRwUdJzjbeuCw",
+        "title": "Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG",
+        "description": "We teach you how to unlock the Crystal Jar and Gem Ring for free, which strategies to use with them and which item is more ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/n1GgKdlgbFM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Game Hydro",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T09:10:44Z"
+      }
+    }
+  ]
+}
