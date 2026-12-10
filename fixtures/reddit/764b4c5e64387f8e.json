@@ -1,0 +1,9 @@
+{
+ "key": "https://api.pullpush.io/reddit/search/submission/?q=%22butcher+hero%22+boss+tower&size=100&sort=desc&sort_type=created_utc",
+ "captured_at": "2026-12-10T14:15:52+00:00",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json"
+ },
+ "body": "{\"data\":[],\"metadata\":{\"query_str\":\"\\\"butcher hero\\\" 'boss' 'tower'\",\"lang_id\":\"regex\"},\"error\":null}"
+}

@@ -1,0 +1,52 @@
+{
+ "_note": "Saved data, not a live API answer. The 5 latest posts of the public profile https://x.com/multicast_games, copied from the page in a browser on 2026-12-10 without logging in and arranged in the X API v2 search response format. created_at is decoded from the post id (snowflake). X search needs a login or the paid API, so no third-party posts could be captured.",
+ "data": [
+  {
+   "id": "2130719689131045097",
+   "text": "Dress code: royal. Butcher brought his usual shorts.\n\nWould you let him in?\n\n#ButcherHero #GamingMemes #FantasyArt",
+   "created_at": "2026-12-09T17:42:15.000Z",
+   "author_id": "multicast_games",
+   "conversation_id": "2130719689131045097"
+  },
+  {
+   "id": "2130395986300489915",
+   "text": "Everyone’s waiting for the midnight launch. But where’s Butcher?\n\nSpot him and tell us where.\n\n#ButcherHero #FindButcher #GamingPuzzle",
+   "created_at": "2026-12-08T20:15:58.000Z",
+   "author_id": "multicast_games",
+   "conversation_id": "2130395986300489915"
+  },
+  {
+   "id": "2129970315878949193",
+   "text": "The boss can wait. That chest looks promising.\n\nLoot first or boss first?\n\n#ButcherHero #Loot #GamingMemes",
+   "created_at": "2026-12-07T16:04:30.000Z",
+   "author_id": "multicast_games",
+   "conversation_id": "2129970315878949193"
+  },
+  {
+   "id": "2129619013743280471",
+   "text": "Stage 2. Butcher boards the ship. Captain Cactus would like a word.\n\nWhich boss should Butcher fight in Stage 3?\n\n#ButcherHero #PixelArt #BeatEmUp",
+   "created_at": "2026-12-06T16:48:33.000Z",
+   "author_id": "multicast_games",
+   "conversation_id": "2129619013743280471"
+  },
+  {
+   "id": "2128861571237793793",
+   "text": "You relax. Butcher does the heavy lifting.\n\nWhich boss has kept him busiest?\n\n#ButcherHero #IdleRPG #GamingMemes",
+   "created_at": "2026-12-04T14:38:45.000Z",
+   "author_id": "multicast_games",
+   "conversation_id": "2128861571237793793"
+  }
+ ],
+ "includes": {
+  "users": [
+   {
+    "id": "multicast_games",
+    "username": "multicast_games",
+    "name": "Multicast"
+   }
+  ]
+ },
+ "meta": {
+  "result_count": 5
+ }
+}

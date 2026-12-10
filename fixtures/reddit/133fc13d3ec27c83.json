@@ -1,0 +1,9 @@
+{
+ "key": "https://api.pullpush.io/reddit/search/comment/?subreddit=ButcherHeroOfficial&size=100&sort=desc",
+ "captured_at": "2026-12-10T14:19:18+00:00",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json"
+ },
+ "body": "{\"data\":[],\"metadata\":{},\"error\":null}"
+}

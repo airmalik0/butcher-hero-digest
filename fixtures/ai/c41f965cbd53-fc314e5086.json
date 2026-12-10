@@ -1,0 +1,42 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "answer": {
+  "headline": "Обсуждение бага с таймером голема и редактирования сейвов",
+  "type": "обсуждение",
+  "summary": "Игроки обсуждают баг с таймером голема и способы его изменения через редактирование файла game_data.bin с помощью ПК. Пользователи просят подсказать конкретные строки кода для правки, а владельцы iPhone отмечают, что на iOS этот метод не работает.",
+  "debate": null,
+  "facts": [],
+  "opinions": [
+   {
+    "text": "Too bad I’m on iPhone and it won’t work for me",
+    "refs": [
+     5
+    ]
+   }
+  ],
+  "bugs": [
+   {
+    "text": "Butcherhero Golem Time Glitch",
+    "refs": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "added_by_author": null,
+  "key_refs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ }
+}

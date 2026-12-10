@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "answer": {
+  "headline": "Вопрос о привязке аккаунта между телефоном и Steam",
+  "type": "вопрос",
+  "summary": "Игрок интересуется, будет ли возможность связать мобильную версию Butcher Hero с версией игры в Steam.",
+  "debate": null,
+  "facts": [],
+  "opinions": [],
+  "bugs": [],
+  "added_by_author": null,
+  "key_refs": [
+   1
+  ]
+ }
+}

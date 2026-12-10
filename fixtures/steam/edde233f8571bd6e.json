@@ -1,0 +1,9 @@
+{
+ "key": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=4744010&count=10",
+ "captured_at": "2026-12-10T14:22:42+00:00",
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=UTF-8"
+ },
+ "body": "{\"appnews\":{\"appid\":4744010,\"newsitems\":[],\"count\":0}}"
+}

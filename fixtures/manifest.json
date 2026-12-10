@@ -1,0 +1,64 @@
+{
+ "recorded_at": "2026-12-10T14:10:57+00:00",
+ "run": {
+  "run_id": 1,
+  "new_items": 340,
+  "new_cards": 187,
+  "updated_cards": 0,
+  "sources": {
+   "reddit": {
+    "ok": true,
+    "error": "",
+    "note": "reddit.com недоступен (reddit.com: HTTP 403 from https://www.reddit.com/search.json?q=%22butcher+hero%22&sort=new), данные через зеркало PullPush; не ответили 3 запросов: search('\"butcher hero\"',): HTTP 503 from https://api.pullpush.io/reddit/search/submission/?q=%22butcher+hero%22&size=100",
+    "backend": "pullpush",
+    "found": 524
+   },
+   "youtube": {
+    "ok": true,
+    "error": "",
+    "note": "",
+    "backend": "yt-dlp",
+    "found": 35
+   },
+   "news": {
+    "ok": true,
+    "error": "",
+    "note": "",
+    "backend": "google+bing rss",
+    "found": 19
+   },
+   "steam": {
+    "ok": true,
+    "error": "",
+    "note": "обзоров нет: игра в Steam ещё не вышла",
+    "backend": "steamcommunity",
+    "found": 10
+   },
+   "x": {
+    "ok": false,
+    "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+    "note": "",
+    "backend": "",
+    "found": 0
+   }
+  },
+  "ai": {
+   "provider": "generativelanguage.googleapis.com",
+   "model": "gemini-3.5-flash-lite",
+   "mode": "live",
+   "ok": false,
+   "error": "провайдер ИИ вернул HTTP 503",
+   "done": 1,
+   "failed": 0,
+   "pending": 186
+  },
+  "excluded": {
+   "duplicate": 2,
+   "homonym": 4,
+   "kept": 338,
+   "official": 11,
+   "stale": 233
+  },
+  "issue": "2026-12-10"
+ }
+}
