@@ -55,11 +55,12 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(run(cfg, now=_now(args.now), only=args.only), ensure_ascii=False, indent=1))
     elif args.cmd == "record":
         cfg = load_config(args.config, fetch_mode="record")
-        result = run(cfg, only=args.only)
+        started = datetime.now(UTC)  # the demo replays the run "as of" this moment, so time windows match exactly
+        result = run(cfg, now=started, only=args.only)
         manifest = cfg.fixtures_dir / "manifest.json"
         manifest.write_text(
             json.dumps(
-                {"recorded_at": datetime.now(UTC).isoformat(timespec="seconds"), "run": result},
+                {"recorded_at": started.isoformat(timespec="seconds"), "run": result},
                 ensure_ascii=False,
                 indent=1,
             ),
