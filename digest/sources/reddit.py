@@ -8,6 +8,7 @@ Backends, in order:
 from __future__ import annotations
 
 import os
+import re
 
 from ..fetcher import BROWSER_UA, FetchError
 from ..models import Item, SourceResult
@@ -203,15 +204,23 @@ def _collect(backend, ctx: SourceContext) -> tuple[list[Item], list[str]]:
     return items, errors
 
 
+def _short(error: str) -> str:
+    """'search(...): HTTP 403 from https://...' -> 'HTTP 403'."""
+    m = re.search(r"HTTP \d{3}|ReadTimeout|ConnectTimeout|ConnectError|no saved response", error)
+    if m and m.group(0) == "no saved response":
+        return "в записи нет ответа"
+    return m.group(0) if m else error[:40]
+
+
 def fetch(ctx: SourceContext) -> SourceResult:
     errors = []
     for backend_cls in (_RedditCom, _PullPush):
         try:
             backend = backend_cls(ctx)
             items, partial = _collect(backend, ctx)
-            notes = [f"reddit.com недоступен ({errors[0][:90]}), данные через зеркало PullPush"] if errors else []
+            notes = [f"reddit.com отказал ({_short(errors[0])}), данные через зеркало PullPush"] if errors else []
             if partial:
-                notes.append(f"не ответили {len(partial)} запросов: {partial[0][:120]}")
+                notes.append(f"без ответа {len(partial)} запросов ({_short(partial[0])})")
             return SourceResult("reddit", True, items, note="; ".join(notes), backend=backend.name)
         except (FetchError, KeyError, ValueError) as exc:
             errors.append(f"{backend_cls.name}: {exc}")

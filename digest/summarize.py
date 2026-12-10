@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 from .ai import AIBadAnswer, AIClient, AIUnavailable
 from .models import Item
 from .textutil import clip, sha1
@@ -21,7 +23,9 @@ SYSTEM = """Ты редактор внутреннего дайджеста иг
   "added_by_author": null или "что сторонний автор добавил к посту студии: разбор, критика, новые данные",
   "key_refs": [n, ...]
 }
-Правила: слова игроков — это мнения или сообщения об ошибках, а не факты. Если у материала только заголовок,
+Правила: слова игроков — это мнения или сообщения об ошибках, а не факты; «игрок сообщил, что…» в facts не клади.
+facts — только то, что подтверждено не пересказом игрока: пост или патчноут студии, страница магазина, текст статьи
+от редакции, то, что автор показывает в ролике. Номера [n] пиши только в refs, не в тексте. Если у материала только заголовок,
 не додумывай содержание: напиши, что доступен только заголовок. debate заполняй, только если есть разные позиции.
 Пустые списки допустимы."""
 
@@ -60,13 +64,22 @@ def _refs(value, n_items: int) -> list[int]:
     return out
 
 
+REF_IN_TEXT = re.compile(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]")
+
+
+def clean_text(text: str) -> str:
+    """Models often repeat [n] inside the text although refs are separate; the page renders refs itself."""
+    text = REF_IN_TEXT.sub("", str(text or "")).strip()
+    return re.sub(r"\s+([.,;:])", r"\1", re.sub(r"\.\s*\.$", ".", text))
+
+
 def _points(value, n_items: int) -> list[dict]:
     out = []
     for p in value or []:
         if isinstance(p, str):
             p = {"text": p, "refs": []}
         if isinstance(p, dict) and str(p.get("text", "")).strip():
-            out.append({"text": str(p["text"]).strip(), "refs": _refs(p.get("refs"), n_items)})
+            out.append({"text": clean_text(p["text"]), "refs": _refs(p.get("refs"), n_items)})
     return out
 
 
@@ -80,18 +93,19 @@ def validate(answer: dict, n_items: int) -> dict:
             if isinstance(s, dict) and s.get("position"):
                 sides.append(
                     {
-                        "position": str(s["position"]),
-                        "arguments": [str(a) for a in s.get("arguments") or [] if a],
+                        "position": clean_text(s["position"]),
+                        "arguments": [clean_text(a) for a in s.get("arguments") or [] if a],
                         "refs": _refs(s.get("refs"), n_items),
                     }
                 )
-        debate = {"sides": sides, "new": debate.get("new") or None} if sides else None
+        new = clean_text(debate.get("new") or "") or None
+        debate = {"sides": sides, "new": new} if sides else None
     else:
         debate = None
     return {
         "headline": clip(str(answer.get("headline") or ""), 120),
         "type": str(answer.get("type") or "").strip().lower(),
-        "summary": str(answer["summary"]).strip(),
+        "summary": clean_text(answer["summary"]),
         "debate": debate,
         "facts": _points(answer.get("facts"), n_items),
         "opinions": _points(answer.get("opinions"), n_items),
@@ -110,8 +124,14 @@ def summarize_card(
 ) -> dict:
     """Raises AIUnavailable (stop the AI for this run) or AIBadAnswer (skip this card)."""
     prompt = build_prompt(items, official, max_chars)
-    answer = client.complete_json(SYSTEM, prompt, card_key(card_id, items))
-    result = validate(answer, len(items))
+    key = card_key(card_id, items)
+    try:
+        result = validate(client.complete_json(SYSTEM, prompt, key), len(items))
+    except AIBadAnswer:
+        if client.s.replay:
+            raise
+        # free models sometimes break the JSON; one more attempt is cheaper than a card without a summary
+        result = validate(client.complete_json(SYSTEM, prompt + "\n\nОтвет — только валидный JSON.", key), len(items))
     result["item_order"] = [i.item_id for i in items]
     return result
 

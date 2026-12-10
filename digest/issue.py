@@ -8,6 +8,7 @@ from datetime import UTC, datetime, timedelta
 from .config import Config
 from .models import Item
 from .store import Store, iso
+from .summarize import validate
 from .textutil import clip
 
 SOURCE_TITLES = {
@@ -106,6 +107,9 @@ def _item_view(n: int, it: Item, day_start: str, store: Store) -> dict:
 def card_view(row, store: Store, day_start: str) -> dict:
     items = store.card_items(row["card_id"])
     summary = json.loads(row["summary"]) if row["summary"] else None
+    if summary:
+        order = summary.get("item_order")
+        summary = {**validate(summary, len(order or []) or 99), "item_order": order}
     order = (summary or {}).get("item_order") or []
     ordered = sorted(
         items,
