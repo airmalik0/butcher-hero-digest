@@ -8,7 +8,9 @@ Modes:
 
 from __future__ import annotations
 
+import ipaddress
 import json
+import socket
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -26,8 +28,43 @@ BROWSER_UA = (
 )
 
 
+MAX_UNTRUSTED_BYTES = 2_000_000
+MAX_REDIRECTS = 5
+
+
 class FetchError(Exception):
     """A source could not be reached or answered with an error."""
+
+
+def resolve_host(host: str, port: int) -> list[str]:
+    infos = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
+    return [info[4][0] for info in infos]
+
+
+def check_public_url(url: str) -> httpx.URL:
+    """Links taken from third-party pages may point anywhere: allow only http(s) to public addresses."""
+    try:
+        parsed = httpx.URL(url)
+    except (httpx.InvalidURL, TypeError) as exc:
+        raise FetchError(f"bad url: {url[:80]}") from exc
+    if parsed.scheme not in ("http", "https") or not parsed.host:
+        raise FetchError(f"blocked url scheme: {url[:80]}")
+    try:
+        addresses = resolve_host(parsed.host, parsed.port or (443 if parsed.scheme == "https" else 80))
+    except (socket.gaierror, UnicodeError) as exc:
+        raise FetchError(f"cannot resolve {parsed.host}") from exc
+    for addr in addresses:
+        ip = ipaddress.ip_address(addr.split("%")[0])
+        if (
+            ip.is_private
+            or ip.is_loopback
+            or ip.is_link_local
+            or ip.is_reserved
+            or ip.is_multicast
+            or ip.is_unspecified
+        ):
+            raise FetchError(f"blocked non-public address {ip} for {parsed.host}")
+    return parsed
 
 
 @dataclass
@@ -42,12 +79,19 @@ class Response:
 
 
 class Fetcher:
-    def __init__(self, mode: str = "live", fixtures_dir: Path | str = "fixtures", timeout: float = 30.0):
+    def __init__(
+        self,
+        mode: str = "live",
+        fixtures_dir: Path | str = "fixtures",
+        timeout: float = 30.0,
+        transport: httpx.BaseTransport | None = None,
+    ):
         if mode not in {"live", "record", "replay"}:
             raise ValueError(f"unknown fetch mode {mode}")
         self.mode = mode
         self.fixtures_dir = Path(fixtures_dir)
         self.timeout = timeout
+        self.transport = transport
         self._client: httpx.Client | None = None
 
     # -- fixtures -------------------------------------------------------------------------------------------
@@ -70,7 +114,7 @@ class Fetcher:
     @property
     def client(self) -> httpx.Client:
         if self._client is None:
-            self._client = httpx.Client(timeout=self.timeout, follow_redirects=True)
+            self._client = httpx.Client(timeout=self.timeout, follow_redirects=True, transport=self.transport)
         return self._client
 
     def get(
@@ -95,6 +139,40 @@ class Fetcher:
         if resp.status not in ok_statuses:
             raise FetchError(f"HTTP {resp.status} from {key[:120]}")
         return resp
+
+    def get_untrusted(
+        self, namespace: str, url: str, headers: dict | None = None, max_bytes: int = MAX_UNTRUSTED_BYTES
+    ) -> Response:
+        """GET a URL that came from third-party data: public http(s) only, every redirect re-checked, size-capped."""
+        if self.mode == "replay":
+            data = self._load(namespace, url)
+            return Response(url, data["status"], data["body"], data.get("headers", {}))
+        hdrs = {"User-Agent": USER_AGENT, **(headers or {})}
+        current = url
+        for _ in range(MAX_REDIRECTS + 1):
+            check_public_url(current)
+            try:
+                with self.client.stream("GET", current, headers=hdrs, follow_redirects=False) as r:
+                    if r.is_redirect and "location" in r.headers:
+                        current = str(r.url.join(r.headers["location"]))
+                        continue
+                    body = bytearray()
+                    for chunk in r.iter_bytes():
+                        body.extend(chunk)
+                        if len(body) >= max_bytes:
+                            break
+                    text = bytes(body[:max_bytes]).decode(r.encoding or "utf-8", errors="replace")
+                    resp = Response(
+                        str(r.url), r.status_code, text, {"content-type": r.headers.get("content-type", "")}
+                    )
+            except httpx.HTTPError as exc:
+                raise FetchError(f"{type(exc).__name__}: {exc}") from exc
+            if self.mode == "record" and resp.status == 200:
+                self._save(namespace, url, {"status": 200, "headers": resp.headers, "body": resp.text})
+            if resp.status != 200:
+                raise FetchError(f"HTTP {resp.status} from {current[:120]}")
+            return resp
+        raise FetchError(f"too many redirects from {url[:120]}")
 
     def _live_get(self, url: str, headers: dict | None, retries: int, timeout: float | None = None) -> Response:
         hdrs = {"User-Agent": USER_AGENT, **(headers or {})}

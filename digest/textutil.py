@@ -206,6 +206,19 @@ def canonical_url(url: str) -> str:
     return urlunsplit((scheme, host, path, urlencode(sorted(query)), ""))
 
 
+def is_web_url(url: str) -> bool:
+    """Only absolute http(s) links may reach the page: no javascript:, data:, relative or protocol-less links."""
+    try:
+        parts = urlsplit((url or "").strip())
+    except ValueError:
+        return False
+    return parts.scheme.lower() in ("http", "https") and bool(parts.netloc)
+
+
+def safe_url(url: str) -> str:
+    return url.strip() if is_web_url(url) else "#"
+
+
 def domain_of(url: str) -> str:
     return urlsplit(unwrap_redirect(url)).netloc.lower().removeprefix("www.")
 

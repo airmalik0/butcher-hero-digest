@@ -102,7 +102,7 @@ def fetch(ctx: SourceContext) -> SourceResult:
             if it.canonical_url in ctx.known_urls or "news.google.com" in it.url:
                 continue  # Google News links are opaque redirects: only the headline is available
             try:
-                page = ctx.fetcher.get("articles", it.url, headers={"User-Agent": BROWSER_UA}, retries=0).text
+                page = ctx.fetcher.get_untrusted("articles", it.url, headers={"User-Agent": BROWSER_UA}).text
                 text = _article_text(page)
             except FetchError:
                 text = ""

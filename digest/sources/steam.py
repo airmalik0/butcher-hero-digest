@@ -70,7 +70,9 @@ def fetch(ctx: SourceContext) -> SourceResult:
         forum = ctx.fetcher.get("steam", f"https://steamcommunity.com/app/{app_id}/discussions/", headers=HEADERS).text
     except FetchError as exc:
         return SourceResult("steam", False, error=f"обсуждения: {exc}")
-    for topic in parse_forum(forum)[:20]:
+    prefix = f"https://steamcommunity.com/app/{app_id}/discussions/"
+    topics = [t for t in parse_forum(forum) if t["url"].startswith(prefix)]  # never follow other hosts
+    for topic in topics[:20]:
         try:
             page = ctx.fetcher.get("steam", topic["url"], headers=HEADERS).text
         except FetchError as exc:

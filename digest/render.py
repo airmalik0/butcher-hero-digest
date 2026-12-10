@@ -9,6 +9,7 @@ from pathlib import Path
 from jinja2 import Environment, PackageLoader, select_autoescape
 
 from .config import Config
+from .textutil import safe_url
 
 MONTHS = [
     "января",
@@ -52,6 +53,7 @@ def plural(n: int, one: str, few: str, many: str) -> str:
 def _env() -> Environment:
     env = Environment(loader=PackageLoader("digest", "templates"), autoescape=select_autoescape(["j2", "html"]))
     env.filters["plural"] = plural
+    env.filters["safe_url"] = safe_url
     return env
 
 

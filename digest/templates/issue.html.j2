@@ -57,19 +57,19 @@
     </ul>{% if card.debate.new %}<p style="margin:6px 0 0"><b>Что нового:</b> {{ card.debate.new }}</p>{% endif %}</div>{% endif %}
     {% if card.added_by_author or card.reacts_to %}<div class="block added"><h4>Что добавил автор</h4>
       {% if card.added_by_author %}<p style="margin:0 0 4px">{{ card.added_by_author }}</p>{% endif %}
-      {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
+      {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url|safe_url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
     {% if card.facts %}<div class="block facts"><h4>Факты из материалов</h4><ul>{% for p in card.facts %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
     {% if card.opinions %}<div class="block"><h4>Мнения</h4><ul>{% for p in card.opinions %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
     {% if card.bugs %}<div class="block bugs"><h4>Сообщения об ошибках (не подтверждены)</h4><ul>{% for p in card.bugs %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
   {% else %}
     <p class="stats">Пересказ ИИ ещё не готов{% if card.ai_error %} ({{ card.ai_error }}){% endif %}. Исходный текст — в источниках ниже.</p>
     {% if card.added_by_author_raw %}<div class="block added"><h4>Что добавил автор</h4><ul>{% for s in card.added_by_author_raw %}<li>{{ s }}</li>{% endfor %}</ul>
-    {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
+    {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url|safe_url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
   {% endif %}
   <details {% if not card.summary or card['items']|length <= 3 %}open{% endif %}>
     <summary>Первоисточники: {{ card['items']|length }}</summary>
     <ol class="refs">{% for it in card['items'] %}
-      <li id="{{ card.card_id }}-{{ it.n }}"><a href="{{ it.url }}">{{ (it.title if it.kind != 'comment' else '') or it.excerpt|truncate(90) or it.url }}</a>
+      <li id="{{ card.card_id }}-{{ it.n }}"><a href="{{ it.url|safe_url }}">{{ (it.title if it.kind != 'comment' else '') or it.excerpt|truncate(90) or it.url }}</a>
       {%- if it.new_today %}<span class="new">новое</span>{% endif %}
       <span class="refline">{{ it.kind_label }} · {{ it.platform }}{% if it.author %} · {{ it.author }}{% endif %}{% if it.date %} · {{ it.date }}{% endif %}
       {%- if it.is_thread_update %} · новое сообщение в старой ветке{% endif %}{% if it.only_title %} · только заголовок{% endif %}</span>

@@ -16,7 +16,7 @@ from .models import SourceResult
 from .sources import SourceContext, all_sources
 from .store import Store, iso
 from .summarize import AIBadAnswer, AIUnavailable, summarize_card
-from .textutil import sha1
+from .textutil import is_web_url, sha1
 
 log = logging.getLogger("digest")
 MAX_ITEMS_FOR_AI = 24
@@ -68,6 +68,8 @@ def ingest(cfg: Config, store: Store, results: list[SourceResult], run_id: int, 
     recent_kept = store.kept_items_since(now.replace(year=now.year - 1))
     seen = set()
     for it in batch:
+        if not is_web_url(it.url):
+            continue  # never store links the page could not safely render (javascript:, data:, relative)
         it.item_id = sha1(it.canonical_url)
         if it.canonical_url in seen or store.has(it.canonical_url):
             continue
