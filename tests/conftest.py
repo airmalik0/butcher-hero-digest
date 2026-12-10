@@ -112,7 +112,10 @@ class FakeAI:
             return httpx.Response(
                 429, json={"error": {"status": "RESOURCE_EXHAUSTED", "message": "Quota exceeded"}}, request=request
             )
-        if self.mode == "badkey":  # what Gemini actually answers to a wrong key
+        if self.mode == "badkey_list":  # what Gemini's OpenAI endpoint answers to a wrong key since late 2026
+            body = [{"error": {"code": 400, "message": "Please pass a valid API key", "status": "INVALID_ARGUMENT"}}]
+            return httpx.Response(400, json=body, request=request)
+        if self.mode == "badkey":  # what Gemini answered to a wrong key earlier
             body = {
                 "error": {
                     "code": 400,

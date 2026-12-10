@@ -308,9 +308,11 @@ def test_later_run_spends_spare_quota_and_a_broken_key_keeps_old_summaries(cfg, 
     run(cfg, now=NOW + timedelta(hours=1))  # nothing new: the spare quota goes to today's skipped topics
     assert [c["ai_status"] for c in read_issue(cfg)["cards"]].count("done") == 2
 
-    fake_ai.mode = "badkey"  # failure drill: the AI is tried, refuses, and the page says so
+    fake_ai.mode = "badkey_list"  # failure drill: the AI is tried, refuses, and the page says so
+    calls = fake_ai.calls
     run(cfg, now=NOW + timedelta(hours=2))
     issue = read_issue(cfg)
     assert issue["ai"]["ok"] is False and "ключ ИИ отклонён" in issue["ai"]["error"]
     assert [c["ai_status"] for c in issue["cards"]].count("done") == 2  # earlier summaries are kept
     assert "ИИ недоступен" in (cfg.site_dir / "index.html").read_text("utf-8")
+    assert fake_ai.calls == calls + 1  # stopped at the first refusal instead of failing card after card

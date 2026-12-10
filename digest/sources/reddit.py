@@ -316,6 +316,6 @@ def fetch(ctx: SourceContext) -> SourceResult:
         if errors and not fresh_until:
             notes[0] += f", данные через {backend.name}"
         if partial:
-            notes.append(f"без ответа {len(partial)} запросов ({_short(partial[0])})")
+            notes.append(f"без ответа запросов: {len(partial)} ({_short(partial[0])})")
         return SourceResult("reddit", True, items, note="; ".join(notes), backend=backend.name, fresh_until=fresh_until)
     return SourceResult("reddit", False, error="; ".join(errors))

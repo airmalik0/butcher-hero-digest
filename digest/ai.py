@@ -20,7 +20,15 @@ class AIBadAnswer(Exception):
     """The model answered, but not with usable JSON. Only this card is affected."""
 
 
-KEY_MARKERS = ("api key not valid", "api_key_invalid", "invalid api key", "invalid_api_key", "unauthorized")
+KEY_MARKERS = (
+    "api key not valid",
+    "valid api key",  # Gemini's OpenAI endpoint, late 2026: [{"error": {"message": "Please pass a valid API key"}}]
+    "api key expired",
+    "api_key_invalid",
+    "invalid api key",
+    "invalid_api_key",
+    "unauthorized",
+)
 QUOTA_MARKERS = ("resource_exhausted", "quota", "rate limit", "rate_limit", "exceeded", "insufficient")
 
 
@@ -136,7 +144,9 @@ def error_label(r: httpx.Response) -> str:
     """Only a known provider error code goes to the page and the committed state, never the raw body or any other
     string from it: a custom AI_BASE_URL (a proxy, a self-hosted gateway) may echo anything back, the key included."""
     try:
-        err = r.json().get("error") or {}
+        body = r.json()
+        body = body[0] if isinstance(body, list) and body else body  # Gemini wraps errors in a list
+        err = body.get("error") or {}
     except (ValueError, AttributeError):
         return ""
     if not isinstance(err, dict):
