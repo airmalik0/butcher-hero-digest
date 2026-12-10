@@ -20,6 +20,10 @@ from digest.textutil import safe_url
         "http://169.254.169.254/latest/meta-data/",
         "http://10.0.0.5/",
         "http://[::1]/",
+        "http://[::ffff:127.0.0.1]/",
+        "http://[64:ff9b::7f00:1]/",
+        "http://[::ffff:169.254.169.254]/",
+        "http://100.64.0.1/",
         "file:///etc/passwd",
         "ftp://example.com/x",
         "javascript:alert(1)",
@@ -28,6 +32,18 @@ from digest.textutil import safe_url
 def test_untrusted_fetch_rejects_internal_and_non_http_urls(url):
     with pytest.raises(FetchError):
         check_public_url(url)
+
+
+@pytest.mark.parametrize("addr", ["::ffff:127.0.0.1", "64:ff9b::7f00:1", "2002:7f00:1::1", "::ffff:10.0.0.1"])
+def test_ipv6_wrapped_private_ipv4_is_rejected(monkeypatch, addr):
+    monkeypatch.setattr(fetcher_mod, "resolve_host", lambda host, port: [addr])
+    with pytest.raises(FetchError, match="non-public"):
+        check_public_url("https://innocent.example.com/")
+
+
+def test_public_addresses_pass(monkeypatch):
+    monkeypatch.setattr(fetcher_mod, "resolve_host", lambda host, port: ["93.184.215.14", "2606:2800:21f:cb07::1"])
+    assert check_public_url("https://news.example.com/a").host == "news.example.com"
 
 
 def _public_dns(monkeypatch):

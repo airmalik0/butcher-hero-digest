@@ -41,6 +41,30 @@ def resolve_host(host: str, port: int) -> list[str]:
     return [info[4][0] for info in infos]
 
 
+NAT64 = ipaddress.ip_network("64:ff9b::/96")
+
+
+def embedded_ipv4(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> ipaddress.IPv4Address | None:
+    """IPv4 address hidden inside an IPv6 one (mapped, 6to4, Teredo client, NAT64)."""
+    if ip.version != 6:
+        return None
+    if ip.ipv4_mapped:
+        return ip.ipv4_mapped
+    if ip.sixtofour:
+        return ip.sixtofour
+    if ip.teredo:
+        return ip.teredo[1]
+    if ip in NAT64:
+        return ipaddress.IPv4Address(int(ip) & 0xFFFFFFFF)
+    return None
+
+
+def is_public_ip(ip: ipaddress.IPv4Address | ipaddress.IPv6Address) -> bool:
+    """Allowlist: only globally routable addresses, including any IPv4 embedded in an IPv6 address."""
+    inner = embedded_ipv4(ip)
+    return ip.is_global and not ip.is_multicast and (inner is None or (inner.is_global and not inner.is_multicast))
+
+
 def check_public_url(url: str) -> httpx.URL:
     """Links taken from third-party pages may point anywhere: allow only http(s) to public addresses."""
     try:
@@ -55,14 +79,7 @@ def check_public_url(url: str) -> httpx.URL:
         raise FetchError(f"cannot resolve {parsed.host}") from exc
     for addr in addresses:
         ip = ipaddress.ip_address(addr.split("%")[0])
-        if (
-            ip.is_private
-            or ip.is_loopback
-            or ip.is_link_local
-            or ip.is_reserved
-            or ip.is_multicast
-            or ip.is_unspecified
-        ):
+        if not is_public_ip(ip):
             raise FetchError(f"blocked non-public address {ip} for {parsed.host}")
     return parsed
 
@@ -93,6 +110,7 @@ class Fetcher:
         self.timeout = timeout
         self.transport = transport
         self._client: httpx.Client | None = None
+        self._untrusted: httpx.Client | None = None
 
     # -- fixtures -------------------------------------------------------------------------------------------
     def _fixture_path(self, namespace: str, key: str) -> Path:
@@ -116,6 +134,15 @@ class Fetcher:
         if self._client is None:
             self._client = httpx.Client(timeout=self.timeout, follow_redirects=True, transport=self.transport)
         return self._client
+
+    @property
+    def untrusted_client(self) -> httpx.Client:
+        """For links from third-party data: no redirects followed automatically, no proxy/netrc from the env."""
+        if self._untrusted is None:
+            self._untrusted = httpx.Client(
+                timeout=self.timeout, follow_redirects=False, trust_env=False, transport=self.transport
+            )
+        return self._untrusted
 
     def get(
         self,
@@ -152,7 +179,7 @@ class Fetcher:
         for _ in range(MAX_REDIRECTS + 1):
             check_public_url(current)
             try:
-                with self.client.stream("GET", current, headers=hdrs, follow_redirects=False) as r:
+                with self.untrusted_client.stream("GET", current, headers=hdrs) as r:
                     if r.is_redirect and "location" in r.headers:
                         current = str(r.url.join(r.headers["location"]))
                         continue
@@ -205,5 +232,6 @@ class Fetcher:
         return result
 
     def close(self) -> None:
-        if self._client is not None:
-            self._client.close()
+        for client in (self._client, self._untrusted):
+            if client is not None:
+                client.close()
