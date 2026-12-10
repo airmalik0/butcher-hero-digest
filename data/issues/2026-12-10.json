@@ -1,35 +1,38 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T14:38:36+00:00",
- "runs": 2,
- "mode": "record:summarize",
+ "generated_at": "2026-12-10T15:14:57+00:00",
+ "runs": 3,
+ "mode": "live",
  "sources": {
   "reddit": {
    "ok": true,
    "error": "",
-   "note": "reddit.com отказал (HTTP 403), данные через зеркало PullPush; без ответа 3 запросов (HTTP 503)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа 1 запросов (HTTP 400)",
    "backend": "pullpush",
-   "found": 325,
+   "found": 441,
+   "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "youtube": {
    "ok": true,
    "error": "",
    "note": "",
    "backend": "yt-dlp",
-   "found": 35,
+   "found": 0,
+   "fresh_until": null,
    "title": "YouTube",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "news": {
    "ok": true,
    "error": "",
    "note": "",
    "backend": "google+bing rss",
-   "found": 19,
+   "found": 17,
+   "fresh_until": null,
    "title": "Игровые сайты и блоги",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "steam": {
    "ok": true,
@@ -37,8 +40,9 @@
    "note": "обзоров нет: игра в Steam ещё не вышла",
    "backend": "steamcommunity",
    "found": 10,
+   "fresh_until": null,
    "title": "Steam",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "x": {
    "ok": false,
@@ -46,6 +50,7 @@
    "note": "",
    "backend": "",
    "found": 0,
+   "fresh_until": null,
    "title": "X (Twitter)",
    "checked_ok_earlier": false
   }
@@ -58,18 +63,34 @@
    "note": "",
    "backend": "",
    "found": 0,
+   "fresh_until": null,
    "title": "X (Twitter)",
    "checked_ok_earlier": false
   }
  ],
+ "delayed": [
+  {
+   "name": "reddit",
+   "ok": true,
+   "error": "",
+   "note": "reddit.com без ключа: HTTP 404; без ответа 1 запросов (HTTP 400)",
+   "backend": "pullpush",
+   "found": 441,
+   "fresh_until": "2026-10-13T14:18:15+00:00",
+   "title": "Reddit",
+   "checked_ok_earlier": true
+  }
+ ],
  "all_checked": false,
+ "first_issue": true,
+ "accumulated_since": "2026-08-20",
  "ai": {
   "provider": "generativelanguage.googleapis.com",
   "model": "gemini-3.5-flash-lite",
   "mode": "live",
   "ok": true,
   "error": "",
-  "done": 1,
+  "done": 3,
   "failed": 0,
   "pending": 0
  },
@@ -2805,6 +2826,75 @@
    "added_by_author_raw": []
   },
   {
+   "card_id": "a2c28e8b8ce7",
+   "headline": "Новые обсуждения обновления Butcher Hero в сообществе",
+   "type": "обсуждение",
+   "summary": "В реддите появились посты с обещаниями эксклюзивной инсайдерской информации по Butcher Hero. Автор второго поста интересуется у сообщества, чего именно игроки ждут от предстоящего обновления под номером 2.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "r/ButcherHero_HooknChew",
+    "r/Butcher_hero_ViRoMax"
+   ],
+   "first_date": "2026-10-05",
+   "last_date": "2026-10-05",
+   "items": [
+    {
+     "n": 1,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/ButcherHero_HooknChew",
+     "author": "ViRoMax",
+     "date": "2026-10-05",
+     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wyd8ma/butcher_hero_exclusive_inside_information/",
+     "title": "Butcher hero: exclusive inside information",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "post",
+     "kind_label": "пост",
+     "source": "reddit",
+     "platform": "r/Butcher_hero_ViRoMax",
+     "author": "ViRoMax",
+     "date": "2026-10-05",
+     "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykbm4/butcher_hero_exclusive_information_regarding_the/",
+     "title": "Butcher hero: Exclusive information regarding the update 2",
+     "excerpt": "What do you expect from the next update?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "b86cbc67fece",
    "headline": "Гайд по убийству драконов, душам и аксессуарам в Butcher Hero",
    "type": "ролик",
@@ -3440,116 +3530,42 @@
    "reacts_to": null,
    "score": 2.25,
    "added_by_author_raw": []
-  },
-  {
-   "card_id": "22cb0a3e119b",
-   "headline": "Советы по прохождению сложных противников в Butcher Hero",
-   "type": "обсуждение",
-   "summary": "Игроки обсуждают тактику победы над сильными врагами с большим запасом здоровья. Предлагается билд с зеленым молотом, фиолетовым шлемом на суперкрит и щитом для нанесения огромного урона за счет комбинации уворотов, критов и молний.",
-   "debate": null,
-   "facts": [
-    {
-     "text": "Игрок опубликовал скриншот с подтверждением того, что предложенная тактика сработала.",
-     "refs": [
-      3
-     ]
-    }
-   ],
-   "opinions": [
-    {
-     "text": "Метод с крит-фармом работает против врагов с большим запасом здоровья, уязвимых к дробящему урону, но сам процесс уныл, так как приходится умирать снова и снова в надежде на серию ударов.",
-     "refs": [
-      2
-     ]
-    },
-    {
-     "text": "Игрок отметил, что его устраивает медленный гринд в игре.",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1,
-    2,
-    3
-   ],
-   "ai_status": "done",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": false,
-   "platforms": [
-    "r/ButcherHero_HooknChew"
-   ],
-   "first_date": "2026-10-04",
-   "last_date": "2026-10-09",
-   "items": [
-    {
-     "n": 1,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Middle_Key_1457",
-     "date": "2026-10-04",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pdqsd1i/",
-     "title": "",
-     "excerpt": "Not sure what \"wood\" is, but im good with the slow grind. The wife has \"the love hypothesis\" on TV now, so guess what - Reddit & Butcher Hero it is",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 2,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "clay12340",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pev6cj7/",
-     "title": "",
-     "excerpt": "Equip the green hammer and nothing else. Then equip the the purple helm that gives super crit, and the shield you are using. You can crit fish with that and kill most any of the huge HP enemies that are weak to smash damage. When you stack a dodge, with a super crit, and a…",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    },
-    {
-     "n": 3,
-     "kind": "comment",
-     "kind_label": "комментарий",
-     "source": "reddit",
-     "platform": "r/ButcherHero_HooknChew",
-     "author": "Middle_Key_1457",
-     "date": "2026-10-09",
-     "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pex2f70/",
-     "title": "",
-     "excerpt": "Should be highest. This WORKED\nhttps://preview.redd.it/jmuxzye71iuh1.png?width=1080&format=png&auto=webp&s=64297a441071b75824bfa865783e709caf1f8422",
-     "only_title": false,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 3,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 2.25,
-   "added_by_author_raw": []
   }
  ],
  "more": [
+  {
+   "card_id": "22cb0a3e119b",
+   "headline": "Советы по прохождению сложных противников в Butcher Hero",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pdqsd1i/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-09",
+   "count": 3,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "9cc9098c93f8",
+   "headline": "Новый Discord-сервер для итальянских игроков Butcher Hero",
+   "url": "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/",
+   "platforms": [
+    "r/ButcherHero_HooknChew"
+   ],
+   "date": "2026-10-03",
+   "count": 1,
+   "type": "обсуждение"
+  },
+  {
+   "card_id": "305a5e521c8e",
+   "headline": "Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero",
+   "url": "https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/",
+   "platforms": [
+    "r/vivitech"
+   ],
+   "date": "2026-10-05",
+   "count": 1,
+   "type": "обсуждение"
+  },
   {
    "card_id": "92d2e82af19f",
    "headline": "Absolutely. Here's the simple version, assuming you're on Android and don't have",
@@ -3998,17 +4014,6 @@
     "r/ButcherHero_HooknChew"
    ],
    "date": "2026-10-10",
-   "count": 1,
-   "type": "обсуждение"
-  },
-  {
-   "card_id": "a2c28e8b8ce7",
-   "headline": "Butcher hero: Exclusive information regarding the update 2",
-   "url": "https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykbm4/butcher_hero_exclusive_information_regarding_the/",
-   "platforms": [
-    "r/Butcher_hero_ViRoMax"
-   ],
-   "date": "2026-10-05",
    "count": 1,
    "type": "обсуждение"
   },
@@ -4964,6 +4969,6 @@
   "duplicate": 1,
   "homonym": 4,
   "official": 16,
-  "stale": 120
+  "stale": 234
  }
 }
