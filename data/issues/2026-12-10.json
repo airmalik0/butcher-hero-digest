@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T16:28:14+00:00",
- "runs": 9,
+ "generated_at": "2026-12-10T16:45:54+00:00",
+ "runs": 10,
  "mode": "live",
  "sources": {
   "reddit": {
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 1 (HTTP 400)",
    "backend": "pullpush",
-   "found": 425,
+   "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -17,9 +17,9 @@
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "найдено 148, новых с датой 128",
+   "note": "найдено 148, новых с датой 1",
    "backend": "youtube data api",
-   "found": 128,
+   "found": 1,
    "fresh_until": null,
    "title": "YouTube",
    "checked_ok_earlier": true
@@ -73,9 +73,9 @@
    "name": "reddit",
    "ok": true,
    "error": "",
-   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503)",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 1 (HTTP 400)",
    "backend": "pullpush",
-   "found": 425,
+   "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
    "checked_ok_earlier": true
@@ -90,9 +90,9 @@
   "mode": "live",
   "ok": false,
   "error": "провайдер ИИ вернул HTTP 503",
-  "done": 8,
+  "done": 5,
   "failed": 0,
-  "pending": 80
+  "pending": 76
  },
  "cards": [
   {
@@ -2976,34 +2976,29 @@
   },
   {
    "card_id": "4e96bebfa6b5",
-   "headline": "Ролик о взломе Butcher Hero на бесконечные гемы и режим бога",
+   "headline": "Ролики о взломе Butcher Hero и получении гемов",
    "type": "ролик",
-   "summary": "В видео автор тестирует модифицированную версию Butcher Hero для iOS и Android. Демонстрируется способ получения бесконечных гемов и режима бога для быстрого прохождения сюжетной части без ожидания.",
+   "summary": "В двух видеороликах рассматриваются модифицированные версии игры для iOS и Android. Авторы тестируют функции получения бесконечных гемов, режима бога и VIP-доступа.",
    "debate": null,
-   "facts": [
-    {
-     "text": "В видео тестируется мод-APK и взлом Butcher Hero для iOS и Android с функциями бесконечных гемов и режима бога",
-     "refs": [
-      1
-     ]
-    }
-   ],
+   "facts": [],
    "opinions": [
     {
-     "text": "Автор отмечает, что игроки часто устают от нехватки гемов прямо перед началом игры",
+     "text": "Авторы видео заявляют, что моды позволяют легко получать бесконечные гемы, режим бога и VIP-статус без ожидания",
      "refs": [
-      1
+      1,
+      2
      ]
     }
    ],
    "bugs": [],
-   "added_by_author": "Инструкция и обзор стороннего мода на бесконечные ресурсы и режим бога.",
+   "added_by_author": null,
    "key_refs": [
-    1
+    1,
+    2
    ],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
-   "stale_summary": true,
+   "ai_status": "done",
+   "ai_error": "",
+   "stale_summary": false,
    "is_update": false,
    "only_title": false,
    "platforms": [
@@ -3052,21 +3047,33 @@
    "new_items": 2,
    "thread_updates": 0,
    "reacts_to": null,
-   "score": 5.0
+   "score": 5.0,
+   "added_by_author_raw": []
   },
   {
    "card_id": "95975faaffce",
-   "headline": "Secret Chest in Boss Tower (Part 1) | Butcher Hero #butcherhero #guide #shorts",
-   "type": "ролик",
-   "summary": null,
+   "headline": "Гайды по поиску секретных сундуков в Башне Боссов",
+   "type": "гайд",
+   "summary": "Автор публикует короткие ролики с инструкциями по поиску скрытых наград в игре. В первой части показано, как найти первый секретный сундук из трех в Башне Боссов, а во второй — второй сундук.",
    "debate": null,
-   "facts": [],
+   "facts": [
+    {
+     "text": "В игре Butcher Hero: Hook'n'Chew RPG в Башне Боссов спрятаны три секретных сундука",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
    "opinions": [],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3121,17 +3128,32 @@
   },
   {
    "card_id": "7f4e560b437e",
-   "headline": "Complete League Guide! || Butcher Hero: Hook ‘n Chew RPG",
-   "type": "ролик",
-   "summary": null,
+   "headline": "Полный гайд по лигам в Butcher Hero: Hook 'n Chew RPG",
+   "type": "гайд",
+   "summary": "Видео содержит полное руководство по лиговым матчам в игре. Автор рассказывает о лучших моментах для активации режима лиги, способах получения кристальных големов и победы над боссами, а также о переходе из бронзовой лиги в серебряную, золотую, платиновую и алмазную.",
    "debate": null,
-   "facts": [],
+   "facts": [
+    {
+     "text": "В игре присутствуют лиговые режимы с рангами от бронзового до алмазного.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В игре есть механика кристальных големов и боссов в рамках лигового режима.",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "opinions": [],
    "bugs": [],
    "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3168,17 +3190,26 @@
   },
   {
    "card_id": "4e34210cac58",
-   "headline": "FREE Gems and VIP, and How You Should Spend Your Gems! || Butcher Hero: Hook ‘n Chew RPG",
+   "headline": "Как получить бесплатные гемы и VIP в Butcher Hero",
    "type": "ролик",
-   "summary": null,
+   "summary": "Автор видео рассказывает, как получить бесплатные гемы и уровни VIP в мобильной idle RPG Butcher Hero: Hook 'n Chew RPG. Также в ролике даются советы по наиболее эффективной трате накопленных гемов.",
    "debate": null,
    "facts": [],
-   "opinions": [],
+   "opinions": [
+    {
+     "text": "В ролике демонстрируется, как правильно тратить гемы в игре",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "bugs": [],
-   "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "added_by_author": "Автор показывает способы получения бесплатных ресурсов и дает рекомендации по их трате",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3210,22 +3241,30 @@
    "new_items": 1,
    "thread_updates": 0,
    "reacts_to": null,
-   "score": 4.0,
-   "added_by_author_raw": []
+   "score": 4.0
   },
   {
    "card_id": "17394e2ad57c",
-   "headline": "EASY EVENT GUIDE IN Butcher Hero! How to Make the Crystal Spawn Only in Location 1 #ButcherHero",
+   "headline": "Гайд по фарму ивент-кристаллов в Butcher Hero",
    "type": "ролик",
-   "summary": null,
+   "summary": "Автор показывает способ быстрого прохождения ивента в Butcher Hero. Метод позволяет заставить ивент-моба с кристаллом появляться только в первой локации для простого фарма.",
    "debate": null,
-   "facts": [],
+   "facts": [
+    {
+     "text": "В игре Butcher Hero проходит ивент с мобом-кристаллом.",
+     "refs": [
+      1
+     ]
+    }
+   ],
    "opinions": [],
    "bugs": [],
-   "added_by_author": null,
-   "key_refs": [],
-   "ai_status": "pending",
-   "ai_error": "провайдер ИИ вернул HTTP 503",
+   "added_by_author": "Автор продемонстрировал трюк для принудительного спавна ивент-кристалла в первой локации.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_error": "",
    "stale_summary": false,
    "is_update": false,
    "only_title": false,
@@ -3257,8 +3296,7 @@
    "new_items": 1,
    "thread_updates": 0,
    "reacts_to": null,
-   "score": 4.0,
-   "added_by_author_raw": []
+   "score": 4.0
   },
   {
    "card_id": "1df39420597f",
@@ -4016,6 +4054,17 @@
    "date": "2026-10-09",
    "count": 3,
    "type": "обсуждение"
+  },
+  {
+   "card_id": "bf161869023d",
+   "headline": "Butcher Hero:hook'n'chew Zombie I Didn't Win #butcherhero @butcherheroplay",
+   "url": "https://www.youtube.com/watch?v=NT6pf3YvubY",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "b6210ee9527c",
