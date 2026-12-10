@@ -23,6 +23,8 @@ h1{font-size:26px;line-height:1.2;margin:0 0 6px}
 .pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;padding:3px 9px;border-radius:99px;background:var(--chip);white-space:nowrap}
 .pill.ok::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
 .pill.bad{background:#fdecea;color:var(--bad)}
+.pill.warn{background:#fff4e0;color:#8a5300}
+.pill.warn::before{content:"";width:7px;height:7px;border-radius:50%;background:#e0a030}
 .pill.bad::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--bad)}
 .alert{border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:15px}
 .alert.bad{background:#fdecea;border:1px solid #f5c2bc}
@@ -68,6 +70,8 @@ footer{color:var(--muted);font-size:13px;margin-top:28px}
 
 <h1>Выпуск 10 декабря 2026</h1>
 <p class="sub">30 тем · новых 30</p>
+<p class="stats">Первый выпуск: накоплено с 20 августа 2026, поэтому в нём есть публикации старше даты выпуска.
+Следующие выпуски показывают только то, что появилось за сутки.</p>
 
 
 <div class="alert bad"><b>Не проверено сегодня:</b>
@@ -75,19 +79,24 @@ footer{color:var(--muted);font-size:13px;margin-top:28px}
 Прежние данные из этих источников сохранены, новых из них в выпуске может не хватать.</div>
 
 
+<div class="alert warn"><b>Проверено с задержкой:</b>
+<ul><li>Reddit — зеркало PullPush, свежие данные до 13 октября 2026; reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503).</li></ul>
+Публикации новее этой даты в выпуск не попали: Reddit без ключа API живьём не отвечает.</div>
+
+
 
 
 <section class="panel">
   <h2>Источники</h2>
   <div class="src">
-    <span class="pill ok" title="reddit.com отказал (HTTP 403), данные через зеркало PullPush; без ответа 3 запросов (HTTP 503)">Reddit</span>
-    <span class="pill ok" title="">YouTube</span>
+    <span class="pill warn" title="reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 503)">Reddit · с задержкой</span>
+    <span class="pill ok" title="страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 1, без даты отложено 15">YouTube</span>
     <span class="pill ok" title="">Игровые сайты и блоги</span>
     <span class="pill ok" title="обзоров нет: игра в Steam ещё не вышла">Steam</span>
     <span class="pill bad" title="поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)">X (Twitter)</span></div>
   
-  <p class="stats" style="margin:8px 0 0">Reddit: reddit.com отказал (HTTP 403), данные через зеркало PullPush; без ответа 3 запросов (HTTP 503). Steam: обзоров нет: игра в Steam ещё не вышла.</p>
-  <p class="stats" style="margin:8px 0 0">Отсеяно за день: дубли — 1; омонимы и не про игру — 4; каналы студии — 16; старше окна поиска — 120.</p>
+  <p class="stats" style="margin:8px 0 0">YouTube: страницы роликов не открылись (бот-проверка YouTube): дата и описание из RSS-лент каналов у 1, без даты отложено 15. Steam: обзоров нет: игра в Steam ещё не вышла.</p>
+  <p class="stats" style="margin:8px 0 0">Отсеяно за день: дубли — 1; омонимы и не про игру — 4; каналы студии — 16; старше окна поиска — 238.</p>
 </section>
 
 
@@ -355,6 +364,37 @@ You need a pc for it.»</span></li>
   </details>
 </article>
 
+<article class="card" id="e31c7c7b6882">
+  <div class="meta"><span><span class="kind">Гайд</span> · YouTube</span>
+  <span>1 декабря 2026 — 9 декабря 2026</span></div>
+  <h3>Гайды по поиску секретных сундуков в Butcher Hero</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>Авторы видеоматериалов публикуют подробные руководства по поиску секретных сундуков. Первый материал охватывает начальные сундуки на островах с первого по седьмой и десятый. Второй гайд расширяет список до 27 сундуков, включая локации с первого по десятый острова и арены Башни Боссов.</p>
+    
+    
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В видео показано расположение первых 12 секретных сундуков на островах 1, 2, 3, 4, 5, 6, 7 и 10.<sup><a href="#e31c7c7b6882-1">[1]</a></sup></li><li>Во втором гайде продемонстрировано нахождение 27 сундуков на островах с первого по десятый (Meadowlands, Dusty Gulch, Crystal Tundra, Desert Mines, Sun Isles, Candyland, Pirate Shores, Shroomvale, Ember Isles, Abandoned Polar Outpost).<sup><a href="#e31c7c7b6882-2">[2]</a></sup></li><li>Второй гайд также включает сундуки в Башне Боссов на уровнях Primal Lava Crab, Slime King, Vikings и Demonic Berserker, а также в аренах Atlantic Arena и Valhalla Arena.<sup><a href="#e31c7c7b6882-2">[2]</a></sup></li></ul></div>
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 2</summary>
+    <ol class="refs">
+      <li id="e31c7c7b6882-1"><a href="https://www.youtube.com/watch?v=IfGc6-kU59A">First 12 Secret Chests Guide! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-01</span></li>
+      <li id="e31c7c7b6882-2"><a href="https://www.youtube.com/watch?v=IrZHvXgAy2c">First 27 Secret Chests Guide!! 🪎 - Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-09</span></li></ol>
+  </details>
+</article>
+
 <article class="card" id="72298e8506c1">
   <div class="meta"><span><span class="kind">Гайд</span> · YouTube</span>
   <span>19 ноября 2026 — 6 декабря 2026</span></div>
@@ -383,37 +423,6 @@ You need a pc for it.»</span></li>
       <span class="refline">ролик · YouTube · Game Hydro · 2026-11-19</span></li>
       <li id="72298e8506c1-2"><a href="https://www.youtube.com/watch?v=To2sE0K6N3o">Butcher Hero: Hook ‘n Chew RPG: DEEPER Tips and Cheats Guide!</a><span class="new">новое</span>
       <span class="refline">ролик · YouTube · Game Hydro · 2026-12-06</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="832dfef1eb09">
-  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>6 октября 2026</span></div>
-  <h3>Быстрый фарм големов в Butcher Hero</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>В видео показан способ быстрого фарма 800 кристаллических големов за 40 минут в ежедневном ивенте. Автор предупреждает, что этот метод работает в версии 2.0.4, но уже неактуален для версии 2.1.</p>
-    
-    <div class="block added"><h4>Что добавил автор</h4>
-      <p style="margin:0 0 4px">Показан способ быстрого фарма големов в ежедневном ивенте и указано ограничение по версиям игры</p>
-      </div>
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>Метод быстрого фарма 800 кристаллических големов за 40 минут работает в версии 2.0.4<sup><a href="#832dfef1eb09-1">[1]</a></sup></li><li>Метод фарма големов не работает в версии 2.1<sup><a href="#832dfef1eb09-1">[1]</a></sup></li></ul></div>
-    
-    
-  
-  <details open>
-    <summary>Первоисточники: 1</summary>
-    <ol class="refs">
-      <li id="832dfef1eb09-1"><a href="https://www.youtube.com/watch?v=8SlnTxgu4l0">Butcher Hero 800 Golems in 40 minutes</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Simargl Svarozhich · 2026-10-06</span></li></ol>
   </details>
 </article>
 
@@ -702,6 +711,37 @@ You need a pc for it.»</span></li>
   </details>
 </article>
 
+<article class="card" id="832dfef1eb09">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>6 октября 2026</span></div>
+  <h3>Быстрый фарм големов в Butcher Hero</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>В видео показан способ быстрого фарма 800 кристаллических големов за 40 минут в ежедневном ивенте. Автор предупреждает, что этот метод работает в версии 2.0.4, но уже неактуален для версии 2.1.</p>
+    
+    <div class="block added"><h4>Что добавил автор</h4>
+      <p style="margin:0 0 4px">Показан способ быстрого фарма големов в ежедневном ивенте и указано ограничение по версиям игры</p>
+      </div>
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>Метод быстрого фарма 800 кристаллических големов за 40 минут работает в версии 2.0.4<sup><a href="#832dfef1eb09-1">[1]</a></sup></li><li>Метод фарма големов не работает в версии 2.1<sup><a href="#832dfef1eb09-1">[1]</a></sup></li></ul></div>
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="832dfef1eb09-1"><a href="https://www.youtube.com/watch?v=8SlnTxgu4l0">Butcher Hero 800 Golems in 40 minutes</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Simargl Svarozhich · 2026-10-06</span></li></ol>
+  </details>
+</article>
+
 <article class="card" id="be20c1a31e39">
   <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
   <span>6 ноября 2026</span></div>
@@ -730,37 +770,6 @@ You need a pc for it.»</span></li>
     <ol class="refs">
       <li id="be20c1a31e39-1"><a href="https://www.youtube.com/watch?v=GJtz1_C_IBE">One-Shot Bosses! Insane Damage with Cogsmith Plate | Butcher Hero</a><span class="new">новое</span>
       <span class="refline">ролик · YouTube · Simargl Svarozhich · 2026-11-06</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="e31c7c7b6882">
-  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>1 декабря 2026</span></div>
-  <h3>Гид по поиску первых 12 секретных сундуков в Butcher Hero</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>В видео показано, как получить первые 12 сокровищ в мирах с первого по седьмой и на десятом острове. Автор демонстрирует расположение секретных сундуков на локациях.</p>
-    
-    <div class="block added"><h4>Что добавил автор</h4>
-      <p style="margin:0 0 4px">Автор подготовил видеоинструкцию по сбору секретных сундуков на конкретных островах игры.</p>
-      </div>
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В видео демонстрируются первые 12 сундуков на островах 1, 2, 3, 4, 5, 6, 7 и 10.<sup><a href="#e31c7c7b6882-1">[1]</a></sup></li></ul></div>
-    
-    
-  
-  <details open>
-    <summary>Первоисточники: 1</summary>
-    <ol class="refs">
-      <li id="e31c7c7b6882-1"><a href="https://www.youtube.com/watch?v=IfGc6-kU59A">First 12 Secret Chests Guide! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-01</span></li></ol>
   </details>
 </article>
 
@@ -851,10 +860,10 @@ Lo...»</span></li>
   </details>
 </article>
 
-<article class="card" id="b86cbc67fece">
+<article class="card" id="5d2adb4bd388">
   <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>2 декабря 2026</span></div>
-  <h3>Гайд по убийству драконов, душам и аксессуарам в Butcher Hero</h3>
+  <span>26 ноября 2026</span></div>
+  <h3>Путь новичка с нуля в Башне боссов Butcher Hero</h3>
   <div class="badges">
     
     
@@ -865,27 +874,114 @@ Lo...»</span></li>
   </div>
   
     
-    <p>В видеоролике показано, как побеждать драконов и других сложных боссов вроде гоблинов в Butcher Hero: Hook ‘n Chew RPG. Автор также разбирает эволюцию оружия, навыки, аксессуары и души разной редкости от необычных до мифических.</p>
+    <p>Автор видео разбирает прохождение Башни боссов в Butcher Hero для новичков. В ролике показаны сражения с различными боссами, включая Краба, Короля слизней, викингов, демонического берсерка, вампира и лича. Также демонстрируется подбор экипировки, тактик, пассивок молотка и ножа, а также прокачка навыков персонажа.</p>
+    
+    
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В видео демонстрируется прохождение Башни боссов и сражения с такими противниками, как Краб, Король слизней (Гидра), викинги, демонический берсерк, вампир и лич.<sup><a href="#5d2adb4bd388-1">[1]</a></sup></li><li>В ролике разбираются пассивные навыки оружия: молотка и ножа.<sup><a href="#5d2adb4bd388-1">[1]</a></sup></li><li>В видео показывается процесс подбора экипировки, тактик и прокачки характеристик персонажа.<sup><a href="#5d2adb4bd388-1">[1]</a></sup></li></ul></div>
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="5d2adb4bd388-1"><a href="https://www.youtube.com/watch?v=QeJVJ3F3x2M">Butcher hero: Путь новичка с нуля. Башня боссов</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · ViRoMax · 2026-11-26</span></li></ol>
+  </details>
+</article>
+
+<article class="card" id="b530af6deb63">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>3 декабря 2026</span></div>
+  <h3>Гайд по прохождению сложных островов в Butcher Hero</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>В видео представлен подробный пошаговый туториал, который учит игроков правильно сражаться на островах, превосходящих их по силе.</p>
+    
+    
+    
+    <div class="block"><h4>Мнения</h4><ul><li>Автор называет туториал по прохождению сложных островов очень полным.<sup><a href="#b530af6deb63-1">[1]</a></sup></li></ul></div>
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="b530af6deb63-1"><a href="https://www.youtube.com/watch?v=kY55yDlH1Dk">TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · G GBA · 2026-12-03</span></li></ol>
+  </details>
+</article>
+
+<article class="card" id="aa591ac3a95c">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>5 декабря 2026</span></div>
+  <h3>Стрим по Butcher Hero: геймплей и секреты</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>Доступен только заголовок материала. Автор проводит прямую трансляцию по игре Butcher Hero: Hook&#39;n&#39;Chew RPG, демонстрируя игровой процесс и секреты.</p>
+    
+    
+    
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="aa591ac3a95c-1"><a href="https://www.youtube.com/watch?v=tIJtYsZTBhc">Butcher Hero: Hook&#39;n&#39;Chew RPG 🔴 LIVE | Gameplay &amp; Secrets</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · J.L- Game Videos · 2026-12-05</span></li></ol>
+  </details>
+</article>
+
+<article class="card" id="a1edbb61109a">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>8 декабря 2026</span></div>
+  <h3>Новый ролик по Butcher Hero от RANDOM GAMES</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>Автор канала RANDOM GAMES выпустил 41-ю серию по Butcher Hero. В описании ролика подробно расписаны ключевые механики игры: использование Крюка Мясника, поглощение врагов и прокачка RPG-билда.</p>
     
     <div class="block added"><h4>Что добавил автор</h4>
-      <p style="margin:0 0 4px">Автор видео подготовил подробный гайд по прохождению сложных боссов, эволюции снаряжения и использованию душ.</p>
+      <p style="margin:0 0 4px">Автор опубликовал 41-ю серию прохождения и добавил рекламное описание механик выживания, боев с боссами и системы улучшений.</p>
       </div>
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В игре есть сложные боссы, включая драконов и гоблинов.</li><li>В игре присутствует механика душ различной редкости: uncommon, rare, epic и mythic.</li></ul></div>
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В описании ролика указана ссылка на загрузку игры в Google Play от издателя Multicast Games.<sup><a href="#a1edbb61109a-1">[1]</a></sup></li></ul></div>
     
     
   
   <details open>
     <summary>Первоисточники: 1</summary>
     <ol class="refs">
-      <li id="b86cbc67fece-1"><a href="https://www.youtube.com/watch?v=avwc6PbBabU">Guide to Dragon Slaying, Souls, Evolution, and Accessories! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-02</span></li></ol>
+      <li id="a1edbb61109a-1"><a href="https://www.youtube.com/watch?v=dWyLqHi7cbM">САМЫЙ ЛУЧШИЙ ТОПОР В Butcher hero: Выживание RPG?!</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · RANDOM GAMES · 2026-12-08</span></li></ol>
   </details>
 </article>
 
-<article class="card" id="1440bef51242">
+<article class="card" id="aef6d8744f79">
   <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>7 декабря 2026</span></div>
-  <h3>Прохождение всей карты Butcher Hero за 15 минут</h3>
+  <span>18 ноября 2026</span></div>
+  <h3>Новое мифическое оружие Titan&#39;s Fury в Butcher Hero</h3>
   <div class="badges">
     
     
@@ -896,85 +992,27 @@ Lo...»</span></li>
   </div>
   
     
-    <p>Автор видео демонстрирует полное прохождение всей карты в Butcher Hero от первого до последнего боя под динамичный саундтрек. В конце он задает зрителям вопрос о том, каково их личное рекордное время полной зачистки.</p>
-    
-    
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>Автор полностью зачистил всю карту в Butcher Hero за 15 минут<sup><a href="#1440bef51242-1">[1]</a></sup></li></ul></div>
-    
-    
-  
-  <details open>
-    <summary>Первоисточники: 1</summary>
-    <ol class="refs">
-      <li id="1440bef51242-1"><a href="https://www.youtube.com/watch?v=8s9yCY5L5Ac">I Cleared the Entire Map in 15 Minutes | Butcher Hero</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Simargl Svarozhich · 2026-12-07</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="7a23b54afa1e">
-  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>9 декабря 2026</span></div>
-  <h3>Гайд по фарму здоровья и регенерации в Butcher Hero</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>Авторы видео показывают, как быстро увеличить здоровье в Butcher Hero. Также в ролике есть отдельный сегмент, посвященный усилению регенерации в ответ на вопрос зрителя.</p>
-    
-    
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В видео показан способ быстрого увеличения здоровья в Butcher Hero<sup><a href="#7a23b54afa1e-1">[1]</a></sup></li><li>Материал содержит сегмент об усилении регенерации в ответ на вопрос зрителя<sup><a href="#7a23b54afa1e-1">[1]</a></sup></li></ul></div>
-    
-    
-  
-  <details open>
-    <summary>Первоисточники: 1</summary>
-    <ol class="refs">
-      <li id="7a23b54afa1e-1"><a href="https://www.youtube.com/watch?v=dg9K0HIq2Io">ULTIMATE Health and Regen Farming Guide!! - Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-09</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="bd5b80895e3f">
-  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>9 декабря 2026</span></div>
-  <h3>Топ-7 советов для новичков и опытных игроков в Butcher Hero</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>В видео представлены семь главных рекомендаций для новичков и игроков среднего уровня. Авторы рассказывают об эффективном гринде, вторичных характеристиках редкой экипировки и способах победы над сложными боссами.</p>
+    <p>Автор видео рассматривает характеристики и способности нового мифического оружия Titan&#39;s Fury. Оружие дает бонус к урону в Башне Боссов и защитные эффекты при получении ярости.</p>
     
     <div class="block added"><h4>Что добавил автор</h4>
-      <p style="margin:0 0 4px">Автор ролика поделился советами для быстрого и эффективного грінда, подбора статов экипировки и прохождения боссов.</p>
+      <p style="margin:0 0 4px">Обзор характеристик и способностей нового мифического оружия Titan&#39;s Fury.</p>
       </div>
-    
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>Titan&#39;s Fury — это мифическое оружие типа Cutting с уроном 17.1M и перезарядкой атаки 1.3 секунды.<sup><a href="#aef6d8744f79-1">[1]</a></sup></li><li>Способность Titan&#39;s Legacy дает 10 000 опыта при получении Rage, а заполнение шкалы прогресса дает +2% Inherits.<sup><a href="#aef6d8744f79-1">[1]</a></sup></li><li>Способность Tower Breaker наносит 500% урона в Boss Tower.<sup><a href="#aef6d8744f79-1">[1]</a></sup></li><li>Способность Fury Guard при повышении уровня Rage блокирует следующий входящий удар и восстанавливает 70% от максимального здоровья.<sup><a href="#aef6d8744f79-1">[1]</a></sup></li></ul></div>
     
     
   
   <details open>
     <summary>Первоисточники: 1</summary>
     <ol class="refs">
-      <li id="bd5b80895e3f-1"><a href="https://www.youtube.com/watch?v=6siZRHQZLsA">Top 7 BEST Tips for Beginners and Intermediate Players!! // Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-09</span></li></ol>
+      <li id="aef6d8744f79-1"><a href="https://www.youtube.com/watch?v=SHTMyNTRkP4">Butcher Hero: Hook&#39;n&#39;Chew RPG | NEW MYTHIC WEAPON: TITAN&#39;S FURY! 500% BOSS TOWER DAMAGE! ⚔️🔥</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · J.L- Game Videos · 2026-11-18</span></li></ol>
   </details>
 </article>
 
-<article class="card" id="4e96bebfa6b5">
+<article class="card" id="6166c865e80b">
   <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
-  <span>9 декабря 2026</span></div>
-  <h3>Ролик о взломе Butcher Hero на бесконечные гемы и режим бога</h3>
+  <span>3 декабря 2026</span></div>
+  <h3>Гайд по быстрому фарму в Butcher Hero: Hook &#39;n Chew RPG</h3>
   <div class="badges">
     
     
@@ -985,27 +1023,27 @@ Lo...»</span></li>
   </div>
   
     
-    <p>В видео автор тестирует модифицированную версию Butcher Hero для iOS и Android. Демонстрируется способ получения бесконечных гемов и режима бога для быстрого прохождения сюжетной части без ожидания.</p>
+    <p>В видеоролике представлен подробный разбор способов максимально быстрого фарма ресурсов. Автор рассказывает, как получить больше улучшений для ускорения общего прогресса в игре.</p>
     
     <div class="block added"><h4>Что добавил автор</h4>
-      <p style="margin:0 0 4px">Инструкция и обзор стороннего мода на бесконечные ресурсы и режим бога.</p>
+      <p style="margin:0 0 4px">Автор канала Game Hydro подготовил гайд по быстрому фарму для ускорения прогресса в игре.</p>
       </div>
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В видео тестируется мод-APK и взлом Butcher Hero для iOS и Android с функциями бесконечных гемов и режима бога<sup><a href="#4e96bebfa6b5-1">[1]</a></sup></li></ul></div>
-    <div class="block"><h4>Мнения</h4><ul><li>Автор отмечает, что игроки часто устают от нехватки гемов прямо перед началом игры<sup><a href="#4e96bebfa6b5-1">[1]</a></sup></li></ul></div>
+    
+    
     
   
   <details open>
     <summary>Первоисточники: 1</summary>
     <ol class="refs">
-      <li id="4e96bebfa6b5-1"><a href="https://www.youtube.com/watch?v=F7BnidLLK44">Butcher Hero Hack/Mod APK iOS &amp; Android - How to Get Unlimited Gems &amp; God Mode 2026</a><span class="new">новое</span>
-      <span class="refline">ролик · YouTube · Patrulla81commx · 2026-12-09</span></li></ol>
+      <li id="6166c865e80b-1"><a href="https://www.youtube.com/watch?v=TCyT7unvWT0">Daily Farming Guide!! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-03</span></li></ol>
   </details>
 </article>
 
-<article class="card" id="bdf694389352">
-  <div class="meta"><span><span class="kind">Гайд</span> · r/ButcherHero_HooknChew</span>
-  <span>9 октября 2026 — 10 октября 2026</span></div>
-  <h3>Как выбраться, если застрял за сундуком</h3>
+<article class="card" id="415c88262993">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>3 декабря 2026</span></div>
+  <h3>Разбор лучших внутриигровых покупок в Butcher Hero</h3>
   <div class="badges">
     
     
@@ -1016,227 +1054,207 @@ Lo...»</span></li>
   </div>
   
     
-    <p>Игроки делятся решением проблемы для тех, кто застрял за сундуком в игре. Чтобы выбраться, нужно зайти в настройки и нажать кнопку &#39;desatascar&#39; или &#39;unstuck&#39;.</p>
+    <p>Автор видео рассматривает все доступные внутриигровые покупки в Butcher Hero: Hook &#39;n Chew RPG. Материал призван помочь игрокам с разным бюджетом — от крупных до умеренных трат — сделать наиболее разумный выбор.</p>
     
-    
-    
-    
-    <div class="block bugs"><h4>Сообщения об ошибках (не подтверждены)</h4><ul><li>Игрок застрял за сундуком и не понимает, как туда попал.<sup><a href="#bdf694389352-3">[3]</a></sup></li></ul></div>
-  
-  <details >
-    <summary>Первоисточники: 4</summary>
-    <ol class="refs">
-      <li id="bdf694389352-1"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexscay/">Ajustes(símbolo de engrane esquina superior izquierda) y le das desatascar</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · United-Skirt-3315 · 2026-10-09</span><span class="quote">«Ajustes(símbolo de engrane esquina superior izquierda) y le das desatascar»</span></li>
-      <li id="bdf694389352-2"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexsiu2/">En ajustes y le das desatascar</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · United-Skirt-3315 · 2026-10-09</span><span class="quote">«En ajustes y le das desatascar»</span></li>
-      <li id="bdf694389352-3"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/peymgoy/">ขึ้นไปยังไงงคับ</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Tight_Revenue_9533 · 2026-10-10</span><span class="quote">«ขึ้นไปยังไงงคับ»</span></li>
-      <li id="bdf694389352-4"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pez4u6s/">Lol settings click unstuck</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Electrical_Weird_628 · 2026-10-10</span><span class="quote">«Lol settings click unstuck»</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="b3bafe79eec2">
-  <div class="meta"><span><span class="kind">Обсуждение</span> · r/ButcherHero_HooknChew</span>
-  <span>8 октября 2026 — 9 октября 2026</span></div>
-  <h3>Возможность игры для F2P-игроков</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>Игроки обсуждают, реально ли играть без вложений и насколько оправданы цены на питомцев и VIP-статусы. Участники делятся мнением о высокой стоимости прогресса и доната.</p>
-    
-    
-    
-    <div class="block"><h4>Мнения</h4><ul><li>Void pet ориентирован на китов, готовых тратить тысячи долларов, и цены на него запредельные.<sup><a href="#b3bafe79eec2-2">[2]</a></sup></li><li>Цены на обычные апгрейды при нежелании ждать и гриндить являются возмутительно высокими.<sup><a href="#b3bafe79eec2-2">[2]</a></sup></li><li>Хотелось бы получить VIP 8, но для достижения хотя бы 7 уровня придется заплатить 50 евро, в частности ради пятого оружия и шлема гриба-чародея.<sup><a href="#b3bafe79eec2-3">[3]</a></sup><sup><a href="#b3bafe79eec2-4">[4]</a></sup></li></ul></div>
-    
-  
-  <details >
-    <summary>Первоисточники: 4</summary>
-    <ol class="refs">
-      <li id="b3bafe79eec2-1"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/">Option for F2P?</a><span class="new">новое</span>
-      <span class="refline">пост · r/ButcherHero_HooknChew · BrokenBaby_Bird · 2026-10-08</span></li>
-      <li id="b3bafe79eec2-2"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pen2cnf/">There&#39;s absolutely no anger or combativeness
-But you can spend 900 On void pet To only...</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Dasherdoy50 · 2026-10-08</span><span class="quote">«There&#39;s absolutely no anger or combativeness
-But you can spend 900 On void pet To only have a guaranteed pull of 1 event pet.
-Void pet is literally marketed to Wales willing to spend Thousands of dollars.
-I broke down the numbers a good...»</span></li>
-      <li id="b3bafe79eec2-3"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2qr2/">A mi me gustaría tener el vip 8 pero claro tendría que pagar 50€ para llegar almenos al 7</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · ElRodoKlk07 · 2026-10-09</span><span class="quote">«A mi me gustaría tener el vip 8 pero claro tendría que pagar 50€ para llegar almenos al 7»</span></li>
-      <li id="b3bafe79eec2-4"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/pev2yw0/">Más que nada para tener la 5 arma y tener el casco del hongohechicero</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · ElRodoKlk07 · 2026-10-09</span><span class="quote">«Más que nada para tener la 5 arma y tener el casco del hongohechicero»</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="2c5577ca3d76">
-  <div class="meta"><span><span class="kind">Обсуждение</span> · r/ButcherHero_HooknChew</span>
-  <span>9 октября 2026</span></div>
-  <h3>Проблема с разблокировкой навыка Rage Wind</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>Игрок столкнулся с тем, что способность Rage Wind не разблокировалась на 3 звездах предмета. В комментариях пояснили механику звезд: серебряные соответствуют уровням 1–5, а золотые — уровням 6–10, поэтому способность откроется на 6 уровне.</p>
-    
-    
-    
-    
-    <div class="block bugs"><h4>Сообщения об ошибках (не подтверждены)</h4><ul><li>Способность Rage Wind не разблокируется, несмотря на достижение 3 звезд у предмета.<sup><a href="#2c5577ca3d76-1">[1]</a></sup></li></ul></div>
-  
-  <details >
-    <summary>Первоисточники: 4</summary>
-    <ol class="refs">
-      <li id="2c5577ca3d76-1"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/">New ability not unlocked</a><span class="new">новое</span>
-      <span class="refline">пост · r/ButcherHero_HooknChew · shagguu · 2026-10-09</span></li>
-      <li id="2c5577ca3d76-2"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petopwc/">The gold stars are levels 6-10. Silver stars are 1-5.</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Specialist-Ability91 · 2026-10-09</span><span class="quote">«The gold stars are levels 6-10. Silver stars are 1-5.»</span></li>
-      <li id="2c5577ca3d76-3"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petuggn/">So this means that the ability will unlock at level 6</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · shagguu · 2026-10-09</span><span class="quote">«So this means that the ability will unlock at level 6»</span></li>
-      <li id="2c5577ca3d76-4"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/petv1eu/">Correct!</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Specialist-Ability91 · 2026-10-09</span><span class="quote">«Correct!»</span></li></ol>
-  </details>
-</article>
-
-<article class="card" id="22cb0a3e119b">
-  <div class="meta"><span><span class="kind">Обсуждение</span> · r/ButcherHero_HooknChew</span>
-  <span>4 октября 2026 — 9 октября 2026</span></div>
-  <h3>Советы по прохождению сложных противников в Butcher Hero</h3>
-  <div class="badges">
-    
-    
-    
-    
-    
-    
-  </div>
-  
-    
-    <p>Игроки обсуждают тактику победы над сильными врагами с большим запасом здоровья. Предлагается билд с зеленым молотом, фиолетовым шлемом на суперкрит и щитом для нанесения огромного урона за счет комбинации уворотов, критов и молний.</p>
-    
-    
-    <div class="block facts"><h4>Факты из материалов</h4><ul><li>Игрок опубликовал скриншот с подтверждением того, что предложенная тактика сработала.<sup><a href="#22cb0a3e119b-3">[3]</a></sup></li></ul></div>
-    <div class="block"><h4>Мнения</h4><ul><li>Метод с крит-фармом работает против врагов с большим запасом здоровья, уязвимых к дробящему урону, но сам процесс уныл, так как приходится умирать снова и снова в надежде на серию ударов.<sup><a href="#22cb0a3e119b-2">[2]</a></sup></li><li>Игрок отметил, что его устраивает медленный гринд в игре.<sup><a href="#22cb0a3e119b-1">[1]</a></sup></li></ul></div>
+    <div class="block added"><h4>Что добавил автор</h4>
+      <p style="margin:0 0 4px">Автор анализирует внутриигровые покупки с точки зрения эффективности для разных типов игроков.</p>
+      </div>
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В игре Butcher Hero: Hook &#39;n Chew RPG есть различные внутриигровые покупки.</li></ul></div>
+    <div class="block"><h4>Мнения</h4><ul><li>Покупки можно разделить по степени выгодности для игроков с разным бюджетом.</li></ul></div>
     
   
   <details open>
-    <summary>Первоисточники: 3</summary>
+    <summary>Первоисточники: 1</summary>
     <ol class="refs">
-      <li id="22cb0a3e119b-1"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pdqsd1i/">Not sure what &#34;wood&#34; is, but im good with the slow grind. The wife has &#34;the love...</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Middle_Key_1457 · 2026-10-04</span><span class="quote">«Not sure what &#34;wood&#34; is, but im good with the slow grind. The wife has &#34;the love hypothesis&#34; on TV now, so guess what - Reddit &amp; Butcher Hero it is»</span></li>
-      <li id="22cb0a3e119b-2"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pev6cj7/">Equip the green hammer and nothing else. Then equip the the purple helm that gives...</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · clay12340 · 2026-10-09</span><span class="quote">«Equip the green hammer and nothing else. Then equip the the purple helm that gives super crit, and the shield you are using. You can crit fish with that and kill most any of the huge HP enemies that are weak to smash damage. When you...»</span></li>
-      <li id="22cb0a3e119b-3"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pex2f70/">Should be highest. This...</a><span class="new">новое</span>
-      <span class="refline">комментарий · r/ButcherHero_HooknChew · Middle_Key_1457 · 2026-10-09</span><span class="quote">«Should be highest. This WORKED
-https://preview.redd.it/jmuxzye71iuh1.png?width=1080&amp;format=png&amp;auto=webp&amp;s=64297a441071b75824bfa865783e709caf1f8422»</span></li></ol>
+      <li id="415c88262993-1"><a href="https://www.youtube.com/watch?v=aNjMWC1LRbM">What are the best in-app purchases?? | Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-03</span></li></ol>
+  </details>
+</article>
+
+<article class="card" id="367a5493be8f">
+  <div class="meta"><span><span class="kind">Гайд</span> · YouTube</span>
+  <span>3 декабря 2026</span></div>
+  <h3>Гайд по фарму сложных островов в Butcher Hero</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>В видео показано, как фармить ресурсы на сложных островах в Butcher Hero: Hook ‘n Chew RPG. Это позволяет продвигаться по игре гораздо быстрее обычного.</p>
+    
+    
+    <div class="block facts"><h4>Факты из материалов</h4><ul><li>В игре Butcher Hero: Hook ‘n Chew RPG есть механика фарма ресурсов на сложных островах для ускоренного прогресса<sup><a href="#367a5493be8f-1">[1]</a></sup></li></ul></div>
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="367a5493be8f-1"><a href="https://www.youtube.com/watch?v=jnLfdabB4Ek">HARD Island Farming Guide!! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-03</span></li></ol>
+  </details>
+</article>
+
+<article class="card" id="829a3f83a16d">
+  <div class="meta"><span><span class="kind">Ролик</span> · YouTube</span>
+  <span>8 декабря 2026</span></div>
+  <h3>Гайд по получению и прокачке сета Mushroommancer</h3>
+  <div class="badges">
+    
+    
+    
+    
+    
+    
+  </div>
+  
+    
+    <p>В видео подробно рассказывается, как получить головной убор и щит Mushroommancer в Butcher Hero. Автор объясняет, как максимизировать здоровье и регенерацию от этих предметов.</p>
+    
+    <div class="block added"><h4>Что добавил автор</h4>
+      <p style="margin:0 0 4px">Инструкция по максимизации здоровья и регенерации от предметов Mushroommancer Cap and Shield.</p>
+      </div>
+    
+    
+    
+  
+  <details open>
+    <summary>Первоисточники: 1</summary>
+    <ol class="refs">
+      <li id="829a3f83a16d-1"><a href="https://www.youtube.com/watch?v=hZuJ8UmOuHY">Mushroommancer Cap and Shield Guide! || Butcher Hero: Hook ‘n Chew RPG</a><span class="new">новое</span>
+      <span class="refline">ролик · YouTube · Game Hydro · 2026-12-08</span></li></ol>
   </details>
 </article>
 
 
 <section class="panel">
-  <h2>Ещё 128 тем дня, коротко</h2>
+  <h2>Ещё 142 темы дня, коротко</h2>
   <ul style="margin:0;padding-left:18px">
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy6xsk/how_does_it_open/pe3nl5c/">Absolutely. Here&#39;s the simple version, assuming you&#39;re on Android and don&#39;t have</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wyd8ma/butcher_hero_exclusive_inside_information/">Новые обсуждения обновления Butcher Hero в сообществе</a>
+    <span class="refline">· обсуждение · r/ButcherHero_HooknChew, r/Butcher_hero_ViRoMax · 2026-10-05 · 2 публикации</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=avwc6PbBabU">Гайд по убийству драконов, душам и аксессуарам в Butcher Hero</a>
+    <span class="refline">· ролик · YouTube · 2026-12-02</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=8s9yCY5L5Ac">Прохождение всей карты Butcher Hero за 15 минут</a>
+    <span class="refline">· ролик · YouTube · 2026-12-07</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=dg9K0HIq2Io">Гайд по фарму здоровья и регенерации в Butcher Hero</a>
+    <span class="refline">· ролик · YouTube · 2026-12-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=6siZRHQZLsA">Топ-7 советов для новичков и опытных игроков в Butcher Hero</a>
+    <span class="refline">· ролик · YouTube · 2026-12-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=F7BnidLLK44">Ролик о взломе Butcher Hero на бесконечные гемы и режим бога</a>
+    <span class="refline">· ролик · YouTube · 2026-12-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1rg2m/stuck_behind_a_chest/pexscay/">Как выбраться, если застрял за сундуком</a>
+    <span class="refline">· гайд · r/ButcherHero_HooknChew · 2026-10-10 · 4 публикации</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0gdyn/option_for_f2p/">Возможность игры для F2P-игроков</a>
+    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 4 публикации</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1id5c/new_ability_not_unlocked/">Проблема с разблокировкой навыка Rage Wind</a>
+    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 4 публикации</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwz8t8/how_do_i_beat_this_guy/pdqsd1i/">Советы по прохождению сложных противников в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 3 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11fol/how_can_i_contact_support_i_have_a_glitch_on/peuyhl6/">lmao complaining about 4 days is crazy esp after getting 4 in a row which is a s</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy6xsk/how_does_it_open/pe3nl5c/">Инструкция по ручному резервному копированию и правке сейвов на Android</a>
+    <span class="refline">· гайд · r/ButcherHero_HooknChew · 2026-10-09 · 3 публикации</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11fol/how_can_i_contact_support_i_have_a_glitch_on/peuyhl6/">Обсуждение вероятностей выпадения золота для зачарования</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 3 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1qoly/easter_egg/pewcd2u/">Dark Souls. There&#39;s a sword in the campfire.</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1qoly/easter_egg/pewcd2u/">Обсуждение пасхалки с мечом в костре и здоровья персонажа</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 3 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=n1GgKdlgbFM">Crystal Jar, Gem Ring, and Mythic Items Guide!! - Butcher Hero: Hook ‘n Chew RPG</a>
-    <span class="refline">· ролик · YouTube · 2026-12-10</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11ngo/what_am_i_doing_wrong/">What am i doing wrong?</a>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=resFmbUoLCQ">Прохождение Серебряной лиги: големы и Башня боссов</a>
+    <span class="refline">· ролик · YouTube · 2026-12-08</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=6E5RRP5VbQg">Эволюция оружия Crimson Thunder до 2 уровня и разблокировка молний</a>
+    <span class="refline">· ролик · YouTube · 2026-12-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=n1GgKdlgbFM">Гайд по мифическим предметам и бесплатным гемам в Butcher Hero</a>
+    <span class="refline">· гайд · YouTube · 2026-12-10</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x11ngo/what_am_i_doing_wrong/">Проблемы с боссом-драконом и застреванием у сундука</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 3 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x238t8/refund/">Refund</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x238t8/refund/">Вопросы по возврату средств за покупки</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10 · 3 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykfqn/the_most_uptodate_screenshots_of_the_new_update/pe3h7ga/">It was very long time to wait for an update :)</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykfqn/the_most_uptodate_screenshots_of_the_new_update/pe3h7ga/">Обсуждение сроков выхода обновления Butcher Hero</a>
     <span class="refline">· обсуждение · r/Butcher_hero_ViRoMax · 2026-10-05 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0wnl6/what_to_do_now_when_is_the_update_coming/pep58gf/">There is idledevournpc or sth like that, which is the predecessor of butcher her</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0wnl6/what_to_do_now_when_is_the_update_coming/pep58gf/">Судьба Butcher Hero и обсуждение похожих игр</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-08 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x13ody/jaki_kod_dzisiaj_obowiązuje/peugea4/">Where do they post them? Origin spot, I’m always a day late getting these</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x13ody/jaki_kod_dzisiaj_obowiązuje/peugea4/">Где искать актуальные промокоды в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wb0d69/best_code_8_sept_2026/peui3ta/">None of these worked for me, roughly how long after reset until they expire, 1 o</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wb0d69/best_code_8_sept_2026/peui3ta/">Проблемы с активацией промокодов в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzykjd/como_ter_gemas_infinitas_em_ios/peumlk2/">I just did it took 5 hours lol</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzykjd/como_ter_gemas_infinitas_em_ios/peumlk2/">Споры о получении бесконечных гемов на iOS</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0jait/daily_leagues/peweyqn/">What is the time glich you are talking about?</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0jait/daily_leagues/peweyqn/">Обсуждение бага с изменением времени в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzptk3/gold_boss_tower_drops/">Gold boss tower drops</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzptk3/gold_boss_tower_drops/">Вопросы игроков по механике улучшения Gold boss tower drops</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0sqhf/crystal_advice/">Crystal advice</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0sqhf/crystal_advice/">Вопрос по приоритету прокачки кристаллов в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gi9z/нет_кэшбека/">Нет кэшбека</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1gi9z/нет_кэшбека/">Проблемы с начислением кэшбека в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x20rdj/escudo_cogumelo/">Escudo cogumelo</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x20rdj/escudo_cogumelo/">Прокачка грибного щита</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x25vbk/new_shortcut_but_closed_204/">New Shortcut but Closed!? 2.0.4</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x25vbk/new_shortcut_but_closed_204/">Проблема с закрытым срезом в версии 2.0.4</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10 · 2 публикации</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/IdleObeliskMiner/comments/1wqohwn/what_mobile_games_do_you_guys_play_besides_this/pc8gyt8/">Butcher Hero
-Definitely far from perfect but scratches an itch. Feels like one o</a>
-    <span class="refline">· обсуждение · r/IdleObeliskMiner · 2026-09-26</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/heroesofthestorm/comments/1wr3688/new_players_beware_of_scrublords_shaming_you_with/pc9wxh5/">Butcher&#39;s hero damage is sort of a great example of the misleading nature of the</a>
-    <span class="refline">· обсуждение · r/heroesofthestorm · 2026-09-27</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/DevourIdleRPG/comments/1wi4ts1/any_suggestion_on_how_to_kill_this_mutt/pcg48ah/">I’ve got another treasure for you. 
-To get those daily boss tower tickets plus t</a>
-    <span class="refline">· обсуждение · r/DevourIdleRPG · 2026-09-27</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/DotA2/comments/1wsovzx/ok_at_this_point_they_are_doing_copyright/pcqj8o0/">Dota is a cool game - reminds me of Butcher Hero: Monster Idle RPG😌</a>
-    <span class="refline">· обсуждение · r/DotA2 · 2026-09-29</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/perguntas/comments/1wr1ds7/baseado_no_último_jogo_que_jogou_você_seria_preso/pcujo2i/">O último... Se for PS/Emulador, foi Samurai Warrios 2. Se for Mobile, foi Butche</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/IdleObeliskMiner/comments/1wqohwn/what_mobile_games_do_you_guys_play_besides_this/pc8gyt8/">Впечатления об idle RPG Butcher Hero</a>
+    <span class="refline">· мнение · r/IdleObeliskMiner · 2026-09-26</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/heroesofthestorm/comments/1wr3688/new_players_beware_of_scrublords_shaming_you_with/pc9wxh5/">Урон Мясника и обманчивая статистика</a>
+    <span class="refline">· мнение · r/heroesofthestorm · 2026-09-27</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/DevourIdleRPG/comments/1wi4ts1/any_suggestion_on_how_to_kill_this_mutt/pcg48ah/">Как фармить билеты боссов и оранжевые души через смену даты</a>
+    <span class="refline">· гайд · r/DevourIdleRPG · 2026-09-27</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/DotA2/comments/1wsovzx/ok_at_this_point_they_are_doing_copyright/pcqj8o0/">Игрок сравнил Dota 2 с Butcher Hero</a>
+    <span class="refline">· мнение · r/DotA2 · 2026-09-29</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/perguntas/comments/1wr1ds7/baseado_no_último_jogo_que_jogou_você_seria_preso/pcujo2i/">Упоминание Butcher Hero в обсуждении видеоигр</a>
     <span class="refline">· обсуждение · r/perguntas · 2026-09-29</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/SpaceXBets/comments/1wty361/what_are_the_chances_elon_has_partied_before/pcylx8f/">Personally I like that Grok isn&#39;t heavily censored. 
-There&#39;s a pay to win cell p</a>
-    <span class="refline">· обсуждение · r/SpaceXBets · 2026-09-30</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/AlienInvasionRPG/comments/1wswhqu/im_free/pd8yi80/">Try butcher hero 😅</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/SpaceXBets/comments/1wty361/what_are_the_chances_elon_has_partied_before/pcylx8f/">Мнение игрока о монетизации Butcher Hero и ИИ Grok</a>
+    <span class="refline">· мнение · r/SpaceXBets · 2026-09-30</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/AlienInvasionRPG/comments/1wswhqu/im_free/pd8yi80/">Рекомендация попробовать Butcher Hero</a>
     <span class="refline">· обсуждение · r/AlienInvasionRPG · 2026-10-01</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy1y9c/how_do_i_get_this_in_shroomvale8/pdyviq5/">Watch the pinned video on the butcher hero page</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-05</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/jogosbrasil/comments/1wwnvha/baseado_no_último_jogo_que_jogou_você_seria_preso/pdzwlb7/">Eu joguei Butcher Hero antes de ir dormir...</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wy1y9c/how_do_i_get_this_in_shroomvale8/pdyviq5/">Как получить предмет в Shroomvale 8</a>
+    <span class="refline">· вопрос · r/ButcherHero_HooknChew · 2026-10-05</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/jogosbrasil/comments/1wwnvha/baseado_no_último_jogo_que_jogou_você_seria_preso/pdzwlb7/">Игрок упомянул Butcher Hero в обсуждении на Reddit</a>
     <span class="refline">· обсуждение · r/jogosbrasil · 2026-10-05</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wybooo/best_use_for_legendary_soul_or_golden_soul_will/peu4nn5/">I foegot to say thanks! I thought I already did, I checkes the sxreenshots one b</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wybooo/best_use_for_legendary_soul_or_golden_soul_will/peu4nn5/">Благодарность за подсказки по игре</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wz0vq9/golem_boss_destroyed/peub6hu/">I think you mean the reaper not this one. Cuz this is boss form Previous Stage t</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wz0vq9/golem_boss_destroyed/peub6hu/">Уточнение по боссу Голему на Reddit</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vjz688/respawn_timers/peujpk0/">I&#39;ve only gotten to the 2nd area with the desert, and things take 10 hrs to resp</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vjz688/respawn_timers/peujpk0/">Долгая перезапуск локаций</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w66rc7/editing_game_files/peup0vz/">Whats the value format for crystal\_pass\_purchase\_time, its a date format, but</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w66rc7/editing_game_files/peup0vz/">Вопрос о формате даты для crystal_pass_purchase_time</a>
+    <span class="refline">· вопрос · r/ButcherHero_HooknChew · 2026-10-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vacu7b/respawn_where_you_died_with_full_health/peuvx9y/">Проверка воскрешения с полным здоровьем на Android</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vacu7b/respawn_where_you_died_with_full_health/peuvx9y/">yup, just tried on android, works;) thanks for the tip</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wynzdh/who_doesnt_cheat/pev21pc/">Вопрос игрока о стороннем ПО</a>
+    <span class="refline">· вопрос · r/ButcherHero_HooknChew · 2026-10-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1v7uch2/why_i_personally_dont_spend_money_on_butcher_hero/pev9iw6/">Обсуждение ИИ-генерируемых комментариев на Reddit</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wynzdh/who_doesnt_cheat/pev21pc/">Que aplicación es esa</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0fozn/game_started_lagging_and_quest_wont_show_up/pevrwwu/">Пропажа квестового персонажа и лаги в Butcher Hero</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1v7uch2/why_i_personally_dont_spend_money_on_butcher_hero/pev9iw6/">lol what are these ? AI generated response to another AI generated comment ?</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wxkg4x/is_this_useful_upgrade/pewe7ku/">Польза апгрейда и проблема с душами обычных мобов</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x0fozn/game_started_lagging_and_quest_wont_show_up/pevrwwu/">Thats very odd maybe he just spawned somewhere you havent unlocked yet?</a>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1kxbn/can_i_keep_progress_between_devices/pewhc25/">Сохранение прогресса между устройствами</a>
+    <span class="refline">· вопрос · r/ButcherHero_HooknChew · 2026-10-09</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w5yj5m/new_glitch_preventing_island_clear/pexunyp/">Проблема с прохождением островов в игре</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wxkg4x/is_this_useful_upgrade/pewe7ku/">Its good, except you will lose quite a bit of common souls, those continuously s</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x1kxbn/can_i_keep_progress_between_devices/pewhc25/">No.</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w5yj5m/new_glitch_preventing_island_clear/pexunyp/">I am having the same problem. Thanks for this info. I hope you are right 👍🏻</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-09</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vwjyww/demonic_crystal/peym93p/">This is how I broke it
-https://preview.redd.it/wyfugao6gjuh1.jpeg?width=1080&amp;for</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vwjyww/demonic_crystal/peym93p/">Проблема с Демоническим кристаллом</a>
+    <span class="refline">· баг-репорт · r/ButcherHero_HooknChew · 2026-10-10</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.youtube.com/watch?v=yOQxe6tTEHw">Прохождение башни боссов в Butcher Hero</a>
+    <span class="refline">· ролик · YouTube · 2026-10-13</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wwlwfz/butcher_hero_rpg_italia_discord/">Новый Discord-сервер для итальянских игроков Butcher Hero</a>
+    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-03</span></li>
+    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/vivitech/comments/1wy3wfi/butcher_hero_free_gems_glitch_anyone_found_a/">Поиск рабочих способов получения бесплатных самоцветов в Butcher Hero</a>
+    <span class="refline">· обсуждение · r/vivitech · 2026-10-05</span></li>
+    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5">Промокоды для Butcher Hero: Monster Idle RPG на сентябрь 2026 года</a>
+    <span class="refline">· статья · GamingonPhone · 2026-10-10</span></li>
+    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5">Как получить фиолетовую душу в дереве душ?</a>
+    <span class="refline">· вопрос · PlayGround.ru · 2026-10-15</span></li>
+    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5">Анонс статьи о Butcher Hero: hook&#39;n&#39;chew RPG</a>
+    <span class="refline">· статья · games.gg · 2026-11-14</span></li>
+    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5">Коды Butcher Hero — все рабочие промокоды на декабрь 2026</a>
+    <span class="refline">· статья · VK Play · 2026-11-30</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1w2ap3f/helping_out_fellow_players/pezo2hu/">first issue is i can&#39;t access the data folder.. 😂 anyone know how to without roo</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1vkpifv/how_to_defeat_the_crystal/pezq1xw/">https://preview.redd.it/lufr98s8qkuh1.jpeg?width=1320&amp;format=pjpg&amp;auto=webp&amp;s=df</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x293l3/previous_progress/">Previous progress</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
-    <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/Butcher_hero_ViRoMax/comments/1wykbm4/butcher_hero_exclusive_information_regarding_the/">Butcher hero: Exclusive information regarding the update 2</a>
-    <span class="refline">· обсуждение · r/Butcher_hero_ViRoMax · 2026-10-05</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzauls/acc_is_lost_need_to_start_over_ore_is_there_a_fix/">Acc is lost need to start over ore is there a fix ?</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-06</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1wzelqw/_/">???</a>
@@ -1281,8 +1299,6 @@ https://preview.redd.it/wyfugao6gjuh1.jpeg?width=1080&amp;for</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x26oyx/is_it_worth_upgrading_to_gold_league_or_should_i/">Is it worth upgrading to gold league or should I avoid upgrade?</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
-    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVBHNXBwZ05RREVtc0JvalFBVjE0Um1xLTZMcGhoLTRvLVVuRG1LN251SmtxbF9lSmNaSTQ0ZkZnSVpYNTltMll5VENqa002cWhnVFI2cEVGTDlRd3l6NVpVSkd6ME8wNGMxY1Fob25lQmtadUN3T242VGlPd1hBaTRnLTVmVF9NemowQnVleXpTYWpFTjBQbmpPTTE?oc=5">Butcher Hero: Monster Idle RPG promo codes and how to use them (September 2026)</a>
-    <span class="refline">· статья · GamingonPhone · 2026-10-10</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2ahvp/howwhere_can_i_use_this/">How/where can I use this?</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-10</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x2am5t/how_to_open_gates_between_2_and_5_locations/">How to open gates between 2 and 5 locations</a>
@@ -1402,18 +1418,12 @@ https://preview.redd.it/wyfugao6gjuh1.jpeg?width=1080&amp;for</a>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4wesn/mudar_arquivo/">Mudar arquivo</a>
     <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-13</span></li>
     <li style="margin:0 0 6px"><a href="https://www.reddit.com/r/ButcherHero_HooknChew/comments/1x4xvx3/purchasing_diamonds/">Purchasing diamonds</a>
-    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-13</span></li>
-    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxONGk5a2R5R0JsYklHRlZxVXVRSEhTYmgwZUIxU050aE8zZkNLWkZuamQzczZDOS11UEp3N0U3VG82a3I2ak5zWlJJc0hKaEY3MHdvQi1yYWhGLXNNcC03Rkg5RHpWMTIxLTh2TkUxRGYwTV80ZHpWcFV5UTZlLTRQcUdDUF9HU3BJYVJ5X0VraUI1bVB5SHJ0Vjg1cHlvOEZkRUI1VWZOY043NXlxZUc2djlSOA?oc=5">Как получить фиолетовую душу в дереве душ? - Форум Butcher hero: hook&#39;n&#39;chew RPG</a>
-    <span class="refline">· статья · PlayGround.ru · 2026-10-15</span></li>
-    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NjJtb2l4dVMxVkxFdU1SYi1SUmRraUtYdFFUZUtDLVc4aFlvS0VfbXBmU3M4SXFjeHFxUnNpSVVfTm51UkM5U2ZKTnFPRmlQOFN3OGNmU1hLdXM?oc=5">Butcher hero: hook&#39;n&#39;chew RPG</a>
-    <span class="refline">· статья · games.gg · 2026-11-14</span></li>
-    <li style="margin:0 0 6px"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHZhWFR3akpVb2lKOWhpSE9BcTdNbjJaWFRWMHIyVGdFeXY3elNieFdFT1A1NWJqZmY1dXlwQ3BnX1RHVFZFdHZZZm9maGxvdDhBbVRpQy1aVjdwNWNXdFpyVlVwY0N1YlJ4WDMxWmVlZjBiTWM0OENENkFzSlpWcFJiczNSWktFd3NFVFcyVUo?oc=5">Коды Butcher Hero — все рабочие промокоды на декабрь 2026</a>
-    <span class="refline">· статья · VK Play · 2026-11-30</span></li></ul>
+    <span class="refline">· обсуждение · r/ButcherHero_HooknChew · 2026-10-13</span></li></ul>
 </section>
 
 
 <footer>Сторонние публикации об игре: Reddit, YouTube, игровые сайты, Steam, X. Каналы студии отфильтрованы.
-Пересказ сделан ИИ — сверяйте по ссылкам на первоисточники. Обновлено 10 декабря 2026, 14:38 UTC.</footer>
+Пересказ сделан ИИ — сверяйте по ссылкам на первоисточники. Обновлено 10 декабря 2026, 16:05 UTC.</footer>
 </div>
 </body>
 </html>
