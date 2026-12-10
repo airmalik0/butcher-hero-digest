@@ -1,0 +1,81 @@
+{% extends "base.html.j2" %}
+{% macro refs(list, cid) -%}
+{%- for r in list %}<sup><a href="#{{ cid }}-{{ r }}">[{{ r }}]</a></sup>{% endfor -%}
+{%- endmacro %}
+{% block title %}Butcher Hero · выпуск {{ issue.date_human }}{% endblock %}
+{% block body %}
+<h1>Выпуск {{ issue.date_human }}</h1>
+<p class="sub">{{ issue.cards|length }} {{ issue.cards|length|plural("тема", "темы", "тем") }}
+{%- if issue.new_cards %} · новых {{ issue.new_cards }}{% endif %}
+{%- if issue.updated_cards %} · обновлено {{ issue.updated_cards }}{% endif %}
+{%- if issue.mode == "replay" %} · демо на сохранённых данных{% endif %}</p>
+
+{% if issue.unverified %}
+<div class="alert bad"><b>Не проверено сегодня:</b>
+<ul>{% for s in issue.unverified %}<li>{{ s.title }} — {{ s.error }}{% if s.checked_ok_earlier %} (утром проверка прошла){% endif %}</li>{% endfor %}</ul>
+Прежние данные из этих источников сохранены, новых из них в выпуске может не хватать.</div>
+{% endif %}
+{% if not issue.ai.ok and issue.ai.error %}
+<div class="alert warn"><b>ИИ недоступен:</b> {{ issue.ai.error }}. Карточки без пересказа показаны с исходным текстом,
+пересказ допишется при следующем запуске{% if issue.ai.pending %} (ждут: {{ issue.ai.pending }}){% endif %}.</div>
+{% endif %}
+{% if issue.no_news %}
+<div class="alert ok"><b>Новых публикаций нет.</b> Все источники проверены успешно.</div>
+{% elif not issue.cards %}
+<div class="alert warn"><b>Новых карточек нет</b>, но проверены не все источники — вывод «новых публикаций нет» сделать нельзя.</div>
+{% endif %}
+
+<section class="panel">
+  <h2>Источники</h2>
+  <div class="src">{% for name, s in issue.sources.items() %}
+    <span class="pill {{ 'ok' if s.ok else 'bad' }}" title="{{ s.error or s.note }}">{{ s.title }}{% if s.backend == 'saved' %} · сохранённые{% endif %}</span>
+  {%- endfor %}</div>
+  {% set notes = issue.sources.values()|selectattr("ok")|selectattr("note")|list %}
+  {% if notes %}<p class="stats" style="margin:8px 0 0">{% for s in notes %}{{ s.title }}: {{ s.note }}.{% if not loop.last %} {% endif %}{% endfor %}</p>{% endif %}
+  {% if issue.excluded %}<p class="stats" style="margin:8px 0 0">Отсеяно за день:
+  {%- for k, v in issue.excluded.items() %} {{ status_labels.get(k, k) }} — {{ v }}{% if not loop.last %};{% endif %}{% endfor %}.</p>{% endif %}
+</section>
+
+{% for card in issue.cards %}
+<article class="card" id="{{ card.card_id }}">
+  <div class="meta"><span><span class="kind">{{ card.type|capitalize }}</span> · {{ card.platforms|join(", ") }}</span>
+  <span>{{ card.date_human }}</span></div>
+  <h3>{{ card.headline }}</h3>
+  <div class="badges">
+    {% if card.is_update %}<span class="badge upd">обновление темы</span>{% endif %}
+    {% if card.thread_updates %}<span class="badge upd">новое в старой ветке: {{ card.thread_updates }}</span>{% endif %}
+    {% if card.platforms|length > 1 %}<span class="badge">{{ card.platforms|length }} площадки</span>{% endif %}
+    {% if card.only_title %}<span class="badge warn">доступен только заголовок</span>{% endif %}
+    {% if card.reacts_to %}<span class="badge off">реакция на пост студии</span>{% endif %}
+    {% if card.ai_status != "done" %}<span class="badge warn">без пересказа ИИ</span>{% endif %}
+  </div>
+  {% if card.summary %}
+    {% if card.stale_summary %}<p class="stats">Пересказ по прежней версии темы, новые сообщения ниже ждут ИИ.</p>{% endif %}
+    <p>{{ card.summary }}</p>
+    {% if card.debate %}<div class="block"><h4>О чём спорят</h4><ul>
+      {% for s in card.debate.sides %}<li><b>{{ s.position }}</b>{% if s.arguments %}: {{ s.arguments|join("; ") }}{% endif %}{{ refs(s.refs, card.card_id) }}</li>{% endfor %}
+    </ul>{% if card.debate.new %}<p style="margin:6px 0 0"><b>Что нового:</b> {{ card.debate.new }}</p>{% endif %}</div>{% endif %}
+    {% if card.added_by_author or card.reacts_to %}<div class="block added"><h4>Что добавил автор</h4>
+      {% if card.added_by_author %}<p style="margin:0 0 4px">{{ card.added_by_author }}</p>{% endif %}
+      {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
+    {% if card.facts %}<div class="block facts"><h4>Факты из материалов</h4><ul>{% for p in card.facts %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if card.opinions %}<div class="block"><h4>Мнения</h4><ul>{% for p in card.opinions %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if card.bugs %}<div class="block bugs"><h4>Сообщения об ошибках (не подтверждены)</h4><ul>{% for p in card.bugs %}<li>{{ p.text }}{{ refs(p.refs, card.card_id) }}</li>{% endfor %}</ul></div>{% endif %}
+  {% else %}
+    <p class="stats">Пересказ ИИ ещё не готов{% if card.ai_error %} ({{ card.ai_error }}){% endif %}. Исходный текст — в источниках ниже.</p>
+    {% if card.added_by_author_raw %}<div class="block added"><h4>Что добавил автор</h4><ul>{% for s in card.added_by_author_raw %}<li>{{ s }}</li>{% endfor %}</ul>
+    {% if card.reacts_to %}<span class="refline">Пост студии: <a href="{{ card.reacts_to.url }}">{{ card.reacts_to.title|truncate(80) }}</a></span>{% endif %}</div>{% endif %}
+  {% endif %}
+  <details {% if not card.summary or card['items']|length <= 3 %}open{% endif %}>
+    <summary>Первоисточники: {{ card['items']|length }}</summary>
+    <ol class="refs">{% for it in card['items'] %}
+      <li id="{{ card.card_id }}-{{ it.n }}"><a href="{{ it.url }}">{{ (it.title if it.kind != 'comment' else '') or it.excerpt|truncate(90) or it.url }}</a>
+      {%- if it.new_today %}<span class="new">новое</span>{% endif %}
+      <span class="refline">{{ it.kind_label }} · {{ it.platform }}{% if it.author %} · {{ it.author }}{% endif %}{% if it.date %} · {{ it.date }}{% endif %}
+      {%- if it.is_thread_update %} · новое сообщение в старой ветке{% endif %}{% if it.only_title %} · только заголовок{% endif %}</span>
+      {%- if it.excerpt and (it.kind == 'comment' or not card.summary) %}<span class="quote">«{{ it.excerpt|truncate(240) }}»</span>{% endif %}</li>
+    {%- endfor %}</ol>
+  </details>
+</article>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html.j2" %}
+{% block title %}Butcher Hero · архив выпусков{% endblock %}
+{% block body %}
+<h1>Архив</h1>
+<p class="sub">{{ issues|length }} {{ issues|length|plural("выпуск", "выпуска", "выпусков") }}</p>
+<section class="panel"><ul class="archive" style="list-style:none;padding:0;margin:0">
+{% for i in issues %}<li><a href="{{ root }}issues/{{ i.date }}.html"><b>{{ i.date_human }}</b></a>
+  <span class="stats"> · {{ i.cards }} {{ i.cards|plural("тема", "темы", "тем") }}
+  {%- if i.no_news %} · новых публикаций нет{% endif %}
+  {%- if i.unverified %} · не проверено: {{ i.unverified|join(", ") }}{% endif %}
+  {%- if not i.ai_ok %} · без ИИ{% endif %}</span></li>
+{% endfor %}</ul></section>
+{% endblock %}
