@@ -199,3 +199,21 @@ def run(cfg: Config, now: datetime | None = None, only: list[str] | None = None,
     finally:
         fetcher.close()
         store.close()
+
+
+def resummarize(cfg: Config, now: datetime | None = None, render_site: bool = True) -> dict:
+    """Only the AI step: finish cards left pending (quota ran out, provider was down) without collecting again."""
+    now = now or datetime.now(UTC)
+    store = Store(cfg.db_path)
+    run_id = store.start_run(f"{cfg.fetch_mode}:summarize", now)
+    try:
+        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record")
+        store.finish_run(run_id, finished_at=iso(datetime.now(UTC)), sources={}, ai=ai_status)
+        issue = build_issue(cfg, store, now)
+        if render_site:
+            from .render import render_all
+
+            render_all(cfg)
+        return {"run_id": run_id, "ai": ai_status, "issue": issue["date"]}
+    finally:
+        store.close()

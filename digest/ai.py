@@ -35,6 +35,42 @@ class AIClient:
     def _fixture(self, key: str) -> Path:
         return self.fixtures_dir / f"{key}.json"
 
+    def _post_with_retries(self, body: dict) -> httpx.Response:
+        """5xx and per-minute 429 are retried; a daily quota, a rejected key or a dead provider stop the run."""
+        server_errors = 0
+        rate_limited = False
+        while True:
+            try:
+                r = httpx.post(
+                    f"{self.s.base_url}/chat/completions",
+                    json=body,
+                    timeout=120,
+                    headers={"Authorization": f"Bearer {self.s.api_key}"},
+                )
+            except httpx.HTTPError as exc:
+                server_errors += 1
+                if server_errors > 2:
+                    raise AIUnavailable(f"провайдер ИИ недоступен: {type(exc).__name__}") from exc
+                time.sleep(5 * server_errors)
+                continue
+            text = r.text.lower()
+            if r.status_code in (401, 403) or (r.status_code == 400 and any(m in text for m in KEY_MARKERS)):
+                raise AIUnavailable(f"ключ ИИ отклонён (HTTP {r.status_code})")
+            if r.status_code == 429 or (r.status_code >= 400 and any(m in text for m in QUOTA_MARKERS)):
+                wait = retry_delay(r, 20.0)
+                if rate_limited or wait > 90 or "per day" in text or "perday" in text:
+                    raise AIUnavailable(f"квота ИИ исчерпана (HTTP {r.status_code})")
+                rate_limited = True
+                time.sleep(wait)
+                continue
+            if r.status_code >= 500:
+                server_errors += 1
+                if server_errors > 3:
+                    raise AIUnavailable(f"провайдер ИИ вернул HTTP {r.status_code}")
+                time.sleep(10 * server_errors)
+                continue
+            return r
+
     def complete_json(self, system: str, user: str, key: str) -> dict:
         if self.s.replay:
             path = self._fixture(key)
@@ -54,21 +90,7 @@ class AIClient:
             "response_format": {"type": "json_object"},
             "temperature": 0.2,
         }
-        try:
-            r = httpx.post(
-                f"{self.s.base_url}/chat/completions",
-                json=body,
-                timeout=120,
-                headers={"Authorization": f"Bearer {self.s.api_key}"},
-            )
-        except httpx.HTTPError as exc:
-            raise AIUnavailable(f"провайдер ИИ недоступен: {type(exc).__name__}") from exc
-        if r.status_code == 429 or (r.status_code >= 400 and any(m in r.text.lower() for m in QUOTA_MARKERS)):
-            raise AIUnavailable(f"квота ИИ исчерпана (HTTP {r.status_code})")
-        if r.status_code in (401, 403) or (r.status_code == 400 and any(m in r.text.lower() for m in KEY_MARKERS)):
-            raise AIUnavailable(f"ключ ИИ отклонён (HTTP {r.status_code})")
-        if r.status_code >= 500:
-            raise AIUnavailable(f"провайдер ИИ вернул HTTP {r.status_code}")
+        r = self._post_with_retries(body)
         if r.status_code != 200:
             raise AIBadAnswer(f"HTTP {r.status_code}: {r.text[:200]}")
         payload = r.json()
@@ -84,6 +106,14 @@ class AIClient:
                 json.dumps({"model": self.s.model, "answer": answer}, ensure_ascii=False, indent=1), "utf-8"
             )
         return answer
+
+
+def retry_delay(r: httpx.Response, default: float) -> float:
+    """Gemini puts the wait into error.details[].retryDelay ("23s"); other providers into Retry-After."""
+    if r.headers.get("retry-after", "").isdigit():
+        return float(r.headers["retry-after"])
+    m = re.search(r'"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"', r.text)
+    return float(m.group(1)) if m else default
 
 
 def parse_json(content: str) -> dict:

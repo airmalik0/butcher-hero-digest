@@ -145,6 +145,7 @@ class FakeAI:
 def fake_ai(monkeypatch):
     ai = FakeAI()
     monkeypatch.setattr("digest.ai.httpx.post", ai.post)
+    monkeypatch.setattr("digest.ai.time.sleep", lambda s: None)
     return ai
 
 

@@ -15,7 +15,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from .config import load_config
-from .pipeline import run
+from .pipeline import resummarize, run
 from .render import render_all
 
 
@@ -44,6 +44,9 @@ def main(argv: list[str] | None = None) -> int:
     d.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8000)))
     d.add_argument("--no-serve", action="store_true")
     d.add_argument("--dir", default=os.environ.get("DEMO_DIR", "demo"))
+    sm = sub.add_parser("summarize", help="only the AI step: summarize cards left pending by an earlier run")
+    sm.add_argument("--record", action="store_true", help="save AI answers to fixtures/ for the demo")
+    sm.add_argument("--now", help="ISO time of the issue to rebuild (default: now)")
     sub.add_parser("render", help="rebuild the site from data/issues")
     s = sub.add_parser("serve", help="serve the site directory")
     s.add_argument("--port", type=int, default=8000)
@@ -77,6 +80,9 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: result[k] for k in ("new_items", "new_cards", "issue")}, ensure_ascii=False))
         if not args.no_serve:
             serve(cfg.site_dir, args.port)
+    elif args.cmd == "summarize":
+        cfg = load_config(args.config, fetch_mode="record" if args.record else "live")
+        print(json.dumps(resummarize(cfg, now=_now(args.now)), ensure_ascii=False, indent=1))
     elif args.cmd == "render":
         cfg = load_config(args.config)
         print(render_all(cfg))
