@@ -12,7 +12,7 @@ from .cluster import Clusterer
 from .config import Config
 from .fetcher import Fetcher
 from .filters import Classifier, near_duplicate
-from .issue import build_issue, prioritize
+from .issue import build_issue, day_bounds, prioritize
 from .models import SourceResult
 from .sources import SourceContext, all_sources
 from .store import Store, iso
@@ -110,7 +110,32 @@ def cluster(cfg: Config, store: Store, new_items: list, run_id: int, now: dateti
     return cl
 
 
-def summarize(cfg: Config, store: Store, record: bool) -> dict:
+def _summarize_spare(
+    cfg: Config, store: Store, client, official: dict, now: datetime, budget: int, status: dict
+) -> str:
+    """Quota left after new cards goes to today's topics that did not fit the limit earlier in the day."""
+    _, start, end = day_bounds(now)
+    rows = [r for r in store.cards_updated_between(start, end) if r["ai_status"] == "skipped"]
+    items = {r["card_id"]: store.card_items(r["card_id"]) for r in rows}
+    for row in prioritize(rows, lambda r: items[r["card_id"]])[:budget]:
+        chosen = select_for_ai(items[row["card_id"]])
+        if not chosen:
+            continue
+        try:
+            summary = summarize_card(client, row["card_id"], chosen, official, cfg.ai.max_input_chars)
+            store.save_summary(row["card_id"], summary, "done")
+            status["done"] += 1
+        except AIUnavailable as exc:
+            store.save_summary(row["card_id"], None, "skipped", str(exc))
+            log.warning("AI stopped: %s", exc)
+            return str(exc)
+        except AIBadAnswer as exc:
+            store.save_summary(row["card_id"], None, "failed", str(exc))
+            status["failed"] += 1
+    return ""
+
+
+def summarize(cfg: Config, store: Store, record: bool, now: datetime | None = None) -> dict:
     client = AIClient(cfg.ai, cfg.fixtures_dir, record=record)
     official = {o.item_id: o for o in store.official_items()}
     status = {
@@ -150,6 +175,8 @@ def summarize(cfg: Config, store: Store, record: bool) -> dict:
         except AIBadAnswer as exc:
             store.save_summary(row["card_id"], None, "failed", str(exc))
             status["failed"] += 1
+    if now and budget > 0 and not stopped and cfg.ai.enabled and not cfg.ai.replay:
+        stopped = _summarize_spare(cfg, store, client, official, now, budget, status)
     status["pending"] = sum(1 for r in store.pending_cards() if r["ai_status"] == "pending")
     if stopped:
         status.update(ok=False, error=stopped)
@@ -167,7 +194,8 @@ def run(cfg: Config, now: datetime | None = None, only: list[str] | None = None,
         results = collect(cfg, fetcher, store, now, only)
         new_items = ingest(cfg, store, results, run_id, now)
         cl = cluster(cfg, store, new_items, run_id, now)
-        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record" or bool(os.environ.get("DIGEST_RECORD_AI")))
+        record_ai = cfg.fetch_mode == "record" or bool(os.environ.get("DIGEST_RECORD_AI"))
+        ai_status = summarize(cfg, store, record=record_ai, now=now)
         sources = {
             r.name: {
                 "ok": r.ok,
@@ -216,7 +244,7 @@ def resummarize(cfg: Config, now: datetime | None = None, render_site: bool = Tr
     store = Store(cfg.db_path)
     run_id = store.start_run(f"{cfg.fetch_mode}:summarize", now)
     try:
-        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record")
+        ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record", now=now)
         store.finish_run(run_id, finished_at=iso(datetime.now(UTC)), sources={}, ai=ai_status)
         issue = build_issue(cfg, store, now)
         if render_site:

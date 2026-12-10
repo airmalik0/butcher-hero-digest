@@ -293,3 +293,24 @@ def test_busy_day_keeps_page_short_and_spends_quota_on_top_topics(cfg, sources, 
     assert issue["cards"][0]["items"][0]["url"] == big.url  # the busiest topic leads and has a summary
     assert issue["cards"][0]["ai_status"] == "done"
     assert "ИИ недоступен" not in (cfg.site_dir / "index.html").read_text("utf-8")
+
+
+def test_later_run_spends_spare_quota_and_a_broken_key_keeps_old_summaries(cfg, sources, fake_ai):
+    cfg.ai.max_cards_per_run = 1
+    videos = [
+        make_item("youtube", "video", f"https://www.youtube.com/watch?v=spare{n:06d}", title=t, author=f"ch{n}")
+        for n, t in enumerate(["Butcher Hero blacksmith tips", "Butcher Hero golem farming", "Butcher Hero codes"])
+    ]
+    sources.set("youtube", videos)
+    run(cfg)
+    assert [c["ai_status"] for c in read_issue(cfg)["cards"]].count("done") == 1
+
+    run(cfg, now=NOW + timedelta(hours=1))  # nothing new: the spare quota goes to today's skipped topics
+    assert [c["ai_status"] for c in read_issue(cfg)["cards"]].count("done") == 2
+
+    fake_ai.mode = "badkey"  # failure drill: the AI is tried, refuses, and the page says so
+    run(cfg, now=NOW + timedelta(hours=2))
+    issue = read_issue(cfg)
+    assert issue["ai"]["ok"] is False and "ключ ИИ отклонён" in issue["ai"]["error"]
+    assert [c["ai_status"] for c in issue["cards"]].count("done") == 2  # earlier summaries are kept
+    assert "ИИ недоступен" in (cfg.site_dir / "index.html").read_text("utf-8")
