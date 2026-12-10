@@ -82,7 +82,7 @@ class Sources:
                 items = [Item(**{k: getattr(i, k) for k in i.__dataclass_fields__}) for i in res.items]
                 for i in items:
                     i.extra = dict(i.extra)
-                return SourceResult(res.name, res.ok, items, res.error, res.note, res.backend)
+                return SourceResult(res.name, res.ok, items, res.error, res.note, res.backend, res.fresh_until)
 
             return fetch
 

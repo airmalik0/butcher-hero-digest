@@ -9,11 +9,18 @@
 {%- if issue.new_cards %} · новых {{ issue.new_cards }}{% endif %}
 {%- if issue.updated_cards %} · обновлено {{ issue.updated_cards }}{% endif %}
 {%- if issue.mode == "replay" %} · демо на сохранённых данных{% endif %}</p>
+{% if issue.accumulated_human %}<p class="stats">Первый выпуск: накоплено с {{ issue.accumulated_human }}, поэтому в нём есть публикации старше даты выпуска.
+Следующие выпуски показывают только то, что появилось за сутки.</p>{% endif %}
 
 {% if issue.unverified %}
 <div class="alert bad"><b>Не проверено сегодня:</b>
 <ul>{% for s in issue.unverified %}<li>{{ s.title }} — {{ s.error }}{% if s.checked_ok_earlier %} (утром проверка прошла){% endif %}</li>{% endfor %}</ul>
 Прежние данные из этих источников сохранены, новых из них в выпуске может не хватать.</div>
+{% endif %}
+{% if issue.delayed %}
+<div class="alert warn"><b>Проверено с задержкой:</b>
+<ul>{% for s in issue.delayed %}<li>{{ s.title }} — зеркало {{ "PullPush" if s.backend == "pullpush" else s.backend }}, свежие данные до {{ s.fresh_human }}{% if s.note %}; {{ s.note }}{% endif %}.</li>{% endfor %}</ul>
+Публикации новее этой даты в выпуск не попали: {{ issue.delayed|map(attribute="title")|join(", ") }} без ключа API живьём не отвечает.</div>
 {% endif %}
 {% if not issue.ai.ok and issue.ai.error %}
 <div class="alert warn"><b>ИИ недоступен:</b> {{ issue.ai.error }}. Карточки без пересказа показаны с исходным текстом,
@@ -28,9 +35,9 @@
 <section class="panel">
   <h2>Источники</h2>
   <div class="src">{% for name, s in issue.sources.items() %}
-    <span class="pill {{ 'ok' if s.ok else 'bad' }}" title="{{ s.error or s.note }}">{{ s.title }}{% if s.backend == 'saved' %} · сохранённые{% endif %}</span>
+    <span class="pill {{ ('warn' if s.fresh_until else 'ok') if s.ok else 'bad' }}" title="{{ s.error or s.note }}">{{ s.title }}{% if s.backend == 'saved' %} · сохранённые{% endif %}{% if s.ok and s.fresh_until %} · с задержкой{% endif %}</span>
   {%- endfor %}</div>
-  {% set notes = issue.sources.values()|selectattr("ok")|selectattr("note")|list %}
+  {% set notes = issue.sources.values()|selectattr("ok")|selectattr("note")|rejectattr("fresh_until")|list %}
   {% if notes %}<p class="stats" style="margin:8px 0 0">{% for s in notes %}{{ s.title }}: {{ s.note }}.{% if not loop.last %} {% endif %}{% endfor %}</p>{% endif %}
   {% if issue.excluded %}<p class="stats" style="margin:8px 0 0">Отсеяно за день:
   {%- for k, v in issue.excluded.items() %} {{ status_labels.get(k, k) }} — {{ v }}{% if not loop.last %};{% endif %}{% endfor %}.</p>{% endif %}

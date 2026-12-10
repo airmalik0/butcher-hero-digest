@@ -39,3 +39,4 @@ class SourceResult:
     error: str = ""
     note: str = ""  # partial degradation that did not stop the source
     backend: str = ""  # which backend actually answered (e.g. "reddit.com", "pullpush")
+    fresh_until: datetime | None = None  # set when the backend lags behind: its newest data is from this moment

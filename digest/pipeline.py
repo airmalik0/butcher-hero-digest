@@ -169,7 +169,14 @@ def run(cfg: Config, now: datetime | None = None, only: list[str] | None = None,
         cl = cluster(cfg, store, new_items, run_id, now)
         ai_status = summarize(cfg, store, record=cfg.fetch_mode == "record" or bool(os.environ.get("DIGEST_RECORD_AI")))
         sources = {
-            r.name: {"ok": r.ok, "error": r.error, "note": r.note, "backend": r.backend, "found": len(r.items)}
+            r.name: {
+                "ok": r.ok,
+                "error": r.error,
+                "note": r.note,
+                "backend": r.backend,
+                "found": len(r.items),
+                "fresh_until": iso(r.fresh_until),
+            }
             for r in results
         }
         store.finish_run(

@@ -189,18 +189,25 @@ def build_issue(cfg: Config, store: Store, now: datetime) -> dict:
     ]
     cards = cards[:limit]
     failed = [{"name": k, **v} for k, v in sources.items() if not v.get("ok")]
+    delayed = [{"name": k, **v} for k, v in sources.items() if v.get("ok") and v.get("fresh_until")]
+    dates = [d for c in cards for d in (c["first_date"],) if d] + [m["date"] for m in more if m["date"]]
+    first_issue = not store.has_runs_before(start)
+    accumulated_since = min(dates) if first_issue and dates and min(dates) < date else None
     issue = {
         "date": date,
-        "generated_at": iso(datetime.now(UTC)),
+        "generated_at": iso(now),
         "runs": len(runs),
         "mode": runs[-1]["mode"] if runs else cfg.fetch_mode,
         "sources": sources,
         "unverified": failed,
-        "all_checked": bool(sources) and not failed,
+        "delayed": delayed,
+        "all_checked": bool(sources) and not failed and not delayed,
+        "first_issue": first_issue,
+        "accumulated_since": accumulated_since,
         "ai": ai,
         "cards": cards,
         "more": more,
-        "no_news": bool(sources) and not failed and not cards,
+        "no_news": bool(sources) and not failed and not delayed and not cards,
         "excluded": {k: v for k, v in excluded.items() if k != "kept"},
     }
     out = cfg.data_dir / "issues"

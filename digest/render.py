@@ -68,6 +68,9 @@ def _prepare(issue: dict) -> dict:
     issue["date_human"] = human_date(issue["date"])
     issue["new_cards"] = sum(1 for c in issue["cards"] if not c["is_update"])
     issue["updated_cards"] = sum(1 for c in issue["cards"] if c["is_update"])
+    issue["delayed"] = [{**d, "fresh_human": human_date(d["fresh_until"][:10])} for d in issue.get("delayed") or []]
+    since = issue.get("accumulated_since")
+    issue["accumulated_human"] = human_date(since) if since else ""
     for c in issue["cards"]:
         first, last = c.get("first_date"), c.get("last_date")
         c["date_human"] = (

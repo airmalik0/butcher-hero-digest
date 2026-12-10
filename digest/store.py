@@ -94,6 +94,12 @@ class Store:
             (start, end),
         ).fetchall()
 
+    def has_runs_before(self, start: str) -> bool:
+        row = self.db.execute(
+            "SELECT 1 FROM runs WHERE started_at < ? AND finished_at IS NOT NULL LIMIT 1", (start,)
+        ).fetchone()
+        return row is not None
+
     # -- items ----------------------------------------------------------------------------------------------
     def known_urls(self) -> set[str]:
         return {r[0] for r in self.db.execute("SELECT canonical_url FROM items")}
