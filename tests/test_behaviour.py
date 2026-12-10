@@ -1,0 +1,250 @@
+"""Other checks that matter for the digest to be trusted."""
+
+from __future__ import annotations
+
+from datetime import timedelta
+
+import pytest
+from conftest import NOW, count, make_item, read_issue, run
+
+from digest.textutil import canonical_url
+
+
+@pytest.mark.parametrize(
+    ("url", "canonical"),
+    [
+        (
+            "https://www.reddit.com/r/ButcherHero_HooknChew/comments/1abc23/title/?utm_source=share",
+            "https://reddit.com/comments/1abc23",
+        ),
+        ("https://old.reddit.com/r/x/comments/1abc23/t/kxyz12/", "https://reddit.com/comments/1abc23/_/kxyz12"),
+        ("https://youtu.be/dhdWSOE3sZ4?si=abc", "https://youtube.com/watch?v=dhdWSOE3sZ4"),
+        ("https://m.youtube.com/watch?v=dhdWSOE3sZ4&t=10", "https://youtube.com/watch?v=dhdWSOE3sZ4"),
+        ("https://www.youtube.com/shorts/dhdWSOE3sZ4", "https://youtube.com/watch?v=dhdWSOE3sZ4"),
+        ("https://twitter.com/Multicast_Games/status/123?s=20", "https://x.com/multicast_games/status/123"),
+        (
+            "https://www.bing.com/news/apiclick.aspx?ref=FexRss&url=https%3a%2f%2fsite.com%2fa%3futm_source%3dx%26id%3d2",
+            "https://site.com/a?id=2",
+        ),
+    ],
+)
+def test_canonical_url(url, canonical):
+    assert canonical_url(url) == canonical
+
+
+def test_namesakes_are_dropped_but_game_posts_with_the_same_words_stay(cfg, sources, fake_ai):
+    boys = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/TheBoys/comments/ee5555/butcher/",
+        title="Billy Butcher is the real hero of The Boys",
+        text="Homelander debate",
+        subreddit="TheBoys",
+    )
+    dresden = make_item(
+        "news",
+        "article",
+        "https://site.com/jim-butcher-hero",
+        title="Jim Butcher's new Dresden book: a hero's side quest",
+        text="Review of the novel.",
+    )
+    game = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/AndroidGaming/comments/ff6666/bh/",
+        title="Butcher Hero: is the Boss Tower worth it?",
+        text="Hook'n'Chew RPG, mythic drops",
+        subreddit="AndroidGaming",
+    )
+    sources.set("reddit", [boys, game])
+    sources.set("news", [dresden])
+    run(cfg)
+    issue = read_issue(cfg)
+    assert [c["items"][0]["url"] for c in issue["cards"]] == [game.url]
+    assert issue["excluded"]["homonym"] == 2
+
+
+def test_new_comment_in_old_thread_is_marked_as_update(cfg, sources, fake_ai):
+    old_thread = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/ButcherHero_HooknChew/comments/gg7777/geode/",
+        title="Geode question",
+        text="What do geodes drop?",
+        days_ago=60,
+    )
+    sources.set("reddit", [old_thread])
+    run(cfg, now=NOW - timedelta(days=59))
+
+    fresh = make_item(
+        "reddit",
+        "comment",
+        "https://www.reddit.com/r/ButcherHero_HooknChew/comments/gg7777/geode/c1/",
+        text="After update 2 geodes drop mythic shards, tested 40 of them.",
+        days_ago=0,
+        thread_url=old_thread.url,
+    )
+    fresh.thread_published_at = old_thread.published_at
+    sources.set("reddit", [old_thread, fresh])
+    run(cfg)
+    card = read_issue(cfg)["cards"][0]
+    assert card["is_update"] is True and card["thread_updates"] == 1
+    assert any(i["is_thread_update"] and i["new_today"] for i in card["items"])
+    assert "новое в старой ветке" in (cfg.site_dir / "index.html").read_text("utf-8")
+
+
+def test_same_topic_on_several_platforms_is_one_card(cfg, sources, fake_ai):
+    title = "Butcher Hero: all 47 items, what drops them, and where + 57 Chests Map"
+    sources.set(
+        "reddit",
+        [
+            make_item(
+                "reddit",
+                "post",
+                "https://www.reddit.com/r/ButcherHero_HooknChew/comments/hh8888/x/",
+                title=title,
+                text="Full map in the comments.",
+                author="DEMON8209",
+            )
+        ],
+    )
+    sources.set(
+        "youtube",
+        [
+            make_item(
+                "youtube",
+                "video",
+                "https://www.youtube.com/watch?v=bbbbbbbbbbb",
+                title="Butcher Hero 57 chests map and all 47 items drops",
+                author="S3M4RiL",
+            )
+        ],
+    )
+    sources.set(
+        "news",
+        [
+            make_item(
+                "news",
+                "article",
+                "https://site.com/butcher-hero-items-drops-chests-map",
+                title="Butcher Hero items: drops and chests map",
+                text="",
+                author="GameSite",
+            )
+        ],
+    )
+    run(cfg)
+    cards = read_issue(cfg)["cards"]
+    assert len(cards) == 1
+    assert set(cards[0]["platforms"]) == {"r/ButcherHero_HooknChew", "YouTube", "GameSite"}
+
+
+def test_cross_post_with_same_text_is_merged_not_duplicated(cfg, sources, fake_ai):
+    text = "Butcher Hero save editing guide for iOS: export the save, change gems, import it back. Works on 2.1."
+    a = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/ButcherHero_HooknChew/comments/ii9999/a/",
+        title="iOS Save Editing Guide",
+        text=text,
+    )
+    b = make_item(
+        "reddit",
+        "post",
+        "https://www.reddit.com/r/ButcherHero_SaveFile/comments/jj0000/b/",
+        title="iOS save file editing (repost)",
+        text=text,
+        subreddit="ButcherHero_SaveFile",
+    )
+    sources.set("reddit", [a, b])
+    run(cfg)
+    issue = read_issue(cfg)
+    assert len(issue["cards"]) == 1 and len(issue["cards"][0]["items"]) == 2
+    assert issue["excluded"]["duplicate"] == 1
+
+
+def test_no_news_only_after_every_source_was_checked(cfg, sources, fake_ai):
+    run(cfg)
+    assert read_issue(cfg)["no_news"] is True
+    assert "Новых публикаций нет" in (cfg.site_dir / "index.html").read_text("utf-8")
+
+    sources.fail("x", "поиск X без входа недоступен")
+    run(cfg, now=NOW + timedelta(hours=1))
+    issue = read_issue(cfg)
+    assert issue["no_news"] is False and issue["unverified"][0]["name"] == "x"
+    page = (cfg.site_dir / "index.html").read_text("utf-8")
+    assert "Новых публикаций нет" not in page and "проверены не все источники" in page
+
+
+def test_failed_source_keeps_previous_data(cfg, sources, fake_ai):
+    sources.set(
+        "steam",
+        [
+            make_item(
+                "steam",
+                "discussion",
+                "https://steamcommunity.com/app/4744010/discussions/0/1/",
+                title="Release date?",
+                text="When on PC?",
+            )
+        ],
+    )
+    run(cfg)
+    before = count(cfg, "items")
+    sources.fail("steam", "HTTP 502")
+    run(cfg, now=NOW + timedelta(days=1))
+    assert count(cfg, "items") == before
+    assert (cfg.data_dir / "issues" / "2026-12-10.json").exists()  # yesterday's issue untouched
+    assert read_issue(cfg, "2026-12-11")["unverified"][0]["name"] == "steam"
+    archive = (cfg.site_dir / "archive.html").read_text("utf-8")
+    assert "2026-12-10.html" in archive and "2026-12-11.html" in archive
+
+
+def test_rejected_key_stops_ai_and_is_shown(cfg, sources, fake_ai):
+    fake_ai.mode = "badkey"
+    sources.set(
+        "youtube",
+        [
+            make_item(
+                "youtube",
+                "video",
+                "https://www.youtube.com/watch?v=ccccccccccc",
+                title="Butcher Hero tier list",
+                author="X",
+            )
+        ],
+    )
+    sources.set(
+        "news",
+        [
+            make_item(
+                "news",
+                "article",
+                "https://site.com/butcher-hero-codes",
+                title="Butcher Hero promo codes",
+                author="Site",
+            )
+        ],
+    )
+    result = run(cfg)
+    assert result["ai"]["ok"] is False and "ключ" in result["ai"]["error"]
+    assert fake_ai.calls == 1  # stopped after the first refusal instead of hammering the provider
+    assert all(c["ai_status"] == "pending" for c in read_issue(cfg)["cards"])
+
+
+def test_old_publications_outside_the_window_are_skipped(cfg, sources, fake_ai):
+    sources.set(
+        "youtube",
+        [
+            make_item(
+                "youtube",
+                "video",
+                "https://www.youtube.com/watch?v=ddddddddddd",
+                title="Butcher Hero first look",
+                author="X",
+                days_ago=400,
+            )
+        ],
+    )
+    run(cfg)
+    assert read_issue(cfg)["cards"] == [] and read_issue(cfg)["excluded"]["stale"] == 1

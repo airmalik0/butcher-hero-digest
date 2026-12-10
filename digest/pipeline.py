@@ -95,7 +95,11 @@ def cluster(cfg: Config, store: Store, new_items: list, run_id: int, now: dateti
     cl = Clusterer(cfg, store, run_id, now)
     order = sorted(
         new_items,
-        key=lambda i: (i.kind == "comment", i.status == "duplicate", i.published_at or datetime.min.replace(tzinfo=UTC)),
+        key=lambda i: (
+            i.kind == "comment",
+            i.status == "duplicate",
+            i.published_at or datetime.min.replace(tzinfo=UTC),
+        ),
     )
     for it in order:
         cl.assign(it)
