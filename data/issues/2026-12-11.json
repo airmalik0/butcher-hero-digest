@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T11:07:18+00:00",
- "runs": 1,
+ "generated_at": "2026-12-11T21:44:05+00:00",
+ "runs": 2,
  "mode": "live",
  "sources": {
   "reddit": {
@@ -12,17 +12,17 @@
    "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "youtube": {
    "ok": true,
    "error": "",
-   "note": "найдено 157, новых с датой 41",
+   "note": "найдено 165, новых с датой 16",
    "backend": "youtube data api",
-   "found": 41,
+   "found": 16,
    "fresh_until": null,
    "title": "YouTube",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "news": {
    "ok": true,
@@ -32,7 +32,7 @@
    "found": 17,
    "fresh_until": null,
    "title": "Игровые сайты и блоги",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "steam": {
    "ok": true,
@@ -42,7 +42,7 @@
    "found": 10,
    "fresh_until": null,
    "title": "Steam",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   },
   "x": {
    "ok": false,
@@ -78,7 +78,7 @@
    "found": 441,
    "fresh_until": "2026-10-13T14:18:15+00:00",
    "title": "Reddit",
-   "checked_ok_earlier": false
+   "checked_ok_earlier": true
   }
  ],
  "all_checked": false,
@@ -90,9 +90,9 @@
   "mode": "live",
   "ok": true,
   "error": "",
-  "done": 24,
+  "done": 12,
   "by_model": {
-   "gemini-3.5-flash-lite": 24
+   "gemini-3.5-flash-lite": 12
   },
   "failed": 0,
   "pending": 0
@@ -391,6 +391,171 @@
    "score": 8.0
   },
   {
+   "card_id": "1440bef51242",
+   "headline": "Прохождение всей карты в Butcher Hero на видео",
+   "type": "ролик",
+   "summary": "Авторы видео демонстрируют полное прохождение всей карты в игре Butcher Hero. Первый ролик записан под динамичный саундтрек и длится 15 минут, а второй выполнен в формате короткого видео (shorts).",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Опубликовано видео полного прохождения всей карты в Butcher Hero за 15 минут под музыку",
+     "refs": []
+    },
+    {
+     "text": "Опубликовано короткое видео с полным прохождением всей карты в Butcher Hero",
+     "refs": []
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор первого видео предлагает зрителям поделиться своим самым быстрым полным прохождением карты",
+     "refs": []
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-07",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Simargl Svarozhich",
+     "date": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=8s9yCY5L5Ac",
+     "title": "I Cleared the Entire Map in 15 Minutes | Butcher Hero",
+     "excerpt": "Turn up the volume and enjoy the run 🎧 I’m clearing the whole map in Butcher Hero, from the first fight to the last enemy, with a fast-paced soundtrack to match.\n\nWhat’s your fastest full clear?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "GaddarPlays",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=F9RKv-z0nQE",
+     "title": "Butcher Hero hook'n'chew I cleared the entire map. #butcherhero",
+     "excerpt": "#shorts #gaming #pve #pvp #butcher #hero #mobilegaming #top10games",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 5.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b530af6deb63",
+   "headline": "Новые видео по Butcher Hero: гайд по сильным островам и прогресс",
+   "type": "ролик",
+   "summary": "Автор канала G GBA выпустил два видео по Butcher Hero. В первом ролике представлен подробный пошаговый туториал о том, как сражаться на островах, которые сильнее игрока. Во втором видео автор демонстрирует свой текущий прогресс, показывает текущий остров и рассказывает, как достиг показателя в 10 миллионов здоровья.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Автор выпустил видео с туториалом по прохождению более сильных островов в Butcher Hero.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В видео о прогрессе автор показал достижение в 10 миллионов здоровья и текущий игровой остров.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=kY55yDlH1Dk",
+     "title": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo vou te ensinar a enfrentar ilhas mais fortes que você no butcher hero, esse é um tutorial bem completo que te ensina passo a passo.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=gmKgzuy7_kA",
+     "title": "10 milhões de Vida! Meu progresso no BUTCHER HERO nos últimos dias",
+     "excerpt": "Nesse vídeo eu mostro o progresso que venho tendo no butcher hero, vou explicar como cheguei nos 10 milhões de vida e vou mostrar a ilha atual que estou.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 5.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "f995d264faef",
    "headline": "Обзоры улучшений Древа Душ первого и второго уровней в роликах",
    "type": "ролик",
@@ -568,6 +733,69 @@
    "score": 4.0
   },
   {
+   "card_id": "820c332c4b1e",
+   "headline": "Геймплей Butcher Hero в красных каньонах Dusty Gulch",
+   "type": "ролик",
+   "summary": "В коротком видеоролике показан игровой процесс мобильной idle RPG Butcher Hero. Мясник прорубает путь через луга и направляется в каньоны Dusty Gulch, где встречается с противником-кактусом.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Мясник в игре проходит локации лугов и красных каньонов Dusty Gulch.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В каньонах Dusty Gulch появляется противник-кактус.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "The Game Discovery Room",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=VgEnWA6lxhg",
+     "title": "Butcher vs. Angry Cactus #Shorts",
+     "excerpt": "Our butcher hacks through the grasslands, then heads into the red canyons of Dusty Gulch. A cactus enemy shows up looking for trouble. Gameplay from Butcher Hero.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
    "card_id": "43e1ff7c3eb3",
    "headline": "Ролик с туториалом по установке мода и взлому Butcher Hero",
    "type": "ролик",
@@ -625,6 +853,234 @@
    "reacts_to": null,
    "score": 3.0,
    "added_by_author_raw": []
+  },
+  {
+   "card_id": "7cd8fcc40208",
+   "headline": "Модификация Butcher Hero с бесконечными гемами",
+   "type": "ролик",
+   "summary": "В видео демонстрируется работа модификации или взлома для мобильной idle RPG Butcher Hero: Hook'n'Chew RPG. Автор показывает получение бесконечных гемов и ускоренный прогресс на iOS и Android.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео демонстрируется работа мода/взлома для игры Butcher Hero: Hook'n'Chew RPG на платформах iOS и Android",
+     "refs": []
+    },
+    {
+     "text": "Модификация включает функцию бесконечных гемов и более быстрого прохождения",
+     "refs": []
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "min yafh",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=vlvZEYEI3t0",
+     "title": "Butcher Hero: Hook'n'Chew RPG Mod - Unlimited Gems (iOS & Android)",
+     "excerpt": "In this video I show how the Butcher Hero mod/hack works on Butcher Hero: Hook'n'Chew RPG, including unlimited gems and faster progress, working on both IOS and Android",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b804bcbf2932",
+   "headline": "Гайд по кайтингу кинжалом для сложных островов в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показан трюк с кайтингом кинжалом в Butcher Hero. Способ позволяет наносить максимальный урон сложным врагам при минимальном количестве собственных попаданий.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Демонстрация трюка с кайтингом кинжалом для нанесения урона с минимальным числом ударов",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Calmwrynngaming",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=jiIJ3Z_xA1Q",
+     "title": "Butcher Hero hook and chew Dagger kite trick gwt most of the damage with least hit #mobilerpg",
+     "excerpt": "easy guide for kiting tough enemies at dagger advantage islands. #mobilegaming #butcherhero",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "6c9f22d471fe",
+   "headline": "Геймплей Butcher Hero в ролике Fun on the Go",
+   "type": "ролик",
+   "summary": "В коротком видео показан геймплей Butcher Hero. Крупный оранжевый персонаж прорывается сквозь толпы врагов и за секунды рушит массивные деревья.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре присутствует крупный оранжевый персонаж, уничтожающий врагов и деревья",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Игровой процесс охарактеризован как чистое рубилово",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Fun on the Go",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=dEVzDAWC3nI",
+     "title": "Nothing survives this butcher #Shorts",
+     "excerpt": "A big orange brute plows through enemy crowds and tears down huge trees in seconds. Pure smash-and-chop gameplay from Butcher Hero.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "058d0bb3f743",
+   "headline": "Прохождение карты с Gem Ring 12 уровня и сбор гемов в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео демонстрирует полное прохождение всей карты в Butcher Hero с использованием Gem Ring 12 уровня. В процессе игры собираются бесплатные гемы, а итоговое количество полученной валюты показывается в конце ролика.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео используется Gem Ring 12 уровня для прохождения всей карты игры.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Демонстрация геймплея по зачистке карты с кольцом камней 12 уровня и сбору наград.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "J.L- Game Videos",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=G6KWLLZGiSg",
+     "title": "Butcher Hero: HooknChew RPG | FREE GEMS WITH 12 LVL GEM RING 💎",
+     "excerpt": "💎 FREE GEMS! Totally Clearing the Entire Map with a 12 LVL Gem Ring!\n\nIn this gameplay, I clear the entire map using a Level 12 Gem Ring and collect FREE GEMS along the way!\n\nWatch until the end to see the total Gems collected!\n\n🎮 Game: Butcher Hero: HooknChew RPG\n\n💎 Gem Ring:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
   },
   {
    "card_id": "809186b1c349",
@@ -1275,7 +1731,7 @@
    "card_id": "58da34496fe0",
    "headline": "Серия роликов Путь новичка по Butcher Hero",
    "type": "ролик",
-   "summary": "Автор DoomBot выпустил серию видеороликов под названием ПУТЬ НОВИЧКА по игре Butcher Hero. В материалах доступны только заголовки выпусков.",
+   "summary": "Вышла серия видеороликов под названием Путь новичка, посвященная игровому процессу Butcher Hero. Во всех материалах доступен только заголовок, подробное содержание не указано.",
    "debate": null,
    "facts": [],
    "opinions": [],
@@ -1287,7 +1743,8 @@
     3,
     4,
     5,
-    6
+    6,
+    7
    ],
    "ai_status": "done",
    "ai_model": "gemini-3.5-flash-lite",
@@ -1345,6 +1802,24 @@
      "platform": "YouTube",
      "author": "DoomBot",
      "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=Fi91HtAiW0o",
+     "title": "Butcher hero ПУТЬ НОВИЧКА #3 серия",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "DoomBot",
+     "date": "2026-12-10",
      "url": "https://www.youtube.com/watch?v=EngI7UMGTrw",
      "title": "Butcher hero ПУТЬ НОВИЧКА #4 серия",
      "excerpt": "",
@@ -1356,7 +1831,7 @@
      "added_by_author": []
     },
     {
-     "n": 4,
+     "n": 5,
      "kind": "video",
      "kind_label": "ролик",
      "source": "youtube",
@@ -1374,7 +1849,7 @@
      "added_by_author": []
     },
     {
-     "n": 5,
+     "n": 6,
      "kind": "video",
      "kind_label": "ролик",
      "source": "youtube",
@@ -1392,7 +1867,7 @@
      "added_by_author": []
     },
     {
-     "n": 6,
+     "n": 7,
      "kind": "video",
      "kind_label": "ролик",
      "source": "youtube",
@@ -1410,7 +1885,233 @@
      "added_by_author": []
     }
    ],
-   "new_items": 5,
+   "new_items": 6,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "03ba40f4f223",
+   "headline": "Достижение 1 миллиона HP в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала, в котором автор преодолел отметку в 1 миллион здоровья.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Calmwrynngaming",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=rdC7H3Djubo",
+     "title": "Butcher hero finally 1M hp",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "6ce0b748af21",
+   "headline": "Новые видеоролики по игре Butcher Hero от автора dolla jackson",
+   "type": "ролик",
+   "summary": "Доступны два новых видеоролика от автора dolla jackson, демонстрирующих игровой процесс Butcher Hero. В роликах показано уничтожение кристалла и получение усиления персонажем. Подробное описание содержимого видео отсутствует.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "dolla jackson",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=JVLPQVWeh14",
+     "title": "Butcher Hero 12 11 2026 MrDolla kills crystal an get amped up",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "dolla jackson",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=jbNce9t5XXQ",
+     "title": "Butcher Hero 12 11 2026 MrDolla kills crystal",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "ae53251cfa70",
+   "headline": "Сложность финального босса Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок материала, из которого следует, что финальный босс в игре очень сложный.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Финальный босс очень сложный",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Faisal Romail",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=RiYhw5h5lbU",
+     "title": "butcher hero final boss very difficult",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "8aa90fa079e7",
+   "headline": "Расположение четырех сундуков в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала, в котором заявлен поиск четырех сундуков в игре.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-11",
+   "last_date": "2026-12-11",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Szaloncukor McElmayer",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=elVeK-MEx90",
+     "title": "butcher hero chest locations (4 chests)",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
    "thread_updates": 0,
    "reacts_to": null,
    "score": 0.0,
@@ -1515,270 +2216,69 @@
    "reacts_to": null,
    "score": 0.0,
    "added_by_author_raw": []
-  },
+  }
+ ],
+ "more": [
   {
    "card_id": "896ecada3373",
    "headline": "Ролик по игре Butcher Hero: Upgrading Savage Fang",
-   "type": "ролик",
-   "summary": "Доступен только заголовок видеоматериала от автора infini7y Gaming, посвященный улучшению оружия Savage Fang.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": true,
+   "url": "https://www.youtube.com/watch?v=4UtQL8Q1rOo",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-10",
-   "last_date": "2026-12-10",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "infini7y Gaming",
-     "date": "2026-12-10",
-     "url": "https://www.youtube.com/watch?v=4UtQL8Q1rOo",
-     "title": "Butcher hero - Upgrading Savage Fang",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 0.0,
-   "added_by_author_raw": []
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "3f6cfa3eca22",
    "headline": "Ролик по Butcher Hero с демонстрацией урона от молнии",
-   "type": "ролик",
-   "summary": "Доступен только заголовок видеоматериала на YouTube, демонстрирующего нанесение большого урона с помощью молнии в игре Butcher Hero.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": true,
+   "url": "https://www.youtube.com/watch?v=B0-MTNeut9U",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-10",
-   "last_date": "2026-12-10",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "G GBA",
-     "date": "2026-12-10",
-     "url": "https://www.youtube.com/watch?v=B0-MTNeut9U",
-     "title": "butcher hero - dano absurdo com relâmpago",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 0.0,
-   "added_by_author_raw": []
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "89e238e576c3",
    "headline": "Секретный сундук на острове 6 в Butcher Hero",
-   "type": "ролик",
-   "summary": "Доступен только заголовок видеоролика, посвященного поиску секретного сундука на шестом острове Candyland в игре Butcher Hero: Hook'n'Chew RPG.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": true,
+   "url": "https://www.youtube.com/watch?v=z8elqk5k0tE",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-10",
-   "last_date": "2026-12-10",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Erdoel ",
-     "date": "2026-12-10",
-     "url": "https://www.youtube.com/watch?v=z8elqk5k0tE",
-     "title": "Secret Chest on Island 6 (Candyland)! 📦🔥 | Butcher Hero: Hook'n'Chew RPG #shorts #butcherhero",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 0.0,
-   "added_by_author_raw": []
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "f4a56e65184c",
    "headline": "Сколько это еще продлится?",
-   "type": "ролик",
-   "summary": "Доступен только заголовок материала.",
-   "debate": null,
-   "facts": [],
-   "opinions": [],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": true,
+   "url": "https://www.youtube.com/watch?v=KeO7T2oeDWE",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-10",
-   "last_date": "2026-12-10",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Erdoel ",
-     "date": "2026-12-10",
-     "url": "https://www.youtube.com/watch?v=KeO7T2oeDWE",
-     "title": "How much longer will it last? ⏳⌛🤔#ButcherHero #ButcherHeroRPG #HiddenChest #GamingGuide",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 0.0,
-   "added_by_author_raw": []
+   "date": "2026-12-10",
+   "count": 1,
+   "type": "ролик"
   },
   {
    "card_id": "e67a1c134b64",
    "headline": "Новичок в Butcher Hero",
-   "type": "ролик",
-   "summary": "Доступен только заголовок видеоролика.",
-   "debate": null,
-   "facts": [],
-   "opinions": [
-    {
-     "text": "Автор видео считает себя новичком в игре",
-     "refs": [
-      1
-     ]
-    }
-   ],
-   "bugs": [],
-   "added_by_author": null,
-   "key_refs": [
-    1
-   ],
-   "ai_status": "done",
-   "ai_model": "gemini-3.5-flash-lite",
-   "ai_error": "",
-   "stale_summary": false,
-   "is_update": false,
-   "only_title": true,
+   "url": "https://www.youtube.com/watch?v=Vg-WSqHwyzk",
    "platforms": [
     "YouTube"
    ],
-   "first_date": "2026-12-11",
-   "last_date": "2026-12-11",
-   "items": [
-    {
-     "n": 1,
-     "kind": "video",
-     "kind_label": "ролик",
-     "source": "youtube",
-     "platform": "YouTube",
-     "author": "Bellser",
-     "date": "2026-12-11",
-     "url": "https://www.youtube.com/watch?v=Vg-WSqHwyzk",
-     "title": "I’m noob 😭 #butcherhero #beginner",
-     "excerpt": "",
-     "only_title": true,
-     "is_thread_update": false,
-     "new_today": true,
-     "duplicate": false,
-     "reacts_to": null,
-     "added_by_author": []
-    }
-   ],
-   "new_items": 1,
-   "thread_updates": 0,
-   "reacts_to": null,
-   "score": 0.0,
-   "added_by_author_raw": []
+   "date": "2026-12-11",
+   "count": 1,
+   "type": "ролик"
   }
  ],
- "more": [],
  "no_news": false,
  "excluded": {
   "duplicate": 2,
-  "homonym": 1,
+  "homonym": 4,
   "official": 6
  }
 }
