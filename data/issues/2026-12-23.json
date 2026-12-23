@@ -1,0 +1,3162 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:59:49+00:00",
+ "runs": 1,
+ "mode": "live",
+ "sources": {
+  "reddit": {
+   "ok": true,
+   "error": "",
+   "note": "reddit.com без ключа: HTTP 404, данные через pullpush; без ответа запросов: 12 (HTTP 503)",
+   "backend": "pullpush",
+   "found": 0,
+   "fresh_until": null,
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  },
+  "youtube": {
+   "ok": true,
+   "error": "",
+   "note": "найдено 158, новых с датой 50",
+   "backend": "youtube data api",
+   "found": 50,
+   "fresh_until": null,
+   "title": "YouTube",
+   "checked_ok_earlier": false
+  },
+  "news": {
+   "ok": true,
+   "error": "",
+   "note": "",
+   "backend": "google+bing rss",
+   "found": 18,
+   "fresh_until": null,
+   "title": "Игровые сайты и блоги",
+   "checked_ok_earlier": false
+  },
+  "steam": {
+   "ok": true,
+   "error": "",
+   "note": "обзоров нет: игра в Steam ещё не вышла",
+   "backend": "steamcommunity",
+   "found": 14,
+   "fresh_until": null,
+   "title": "Steam",
+   "checked_ok_earlier": false
+  },
+  "x": {
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ },
+ "unverified": [
+  {
+   "name": "x",
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ ],
+ "delayed": [],
+ "all_checked": false,
+ "first_issue": false,
+ "accumulated_since": null,
+ "ai": {
+  "provider": "generativelanguage.googleapis.com",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "live",
+  "ok": true,
+  "error": "",
+  "done": 30,
+  "by_model": {
+   "gemini-3.5-flash-lite": 4,
+   "gemini-flash-lite-latest": 26
+  },
+  "failed": 0,
+  "pending": 0
+ },
+ "cards": [
+  {
+   "card_id": "ff1d7291e654",
+   "headline": "Гайды по поиску скрытых сундуков на разных островах",
+   "type": "гайд",
+   "summary": "Авторы роликов публикуют видеоинструкции по поиску скрытых сундуков на различных локациях игры. В материалах демонстрируются точные места для нахождения секретных сундуков, содержащих внутриигровые награды.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре присутствует 57 секретных сундуков на разных островах",
+     "refs": [
+      2,
+      4,
+      5,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Награда за найденные сундуки включает в себя кристаллы, снаряжение, камни зачарования и души",
+     "refs": [
+      2,
+      4,
+      5,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Существуют локации: Остров 1 (Meadowlands), Остров 2 (Dusty Gulch), Остров 3 (Crystal Tundra), Остров 4 (Desert Mines), Остров 5 (Sun Isles), Остров 6 (Candyland), Остров 9 (Ember Isles) и Остров 10 (Abandoned Polar Outpost)",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-03",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Loot Atlas",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=QRdUmQZ86G4",
+     "title": "BUTCHER HERO ISLAND - 6 (CANDYLAND) HIDDEN CHEST LOCATION",
+     "excerpt": "BUTCHER HERO CANDYLAND\nBUTCHER HERO ISLAND 6\nBUTCHER HERO HIDDEN CHEST LOCATION\nCANDYLAN CHEST LOCATION",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-06",
+     "url": "https://www.youtube.com/watch?v=weTqDk13NAo",
+     "title": "Hidden Chest Location #1 - Butcher Hero: Hook'n'Chew RPG (Island 1 Meadowlands) 1/57 #butcherhero",
+     "excerpt": "How to find the first hidden treasure chest (1/57) on Island 1 (Meadowlands) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️🥩\n• Chest Number: 1 / 57 (First Secret Chest) • Location: Island 1 – Meadowlands • Rewards: Gems, Gear, Enchanting Crystals &…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Loot Atlas",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=Im4l8T1zDmk",
+     "title": "BUTCHER HERO ISLAND 9 (EMBER ISLES) HIDDEN CHEST LOCATION #hiddengems  #butcherhero #gameplay",
+     "excerpt": "Thanks for watching! ❤️\nDon't forget to like and subscribe to Loot Atlas for more boss fights, hidden chest locations, promo codes and mobile gaming content!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=NYQCVYoxrao",
+     "title": "Hidden Chest Location #2 - Butcher Hero: Hook'n'Chew RPG (Island 2 Dusty Gulch) 2/57 #butcherhero",
+     "excerpt": "How to find the second hidden treasure chest (2/57) on Island 2 (Dusty Gulch) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️🥩\n• Chest Number: 2 / 57 (Second Secret Chest)\n• Location: Island 2 – Dusty Gulch\n• Rewards: Gems, Gear, Enchanting Crystals &…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=aGgUgmyBgcE",
+     "title": "Hidden Chest Location #3 - Butcher Hero: Hook'n'Chew RPG (Island 3 Crystal Tundra) 3/57 #butcherhero",
+     "excerpt": "How to find the third hidden treasure chest (3/57) on Island 3 (Crystal Tundra) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️❄️\n• Chest Number: 3 / 57 (Third Secret Chest)\n• Location: Island 3 – Crystal Tundra\n• Rewards: Gems, Gear, Enchanting Crystals &…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Loot Atlas",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=HCBQJ-uMjK8",
+     "title": "BUTCHER HERO ISLAND - 10 (ABONDONED POLAR OUTPOST) HIDDEN CHEST LOCATION #butcherhero #gaming",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=lu-6UD4jQ08",
+     "title": "Hidden Chest Location #4 - Butcher Hero: Hook'n'Chew RPG (Island 4 Desert Mines) 4/57 #butcherhero",
+     "excerpt": "How to find the fourth hidden treasure chest (4/57) on Island 4 (Desert Mines) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️⛏️\n• Chest Number: 4 / 57 (Fourth Secret Chest)\n• Location: Island 4 – Desert Mines\n• Rewards: Gems, Gear, Enchanting Crystals &…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=Ex5M_WAJ94w",
+     "title": "Hidden Chest Location #5 - Butcher Hero: Hook'n'Chew RPG (Island 5 Sun Isles) 5/57 #butcherhero",
+     "excerpt": "How to find the fifth hidden treasure chest (5/57) on Island 5 (Sun Isles) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️☀️\n• Chest Number: 5 / 57 (Fifth Secret Chest)\n• Location: Island 5 – Sun Isles (Chest 1 of 2)\n• Rewards: Gems, Gear, Enchanting…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": {
+      "url": "https://www.youtube.com/watch?v=O4KXXc7hIdU",
+      "title": "BC_PowerGate_001_1920X1080 | Butcher Hero Idle RPG Games BC PowerGate 001 gameplay"
+     },
+     "added_by_author": [
+      "Hidden Chest Location #5 - Butcher Hero: Hook'n'Chew RPG (Island 5 Sun Isles) 5/57 #butcherhero",
+      "How to find the fifth hidden treasure chest (5/57) on Island 5 (Sun Isles) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games).",
+      "• Chest Number: 5 / 57 (Fifth Secret Chest)",
+      "• Location: Island 5 – Sun Isles (Chest 1 of 2)",
+      "• Rewards: Gems, Gear, Enchanting Crystals & Souls",
+      "Subscribe for all 57 Butcher Hero secret chest locations, boss guides, and island walkthroughs!"
+     ]
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=C9iJyANfUyk",
+     "title": "Hidden Chest Location #6 - Butcher Hero: Hook'n'Chew RPG (Island 5 Sun Isles) 6/57 #butcherhero",
+     "excerpt": "How to find the sixth hidden treasure chest (6/57) on Island 5 (Sun Isles) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️☀️\n\n​• Chest Number: 6 / 57 (Sixth Secret Chest)\n\n• Location: Island 5 – Sun Isles (Chest 2 of 2)\n\n• Rewards: Gems, Gear, Enchanting…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": {
+      "url": "https://www.youtube.com/watch?v=O4KXXc7hIdU",
+      "title": "BC_PowerGate_001_1920X1080 | Butcher Hero Idle RPG Games BC PowerGate 001 gameplay"
+     },
+     "added_by_author": [
+      "Hidden Chest Location #6 - Butcher Hero: Hook'n'Chew RPG (Island 5 Sun Isles) 6/57 #butcherhero",
+      "How to find the sixth hidden treasure chest (6/57) on Island 5 (Sun Isles) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games).",
+      "​• Chest Number: 6 / 57 (Sixth Secret Chest)",
+      "• Location: Island 5 – Sun Isles (Chest 2 of 2)",
+      "• Rewards: Gems, Gear, Enchanting Crystals & Souls",
+      "​Subscribe for all 57 Butcher Hero secret chest locations, boss guides, and island walkthroughs!"
+     ]
+    },
+    {
+     "n": 10,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "@Gamingtips for newbie",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=JcCfgrRFBzw",
+     "title": "Chest location candy island #butcherhero",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 11,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shadic Gaming",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=5__MEKKS_hc",
+     "title": "Hidden Chest Location #7 - Butcher Hero: Hook'n'Chew RPG (Island 6 Candyland) 7/57 #butcherhero",
+     "excerpt": "How to find the first hidden treasure chest (7/57) on Island 6 (Candyland) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games). 🗝️🍭\n• Chest Number: 7 / 57 (Chest 1 of 4 on Island 6)\n• Location: Island 6 – Candyland\n• Rewards: Gems, Gear, Enchanting Crystals &…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": {
+      "url": "https://www.youtube.com/watch?v=O4KXXc7hIdU",
+      "title": "BC_PowerGate_001_1920X1080 | Butcher Hero Idle RPG Games BC PowerGate 001 gameplay"
+     },
+     "added_by_author": [
+      "Hidden Chest Location #7 - Butcher Hero: Hook'n'Chew RPG (Island 6 Candyland) 7/57 #butcherhero",
+      "How to find the first hidden treasure chest (7/57) on Island 6 (Candyland) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games).",
+      "• Chest Number: 7 / 57 (Chest 1 of 4 on Island 6)",
+      "• Location: Island 6 – Candyland",
+      "• Rewards: Gems, Gear, Enchanting Crystals & Souls",
+      "Subscribe for all 57 Butcher Hero secret chest locations, boss guides, and island walkthroughs!"
+     ]
+    },
+    {
+     "n": 12,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ValknuT",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=yf0aqqkV6CM",
+     "title": "Butcher Hero:Idle     Meadowlands - Island 1: Path to the Hidden Chest",
+     "excerpt": "Meadowlands - Island 1: Path to the Hidden Chest\n\n\n#butcher #butcheredit #butcherblock",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 13,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Profesyonel",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=ZTsk6nOwYlM",
+     "title": "Butcher Hero:Idle     Meadowlands - Island 1: Path to the Hidden Chest",
+     "excerpt": "Meadowlands - Island 1: Path to the Hidden Chest",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": {
+    "url": "https://www.youtube.com/watch?v=O4KXXc7hIdU",
+    "title": "BC_PowerGate_001_1920X1080 | Butcher Hero Idle RPG Games BC PowerGate 001 gameplay"
+   },
+   "score": 23.0,
+   "added_by_author_raw": [
+    "Hidden Chest Location #5 - Butcher Hero: Hook'n'Chew RPG (Island 5 Sun Isles) 5/57 #butcherhero",
+    "How to find the fifth hidden treasure chest (5/57) on Island 5 (Sun Isles) in Butcher Hero: Hook'n'Chew RPG (Butcher Hero: Idle RPG Games).",
+    "• Chest Number: 5 / 57 (Fifth Secret Chest)"
+   ]
+  },
+  {
+   "card_id": "4e96bebfa6b5",
+   "headline": "Ролики о взломе игры и получении бесконечных гемов",
+   "type": "ролик",
+   "summary": "Авторы YouTube-каналов опубликовали видеоинструкции и обзоры модифицированных версий игры для iOS и Android. В роликах демонстрируются функции мод-меню, включая получение бесконечных гемов, режим бога и бесплатные VIP-покупки. Утверждается, что эти возможности позволяют быстрее проходить сюжет без ожидания.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Авторы видео заявляют, что игроки устают от нехватки гемов и необходимости ждать прогресса в сюжете.",
+     "refs": []
+    },
+    {
+     "text": "В роликах утверждается, что модификации дают бесконечные гемы и режим бога для быстрого прохождения.",
+     "refs": []
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Массовое появление однотипных роликов с инструкциями по установке модифицированных APK и обходом игровой валюты.",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-07",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YourSweetPrince",
+     "date": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=jjQJBJdwDUk",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Patrulla81commx",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=F7BnidLLK44",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RETROMIND1",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=WZZtz1HAt54",
+     "title": "Butcher Hero Hack/MOD Menu Apk ✅ How to Get Unlimited Gems & VIP in Butcher Hero! (iOS/Android)",
+     "excerpt": "Butcher Hero Hack/MOD Menu APK ✅ How to Get Unlimited Gems, VIP Purchase in Butcher Hero (iOS/Android) 2026!\n\nAre you looking for a Butcher Hero Hack, MOD Menu APK or a way to get free gems in Butcher Hero? In this video, we take a look at Butcher Hero MOD Menu features,…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "papidobleu",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=WLv5-njnLkQ",
+     "title": "Butcher Hero Hack/Mod APK - How to Get Unlimited Gems & God Mode iOS & Android 2026",
+     "excerpt": "Explore the Butcher Hero Hack/Mod APK featured in this 2026 iOS and Android tutorial! 💎 This video walks through the setup shown, explores the mod menu, and demonstrates the featured gems and God Mode options.\n\nFollow along for a look at the installation process, available…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "internewsjp2",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=SLpv98ogyPg",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Explore Butcher Hero Hack/Mod APK for iOS and Android in 2026, with a walkthrough focused on unlimited gems and God Mode features. 💎 See the setup shown in the video, explore the mod menu, and follow the gameplay demonstration.\n\nWatch each step to understand the settings and…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YourSweetPrince",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=LMAWyZzvggI",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Desde5toPiso",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=_KeO386WNCU",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "okyanusyascan",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=hLFg6o6A548",
+     "title": "Butcher Hero Mod APK iOS & Android 2026 - Unlimited Gems & God Mode Walkthrough",
+     "excerpt": "In this walkthrough, I cover the Butcher Hero Mod APK setup for iOS and Android in 2026, focusing on unlimited gems, God Mode, and how the mod menu options look in gameplay.\n\nWhat's covered:\n- iOS and Android compatibility overview for Butcher Hero\n- Unlimited gems and God Mode…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "triviakl",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=jpOj4MA-7Ls",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2027",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2027\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2027 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 20.0
+  },
+  {
+   "card_id": "3a03ef990e12",
+   "headline": "Способы доната в Butcher Hero для игроков из России и Беларуси",
+   "type": "обзор",
+   "summary": "В роликах блогеров рассматривается сторонний сервис RedWineShop, который помогает совершать внутриигровые покупки, оплачивать подписки и пополнять баланс в Butcher Hero для пользователей из России и Беларуси в условиях ограничений на прямые платежи.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Сервис RedWineShop предоставляет посреднические услуги по оплате донатов и подписок в Butcher Hero для пользователей из России и Беларуси",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Для оформления покупки через сервис требуется написать в соцсети или телеграм-канал, указать игру, нужную покупку и бюджет",
+     "refs": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "text": "По утверждению автора Maksvell, при оплате через сервис по его промокоду предоставляется бонус",
+     "refs": [
+      8
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Авторы роликов отмечают, что сервис обеспечивает персональную помощь, быстрое проведение сделок и поддержку на каждом этапе",
+     "refs": [
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "text": "По мнению автора Maksvell, цены через посредников выше обычных, но сервис ориентирован на надёжность и удобство",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ART Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=gYBT4qL00Mg",
+     "title": "Как задонатить в Butcher Hero: RPG в России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nRedWineShop помогает оплатить донаты, подписки и покупки в Butcher Hero: RPG из России и Беларуси. Оформите заказ через сервис и получите личную поддержку. #ButcherHero #ДонатВИгры #ИгрыНаТелефон #ОплатаИгры",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ReDLine Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=fpqIhEsJvwA",
+     "title": "Как задонатить в Butcher Hero из России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nRedWineShop помогает оплатить донаты, подписки и покупки в Butcher Hero из России и Беларуси. Разбор оформления заказа и личной поддержки. #ButcherHero #ДонатВИграх #RedWineShop #ИгрыНаТелефоне",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ART Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=jhDf96ejOyQ",
+     "title": "Донат в Butcher Hero для России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nRedWineShop помогает пополнять игры и оплачивать подписки из России и Беларуси. Уточните игру, покупку и бюджет — сервис проведёт оплату и подскажет, как всё оформить. #ButcherHero #ДонатВИгры #МобильныеИгры #Платежи",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ReDLine Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=q2lKNKUDUAA",
+     "title": "Донат в Butcher Hero для России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nRedWineShop помогает пополнять игры, приложения и подписки в России и Беларуси. Напишите в соцсетях, укажите игру, нужную покупку и бюджет — получите помощь с оплатой и сопровождением сделки. #ДонатВИгры #ИгрыДляМобильных #ПлатежиОнлайн #РоссияБеларусь",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ART Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=kEO1gxv7fWA",
+     "title": "Донат в Butcher Hero из России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nКарты не работают? RedWineShop помогает пополнить Butcher Hero и другие игры из России и Беларуси. Напишите в соцсетях, укажите игру, нужную покупку и бюджет — получите помощь с оплатой и сопровождением. #ButcherHero #ДонатВИгры #МобильныеИгры…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ReDLine Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=yK_GDjw011s",
+     "title": "Донат в Butcher Hero из России и Беларуси ⚡️ДОНАТ в ТГК: @mobilegemss",
+     "excerpt": "⚡️ДОНАТ в ТГК: @mobilegemss\nКарты не проходят? RedWineShop помогает оплачивать донат в Butcher Hero и других играх из России и Беларуси. Напишите в соцсетях, укажите игру, покупку и бюджет. #ButcherHero #ДонатВИграх #ИгрыНаТелефон #ПлатежиИзРоссии",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maksvell",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=vuV4V5F9E8Y",
+     "title": "Как задонатить в Butcher Hero в России и Беларуси в 2027💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss",
+     "excerpt": "💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss\nRedWineShop помогает пополнять Butcher Hero и оплачивать игры и подписки из России и Беларуси. Персональная помощь, быстрые сделки и поддержка на каждом шаге; цены выше, зато сервис ориентирован на надёжность и удобство. #ButcherHero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maksvell",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=1ILmAgMncg4",
+     "title": "Как задонатить в Butcher Hero в России и Беларуси в 2027 году💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss",
+     "excerpt": "💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss\nRedWine Shop помогает оплачивать донат в Butcher Hero и другие игры из России и Беларуси. Условия, стоимость и порядок оплаты можно уточнить напрямую; по промокоду Макса предусмотрен бонус. #ButcherHero #ДонатВИгры #RedWineShop #ИгровыеПлатежи",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KID SHOP",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=fPmh5ODi3RY",
+     "title": "Донат в Butcher Heroes в России и Беларуси — RedlineShop 💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss",
+     "excerpt": "💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss\nRedlineShop помогает оплачивать Butcher Heroes и другие игры, подписки и сервисы из России и Беларуси, когда местные карты недоступны. Сервис работает более четырёх лет. #ButcherHeroes #ДонатВИгры #ИгровыеПлатежи #RedWineShop",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 18.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "56cb0361025a",
+   "headline": "Новые видеоролики по прохождению Butcher Hero от KruMobile",
+   "type": "ролик",
+   "summary": "Автор канала KruMobile выпустил серию новых видеороликов по игре Butcher Hero. В материалы вошли прохождение локации Twisted Island с 78 по 81 части, демонстрация игрового процесса, открытие сундуков и бой с боссом Vampire King, а также видео с демонстрацией нового обновления.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Автор KruMobile опубликовал видеопрохождение локации Twisted Island (части 78, 79, 80 и 81)",
+     "refs": [
+      1,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Опубликованы видеоматериалы с общим геймплеем, открытием сундуков и схваткой с боссом Vampire King",
+     "refs": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "text": "Вышло видео с прохождением нового обновления",
+     "refs": [
+      7
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=q-c8ChUeMDs",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 78 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 78 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=C271cR8G5DE",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=qxGiXf-V2XA",
+     "title": "Butcher hero: hook'n'chew RPG - Open the chest (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Open the chest (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=gUJxqMm7JFs",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 79 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 79 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=yTgNYpzv5nE",
+     "title": "Butcher hero: hook'n'chew RPG - Vampire King (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Vampire King (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=6K0DIdEvEYQ",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 80 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 80 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=FYCfk9NREvE",
+     "title": "Butcher hero: hook'n'chew RPG - New Update - Gameplay Walkthrough Part 81 (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - New Update - Gameplay Walkthrough Part 81 (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 14.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "2d80513c89a5",
+   "headline": "Гид по версии 2.2.1: древо душ, топор и боссы",
+   "type": "гайд",
+   "summary": "Публикация содержит краткий разбор нововведений обновления 2.2.1 для Butcher Hero. В материалы вошли детали о древе душ с пассивными слотами брони, мифическом оружии Candy Axe и слабых местах титанов в Башне Боссов.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Обновление 2.2.1 добавляет Event Soul Tree с тремя пассивными слотами брони базовой эффективности 20%, которые прокачиваются на 8 уровнях.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Стоимость открытия слотов в Event Soul Tree составляет 10, 500 и 2500 Event Souls.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Мифическое оружие Candy Axe имеет кулдаун атаки 1.3 секунды и требует по 1 копии на каждый из 15 апгрейдов.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Пассивные способности Candy Axe дают бонус к шансу добычи от +2% до +10% и к максимальному HP от +20% до +40%.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [
+    {
+     "text": "Игрок сообщил, что при открытой 16-й карте у него не работает кузница, хотя у знакомого она доступна на 4-й карте.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Игрок интересуется сроками выхода обновления 2.2 на устройствах iPhone.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "added_by_author": "Автор гайда собрал шпаргалку по нововведениям версии 2.2.1, включая тактики против боссов Башни и ссылки на интерактивные планировщики сборки.",
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-12-21",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "discussion",
+     "kind_label": "тема",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "Grave",
+     "date": "2026-12-21",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/415057973179817724/",
+     "title": "Update 2.2.1: Event Soul Tree, Candy Axe & Boss Tower Quick Guide",
+     "excerpt": "Butcher Hero 2.2.1 — Event Soul Tree, Candy Axe & Boss Tower Guide\nQuick cheat sheet for the biggest additions in version 2.2.1 and how to counter every Boss Tower titan.\n 1. Event Soul Tree (3 Passive Armor Slots)\n Unlocks 3 passive armor slots (base efficiency 20% ,…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "rujter80",
+     "date": "2026-12-22",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/415057973179817724/#c415058161127484136",
+     "title": "Update 2.2.1: Event Soul Tree, Candy Axe & Boss Tower Quick Guide",
+     "excerpt": "Когда кузницу сделают для все , а не избранны??? у знакомого пройден 4 карты и работает кузница, у меня 16 карта открыта - кузницы нет",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "Парадокс*",
+     "date": "2026-12-23",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/415057973179817724/#c415058161127637236",
+     "title": "Update 2.2.1: Event Soul Tree, Candy Axe & Boss Tower Quick Guide",
+     "excerpt": "Обновление 2.2 когда выйдет на айфон?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 1.5
+  },
+  {
+   "card_id": "b530af6deb63",
+   "headline": "Серия обучающих видеороликов по прохождению Butcher Hero от G GBA",
+   "type": "ролик",
+   "summary": "Автор канала G GBA выпустил серию обучающих роликов по игре Butcher Hero. В видео разбираются способы получения атрибутов, душ и предметов, тактики прохождения сложных островов и победы над боссами. Также автор демонстрирует свой игровой прогресс, включая достижение 10 миллионов единиц здоровья, и рассказывает об удвоении опыта аксессуаров.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Автор выпустил туториал по получению атрибутов, душ и предметов в игре.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В видеоматериалах разобрана тактика прохождения островов, которые сильнее игрока.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Автор продемонстрировал прогресс с достижением 10 миллионов здоровья и показал текущую игровую илhy.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "В ролике показан результат умножения опыта аксессуаров в два раза.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Выпущен видеоурок с советами по победе над боссом в специальном событии.",
+     "refs": [
+      5
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Практические видеоинструкции, советы по прокачке, прохождению сложных этапов и демонстрация личного прогресса автора.",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-29",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-11-29",
+     "url": "https://www.youtube.com/watch?v=9TMf-ZZFD5A",
+     "title": "TUTORIAL! Como ganhar mais ATRIBUTOS, ALMAS e ITENS no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo eu vou te ensinar a melhor forma de ganhar atributos, almas e itens, esse é um tutorial bem completo de butcher hero.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=kY55yDlH1Dk",
+     "title": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo vou te ensinar a enfrentar ilhas mais fortes que você no butcher hero, esse é um tutorial bem completo que te ensina passo a passo.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=gmKgzuy7_kA",
+     "title": "10 milhões de Vida! Meu progresso no BUTCHER HERO nos últimos dias",
+     "excerpt": "Nesse vídeo eu mostro o progresso que venho tendo no butcher hero, vou explicar como cheguei nos 10 milhões de vida e vou mostrar a ilha atual que estou.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=vkPEtxkjGQE",
+     "title": "Meus ACESSÓRIOS ganham 2X mais experiência! BUTCHER HERO RPG",
+     "excerpt": "Consegui multiplicar em 2x os meus acessórios, vou mostrar nesse vídeo o resultado dessa opção.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é importante aqui.\n\n\n\n#butcherhero #gameplay…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=q6Nw7S9wBLU",
+     "title": "COMO DERROTAR O EVENTO DO CHEFE NO BUTCHER HERO? TUTORIAL",
+     "excerpt": "Nesse vídeo vou mostrar como derrotar o evento do chefe, fique até o final para receber dicas legais.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é importante aqui.\n\n\n\n#butcherhero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 11.0
+  },
+  {
+   "card_id": "a1edbb61109a",
+   "headline": "Новые серии прохождения и гайды по Butcher Hero от контент-мейкера",
+   "type": "ролик",
+   "summary": "Автор канала RANDOM GAMES выпустил серию видеороликов по игре Butcher Hero, охватывающую прохождение сложных этапов, борьбу с боссами и тесты снаряжения. В роликах демонстрируются сражения с боссами Деревни Божества и Земли Проклятых, а также прохождение башни боссов и испытание кристаллического амулета.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре присутствуют механики Крюка Мясника (Butcher Hook) для захвата монстров и алиенов, а также система постоянного улучшения статов, таких как урон, скорость и броня.",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Вышли видеоролики с прохождением 41–45 серий, включая гайд на башню боссов и тест кристаллического амулета.",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "В материалах затронуты сражения с боссами Деревни Божества (14) и Земли Проклятых (15).",
+     "refs": [
+      2,
+      5
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор контента демонстрирует практическое прохождение конкретных эндгейм-активностей и боссов, а также тестирует экипировку вроде кристаллического амулета.",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=dWyLqHi7cbM",
+     "title": "САМЫЙ ЛУЧШИЙ ТОПОР В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=FzJqlyCmUHA",
+     "title": "КАК УБИТЬ БОССА ДЕРЕВНИ БОЖЕСТВА (14) В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=ULpH5Q893F4",
+     "title": "БОЖЕСТВЕННЫЕ ДУШИ. ГАЙД НА БАШНЮ БОССОВ В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-20",
+     "url": "https://www.youtube.com/watch?v=Fokoi5mf2y8",
+     "title": "ТЕСТ КРИСТАЛЬНОГО АМУЛЕТА В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RANDOM GAMES",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=wlRf9hvjCfg",
+     "title": "КАК УБИТЬ БОССА ЗЕМЛИ ПРОКЛЯТЫХ (15) В Butcher hero: Выживание RPG?!",
+     "excerpt": "Станьте Мясником в Butcher, брутальной RPG игре на выживание, где мясник сражается с каждым монстром и алиеном, чтобы доминировать в чистом выживании. Эта мрачная ролевая игра бросает вас в безостановочный бой, где каждое убийство подпитывает ваше улучшение и продвигает ваш RPG…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 11.0
+  },
+  {
+   "card_id": "809186b1c349",
+   "headline": "Способы доната в игре Butcher Hero в России и Беларуси",
+   "type": "ролик",
+   "summary": "В представленных видеоматериалах авторы предлагают инструкции и ссылки на сторонний сервис Redline Shop для совершения покупок в игре Butcher Hero пользователям из России и Беларуси.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Для покупки доната в игре предлагается использовать сторонний сервис Redline Shop через сайт, Telegram-бот, VK и другие контакты",
+     "refs": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Авторы роликов рекламируют сторонний магазин для проведения платежей в игре.",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ReDLine Shop",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=IdUDyFVp8Fo",
+     "title": "Butcher Hero КАК ДОНАТИТЬ В ИГРУ В РОССИИ И БЕЛАРУСИ",
+     "excerpt": "💎Купить донат, игру, подписку:\nVk - https://vk.com/mobilegame10\nTelegram - https://t.me/Mobile_Game_YT1\nСайт - https://redlineshop.shop\nТГ БОТ - https://t.me/RedLineBuy_bot\nMax - https://max.ru/u/f9LHodD0cOLV0-Y3sgd0uiomWObztJ6xlKsj1AaIfhsr4KdPEvDzzLENAw8\nDiscord -…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maksvell",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=NQnPLLwnP70",
+     "title": "КАК ДОНАТИТЬ Butcher Hero В РОССИИ БЕЛАРУСИ",
+     "excerpt": "💎Купить донат, игру, подписку:\nVk - https://vk.com/mobilegame10\nTelegram - https://t.me/Mobile_Game_YT1\nСайт - https://redlineshop.shop\nТГ БОТ - https://t.me/RedLineBuy_bot\nMax - https://max.ru/u/f9LHodD0cOLV0-Y3sgd0uiomWObztJ6xlKsj1AaIfhsr4KdPEvDzzLENAw8\nDiscord -…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KID SHOP",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=0vrnY-qKwOc",
+     "title": "КАК ЗАДОНАТИТЬ Butcher Hero В РОССИИ БЕЛАРУСИ",
+     "excerpt": "💎Купить донат, игру, подписку:\nVk - https://vk.com/mobilegame10\nTelegram - https://t.me/Mobile_Game_YT1\nСайт - https://redlineshop.shop\nТГ БОТ - https://t.me/RedLineBuy_bot\nMax - https://max.ru/u/f9LHodD0cOLV0-Y3sgd0uiomWObztJ6xlKsj1AaIfhsr4KdPEvDzzLENAw8\nDiscord -…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KID SHOP",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=X2eF07n2xz4",
+     "title": "КАК ДОНАТИТЬ Butcher Hero В РОССИИ БЕЛАРУСИ",
+     "excerpt": "💎Купить донат, игру, подписку:\nVk - https://vk.com/mobilegame10\nTelegram - https://t.me/Mobile_Game_YT1\nСайт - https://redlineshop.shop\nТГ БОТ - https://t.me/RedLineBuy_bot\nMax - https://max.ru/u/f9LHodD0cOLV0-Y3sgd0uiomWObztJ6xlKsj1AaIfhsr4KdPEvDzzLENAw8\nDiscord -…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 8.0
+  },
+  {
+   "card_id": "64e2842c5463",
+   "headline": "Гайды по прокачке до 122B DPS и обзор обновления 2.2 с новыми лигами",
+   "type": "ролик",
+   "summary": "Автор канала BethoStudio делится прохождением игры: сначала он показывает поиск 57 секретных суфлексов и получение души хаоса в первом биоме, затем разбирает рост урона до 122B DPS с советами по сборке, а в третьем ролике тестирует обновление 2.2 с PvP-турнирами, новыми рангами Мастер и Грандмастер и пассивными слотами для экипировки.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В обновлении 2.2 добавлены лиги Мастер и Грандмастер, а события превращены в турниры против реальных игроков.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "В патче 2.2 лимит боссов в Cacería de jefes увеличен с 20 до 50.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Сбор 57 секретных сундуков в первом биоме позволяет выполнить испытание МИМИК и получить alma caótica (душу хаоса).",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Если босс убивает с одного удара, нужно поднимать здоровье и защиту, а если персонаж долго держится, но не может пробить шкалу здоровья врага — увеличивать урон.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор продемонстрировал прохождение секретов первого биома, подробный разбор характеристик (увеличение DPS с 4,11B до 122B) и расчеты призов для открытия новых слотов навыков в версии 2.2.",
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-13",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "BethoStudio",
+     "date": "2026-12-13",
+     "url": "https://www.youtube.com/watch?v=q-aiu5XwEH4",
+     "title": "Butcher Hero #15 🗝️ ¡CÓMO CONSEGUIR los 57 COFRES SECRETOS! ¿Qué pasa al abrirlos TODOS?",
+     "excerpt": "¡Por fin conseguimos los 57 cofres secretos de Butcher Hero! 😱 En este episodio completamos el desafío Mímico del bioma 1, descubrimos la recompensa que esconde este objetivo y conseguimos la misteriosa alma caótica relacionada con la Chispa del Caos.\n\nSi estás buscando cómo…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "BethoStudio",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=45eYSTdlQZc",
+     "title": "Butcher Hero #16 👑 GUÍA DEFINITIVA en español | ¡Así pasé de 4,11B a 122B de DPS!",
+     "excerpt": "👑 Butcher Hero #16 | ¡Hemos multiplicado el DPS casi por 30! En esta guía definitiva en español te enseño cómo he pasado de 4,11B a 122B de daño por segundo y qué mejoras priorizaría si hoy empezara de cero.\n\nTengo un accesorio de nivel 45 cogiendo polvo y llevo dos de nivel 14…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "BethoStudio",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=wJwKEKhhcpU",
+     "title": "Butcher Hero #17 🏆 ACTUALIZACIÓN 2.2 | ¿Bastan 122B de DPS para subir a MAESTRO?",
+     "excerpt": "🏆 En Butcher Hero #17 probamos la actualización 2.2. Antes bastaba con derrotar a 15 jefes para subir de liga. Ahora puedes tumbar a 20 y seguir en Diamante. ¿Qué ha pasado? 👀\n\n¡Que ahora competimos contra jugadores reales! Acabo de enseñaros en la guía del #16 el equipo con el…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 7.0
+  },
+  {
+   "card_id": "1debbbbaee7f",
+   "headline": "Прохождение босса на 15 биоме в Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показана битва с боссом-вампиром на 15 биоме. Автор ролика не смог ни разу попасть по боссу и погиб от одного удара ножом.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре присутствует босс-вампир на 15 биоме",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Босс на 15 биоме убивает игрока с одного ножа и по нему сложно попасть",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "DarkGamePlay",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=h30p1q0Jy2E",
+     "title": "Не разу не попал | Butcher hero hook&chew |  Boss Vampir",
+     "excerpt": "Босс на 15 биоме, ни разу  не попал и умер от одного ножа\n#butcher hero",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "2d111eb355dc",
+   "headline": "Выход обновления 2.2 для Butcher Hero",
+   "type": "ролик",
+   "summary": "В обновлении 2.2 добавлены реальные турниры с лигами Мастер и Грандмастер, дерево Event Soul Tree для улучшения способностей предметов, пассивные слоты для брони и новогоднее событие с мифическим оружием Caramel Axe.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игру добавлены турниры с лигами Master и Grandmaster",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Появилось дерево Event Soul Tree для апгрейда способностей предметов",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Добавлены пассивные слоты способностей брони (Armor Ability Slots)",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Проводится новогоднее событие с мифическим топором Caramel Axe",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-21",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Vexori_Shorts",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=7m5sHj3a4uo",
+     "title": "Update 2.2 Is Here! Event Soul Tree & Ability Slots | Butcher Hero",
+     "excerpt": "Everything new in Butcher Hero Update 2.2: real player event tournaments with Master and Grandmaster leagues, the new Event Soul Tree to upgrade item abilities, passive Armor Ability Slots, and the New Year event featuring the mythic Caramel Axe!\nSubscribe for more Butcher Hero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=X9aLh0y7imA",
+     "title": "Butcher Hero: Hook'n'Chew - EVENT SOUL TREE UNLOCKED",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "7b9fddf65c62",
+   "headline": "Критика 9-часового таймера ресурсов в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор сравнивает игру с SimCity и возмущается 9-часовым ожиданием ресурсов, которое, по его мнению, превосходит все разумные пределы и подчеркивает влияние встроенных покупок и автоматизации.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Удержание ресурса в течение 9 часов превышает любые лимиты и указывает на сильное влияние внутриигровых покупок и автоматизации.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Carlos Eduardo",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=85aD4_vpTPI",
+     "title": "😳 NEM SIMCITY PEDE 9 HORAS... #gameplay  #butcherhero  #simcity",
+     "excerpt": "🔥 TEM ALGO MUITO ERRADO AQUI... \n\n​Comparando com o máximo de cerca de 1 hora que já pesou em SimCity, segurar um recurso por 9 horas estoura qualquer limite e expõe o peso das compras internas e automações do jogo.\n\n#gameplay #gameshorts #mobile #jogosmobile #butcherhero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "651459c5ce75",
+   "headline": "Лучший фарм в турнире версии 2.2 Butcher Hero",
+   "type": "ролик",
+   "summary": "В видео показана новая модальность турнира в игре Butcher Hero версии 2.2 и разбирается лучший способ фарма в ней.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В версию 2.2 игры Butcher Hero добавлена новая модальность турнира",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Демонстрация способа фарма в новом турнире версии 2.2",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "JD Gamer",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=BFPCItg1b1k",
+     "title": "Melhor forma de Farme no Torneio - Butcher Hero 2.2",
+     "excerpt": "Nova modalidade de Torneio no Butcher Hero versão 2.2",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "9a400e391b6a",
+   "headline": "Ролик о взломе версии Butcher Hero 2.2.1",
+   "type": "ролик",
+   "summary": "Автор видео предлагает сыграть в мод-версию Butcher Hero 2.2.1 с неограниченными возможностями. Ссылку на скачивание мода он разместил в своем Telegram-канале.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Доступна версия игры 2.2.1",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор распространяет модифицированную версию игры через Telegram",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KAATIL GAMER X ",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=R0N1w5MJdko",
+     "title": "BUTCHER HERO 2.2.1 UNLIMITED EVERYTHING\\ BUTCHER HERO LATEST MOD / KAATIL GAMER X ",
+     "excerpt": "HELLO AND WELCOME BACK \n\n\n\nBUTCHER HERO LATEST VERSION 2.2.1 IS HERE \n\n\nAND TODAY WE ARE GOING TO PLAY THE LATEST MOD VERSION OF BUTCHER HERO \n\n\nTO JOIN PLAYING \n\n\nGO TO AND PLAY \n\n\nhttps://t.me/kaatilgamerx\n\n\nTHANKS FOR COMING HERE",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "df9c6bf4a5dc",
+   "headline": "Изменения наград в лигах Butcher Hero после обновления 2.2",
+   "type": "ролик",
+   "summary": "Автор видео рассказывает, что после обновления 2.2 в игре изменились призовые в лигах. В Бронзовой лиге за турнир теперь не дают никаких наград даже за первое место, в Серебряной награду получают только топ-8, а в Золотой призы предусмотрены для всех участников.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "После обновления 2.2 в Бронзовой лиге турнира нет наград за призовые места.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В Серебряной лиге только топ-8 игроков получает Алмазы События.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В Золотой лиге награды выплачиваются вплоть до последнего места.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Guedes Plays",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=1TCrq7pkdpc",
+     "title": "BRONZE paga ZERO no Butcher Hero! 😱 #ButcherHero",
+     "excerpt": "Depois da atualização 2.2, ficar na Liga de Bronze é jogar o torneio sem ganhar nada — nem o 1º lugar recebe prêmio. Na Prata só o top 8 ganha Almas de Evento, e no Ouro até o último lugar paga. Você já subiu de liga ou tá parado no Bronze? Comenta aí 👇 #ButcherHero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "672bbf27d4f0",
+   "headline": "Способы доната в Butcher Heroes из России и Беларуси",
+   "type": "ролик",
+   "summary": "В видео рассматривается проблема отсутствия доступа к оплате игры с российских и белорусских карт. В качестве решения предлагается сервис RedlineShop для проведения платежей.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Сервис RedlineShop помогает проводить платежи в игры, подписки и другие сервисы более четырёх лет.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор предлагает решение проблемы с донатом через сторонний сервис RedlineShop.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KID SHOP",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=c-TTc9--KvQ",
+     "title": "Как донатить в Butcher Heroes из России и Беларуси 💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss",
+     "excerpt": "💎РЕШИТЬ ВОПРОС В ТГК - @mobilegemss\nНет доступа к оплате с российских или белорусских карт? RedlineShop помогает проводить платежи в игры, подписки и другие сервисы уже более четырёх лет. #ButcherHeroes #ДонатВИгры #ИгровыеПлатежи #RedlineShop",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "e73b13703cdf",
+   "headline": "Прохождение Butcher Hero: победа над боссом первого острова",
+   "type": "ролик",
+   "summary": "В видео показано прохождение первого острова idle RPG игры Butcher Hero. Автор находит скрытый сундук на Meadowlands, побеждает босса Gate Guardian с силой 1.22K, улучшает оружие и открывает доступ ко второму острову со статистикой 504 DPS.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре есть локация Meadowlands с первым секретным сундуком",
+     "refs": []
+    },
+    {
+     "text": "Босс первого острова называется Gate Guardian",
+     "refs": []
+    },
+    {
+     "text": "В игре доступно улучшение оружия Bat Cleaver и Steel Splitter",
+     "refs": []
+    },
+    {
+     "text": "После победы над боссом открывается второй остров",
+     "refs": []
+    },
+    {
+     "text": "Показан показатель DPS в размере 504 на втором острове",
+     "refs": []
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор записал первое геймплейное видео на языке хинди с демонстрацией прохождения начального босса и поиска тайника.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Low Spec Legend ",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=WIqiLZuhnEo",
+     "title": "Butcher Hero: Hook'n'Chew RPG Gameplay #1 | Island 1 Boss Defeated & Island 2 Unlocked! 🔥Day 1",
+     "excerpt": "Swagat hai mere pehle gaming video mein! 🎮 Is video mein hum khel rahe hain Butcher Hero: Hook'n'Chew RPG. Aaj humne Island 1 (Meadowlands) ka pehla secret chest dhundha, Gate Guardian boss ko haraya, aur Island 2 unlock kiya!\nIs video mein kya-kya hai:\n• Meadowlands 1st Hidden…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "b0cfa4d7cca3",
+   "headline": "Открытие снежной зоны и нового молота в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео добрался до снежной зоны в игре. В бою против бронированных рыцарей он использовал новый молот Smash Hammer второго уровня вместе с битой Bat Cleaver шестого уровня.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре доступна снежная зона",
+     "refs": []
+    },
+    {
+     "text": "В арсенале игрока показаны Smash Hammer 2-го уровня и Bat Cleaver 6-го уровня",
+     "refs": []
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Low Spec Legend ",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=OYyM62_TLlk",
+     "title": "Unlocked the Snow Area & New Smash Weapon! ❄️🔨 | Butcher Hero: Hook'n'Chew RPG #shorts ",
+     "excerpt": "Unlocked the Snow Area & New Smash Weapon! ❄️🔨 | Butcher Hero: Hook'n'Chew RPG #Shorts\n\nWe finally made it to the Snow Area in Butcher Hero: Hook'n'Chew RPG! ❄️ Equipped the new Level 2 Smash Hammer alongside our Level 6 Bat Cleaver to crush armored knights! 🔥\nCheck out the…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b649f9d0d451",
+   "headline": "Какая допустима длительность ожидания в мобильном RPG?",
+   "type": "вопрос",
+   "summary": "Автор видео рассуждает о том, сколько времени игрок готов терпеть ожидание в RPG, прежде чем станет скучно. Зрителям предлагается поделиться своим мнением в комментариях.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Если RPG не затягивает, она превращается в чистое уныние",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Carlos Eduardo",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=QQUJbgSG_cE",
+     "title": "😳 O MAIOR PERIGO DE UM RPG É O NADA... #rpggames  #jogos  #mobile",
+     "excerpt": "🔥 SE NÃO PRENDE, VIRA TÉDIO PURO...\n\nQuanto tempo de espera você tolera num RPG antes de sentir que o jogo perdeu a graça, e o que mais te faz ficar preso numa campanha? \n\nComenta aí, deixa o like e se inscreve no canal para colar nos próximos vídeos! 🚀🎮\n\n#rpg #mobile #android…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "8ae1048ae56b",
+   "headline": "Выбор правильного оружия в Butcher Hero помогает побеждать боссов",
+   "type": "ролик",
+   "summary": "В седьмом эпизоде прохождения автор победил двух сложных монстров. Главным выводом стало понимание того, как правильный выбор оружия меняет исход боя. В ролике демонстрируется геймплей без комментариев.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео показана победа над двумя сильными монстрами в Butcher Hero",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Правильное оружие меняет всё, и эксперименты со стратегиями важны для победы",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maik Maiks",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=QQoyBh4HH0w",
+     "title": "🔥 Butcher Hero – The RIGHT WEAPON Changes Everything! ⚔️ Two Monsters Defeated!",
+     "excerpt": "⚔️🔥 **BUTCHER HERO – THE RIGHT WEAPON CHANGES EVERYTHING!**\n\nFinally, some real progress in Butcher Hero! After struggling against powerful enemies, I managed to defeat **TWO tough creatures!** 💀🏆\n\nBut the biggest discovery wasn't just the victory — it was learning how to…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "8ca54d372532",
+   "headline": "Прохождение Butcher Hero: победа над грибом и открытие шахты",
+   "type": "ролик",
+   "summary": "В восьмом эпизоде прохождения автор с трудом побеждает последнего грибного монстра. Эта победа позволяет разблокировать новую игровую зону — шахту.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero доступна разблокировка шахты после победы над последним грибным монстром.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Битва с последним грибом оказалась намного сложнее, чем ожидалось, и победа далась с трудом.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maik Maiks",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=72C5CYPL8_A",
+     "title": "🍄 Butcher Hero – The LAST MUSHROOM Almost Beat Me! ⛏️ Mine Unlocked! | No Commentary Gameplay #8",
+     "excerpt": "🍄⛏️ **BUTCHER HERO – THE LAST MUSHROOM ALMOST BEAT ME! MINE UNLOCKED!**\n\nFinally, the mine is unlocked in Butcher Hero! 🔥\n\nIn Episode 8, I faced one last powerful mushroom monster standing between me and the mysterious mine.\n\nThis battle was much harder than expected! I barely…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "47384024a298",
+   "headline": "Три оружия в деле в Butcher Hero",
+   "type": "ролик",
+   "summary": "В девятом эпизоде игрового процесса герой использует три разных оружия в бою. Однако даже такого арсенала недостаточно для победы над самыми сильными противниками, что требует поиска новых улучшений и комбинаций.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре доступна механика использования трех видов оружия одновременно.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автору ролика трех видов оружия все еще недостаточно для борьбы с самыми сильными врагами.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maik Maiks",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=aAasGlnctjQ",
+     "title": "🔥 Butcher Hero – 3 WEAPONS IN ACTION! ⚔️ Still Not Enough?! | No Commentary Gameplay #9",
+     "excerpt": "⚔️🔥 **BUTCHER HERO – 3 WEAPONS IN ACTION! STILL NOT ENOUGH?!**\n\nFinally, three weapons are in action in Butcher Hero! 🪝💥\n\nIn Episode 9, our hero has made serious progress and can now fight using three different weapons. But there's one big problem — **even three weapons aren't…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "127dce64fd80",
+   "headline": "Новые промокоды для Butcher Hero в декабре 2026",
+   "type": "ролик",
+   "summary": "Автор видео опубликовал актуальные промокоды для игры Butcher Hero: Hook'n'Chew. Указано, что каждый аккаунт может активировать только один код за всё время. Зрители в комментариях подтвердили работоспособность дополнительных кодов.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео указаны промокоды 3YTK, 2C7A и 27L5",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Каждый аккаунт может активировать только один промокод за всё время",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Зрители подтвердили работоспособность кодов YN59 и 9V2V",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Автор собрал текущие коды и поделился информацией от зрителей о дополнительных рабочих кодах.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=pTxZNHSyAlE",
+     "title": "TODAY's Butcher Hero Codes (22 Dec) - 3YTK, 2C7A, 27L5 🎁 Hook'n'Chew #shorts",
+     "excerpt": "Today's Butcher Hero: Hook'n'Chew codes: 3YTK and 2C7A (live now), plus 27L5. Invalid for me because my account already used its 1 code (each account can redeem only ONE code ever), so they may work for YOU! Viewers confirmed YN59 and 9V2V worked ✅ Comment if these worked…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "80ac955e91cf",
+   "headline": "Вышло обновление 2.2 для Butcher Hero: главные нововведения",
+   "type": "ролик",
+   "summary": "Автор видео рассказывает о выходе обновления 2.2 для игры Butcher Hero. В апдейте появились турниры с реальными игроками, новые лиги, древо душ события и постоянные слоты способностей. Также в официальном игровом хабе можно забрать бесплатный сундук.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В обновлении 2.2 добавлены турниры против реальных игроков.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Добавлены Мастерская и Грандмастерская лиги.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Появились перки событий, увеличивающие получаемые души события.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Добавлено древо душ события для усиления способностей предметов.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Добавлены слоты способностей, благодаря которым способности брони активны всегда.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Бесплатный сундук доступен в официальном игровом хабе через профиль игрока.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=PQKOXR_McHw",
+     "title": "Butcher Hero UPDATE 2.2 Is HERE! 5 New Things + FREE Chest 🎁 Hook'n'Chew #shorts",
+     "excerpt": "Butcher Hero: Hook'n'Chew Update 2.2 is out! What's new:\n✅ Event Tournaments vs real players\n✅ Master & Grandmaster Leagues\n✅ Event Perks (more Event Souls)\n✅ Event Soul Tree (enhance item abilities)\n✅ Ability Slots (armor abilities always active)\n🎁 Free chest in the official…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "47581ea30bc7",
+   "headline": "Обзор обновления 2.2 для Butcher Hero: новые лиги и фичи",
+   "type": "ролик",
+   "summary": "Автор видео разбирает все нововведения патча 2.2 в Butcher Hero: Hook'n'Chew. В ролике показаны ивент-турниры, лиги Мастера и Грандмастера, ивент-перки, древо душ и слоты способностей. Также рассматриваются награды на почте, ежедневный кэшбэк, VIP-привилегии и бесплатный сундук из Game Hub.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В обновлении 2.2 добавлены ивент-турниры, лиги Мастера и Грандмастера, ивент-перки, новое древо душ и слоты способностей.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В патч вошли награды из почты, ежедневный кэшбэк, VIP-привилегии, новые аватары и бесплатный сундук в Game Hub.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": "Видеообзор со структурой по таймкодам, демонстрирующий новые функции патча 2.2 и способы получения бонусов.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=ZrzEb2WNRHM",
+     "title": "Butcher Hero Update 2.2: Everything New + FREE Game Hub Chest 🎁 | Butcher Hero: Hook'n'Chew",
+     "excerpt": "Everything in Butcher Hero: Hook'n'Chew Update 2.2: Event Tournaments, Master & Grandmaster Leagues, Event Perks, the new Event Soul Tree and Ability Slots. Plus the update mail rewards, Daily Cashback, VIP perks, and how to claim the FREE chest in the official Game Hub.\n\n0:00…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "886e23e1f452",
+   "headline": "Сравнение этапов игры в Butcher Hero",
+   "type": "ролик",
+   "summary": "В коротком ролике автор сравнивает разные этапы прохождения в Butcher Hero. Показан контраст между началом игры на первой травяной локации с низким запасом здоровья и поздним этапом в снежном регионе с высоким запасом HP на том же героче.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре есть первая травяная локация, где герой может иметь 100 HP.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "В игре есть снежная локация, где герой может иметь более 7000 HP.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "The Comeback Play",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=86n-dfDuTCM",
+     "title": "Fresh Start vs Stacked Butcher #Shorts",
+     "excerpt": "Left behind at 100 HP on the first grassy island, or tanking it out with 7K+ HP in the snow. Same hero, totally different run in Butcher Hero. Which stage are you at?",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "6309c9dbfa81",
+   "headline": "Новое видео от JD Gamer: как поимка Призрачной добычи меняет геймплей",
+   "type": "ролик",
+   "summary": "Автор рассказывает о поимке Призрачной добычи в Butcher Hero. По его словам, это сильно сокращает время прохождения островов и помогает подниматься в Лиге и башнях боссов.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Поимка Призрачной добычи кардинально меняет время закрытия островов и помогает подниматься в Лиге и Башнях шефов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "JD Gamer",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=s2fs-J2GZiY",
+     "title": "Pegando Presa Fantasma no Butcher Hero - ISSO MUDA TUDO!",
+     "excerpt": "Se você acompanha a nossa evolução vai perceber o quanto isso muda em tempo para fechar ilhas e ajuda a subir Liga e Torres dos Chefes",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "5100471d9eb5",
+   "headline": "Прохождение боссов в сольном режиме Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступны только заголовки роликов автора Bellser. В них затрагивается тема самостоятельного победа над боссом в игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-04",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Bellser",
+     "date": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=ydVikC2Cjyw",
+     "title": "When You Think You Can Solo the Boss #butcherhero",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Bellser",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=ycvtLBnJuUg",
+     "title": "I did it. Solo boss !🤭 #butcherhero #beginner #gaming",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 1.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "5b82f284f676",
+   "headline": "Прохождение уровня 40 с королем вампиров в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала, в котором демонстрируется сражение с королем вампиров на 40 уровне.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "LuckyGames",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=UGTCY8sgpJQ",
+     "title": "40 ЛВЛ король вампиров Butcher hero: hook'n'chew RPG #butcherhero #games",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "3b36033c5991",
+   "headline": "Прохождение Butcher Hero: бой с королем слизней на 40 уровне",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика от автора LuckyGames, посвященного прохождению Butcher Hero (Hook'n'Chew RPG) на 40 уровне против короля слизней.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-flash-lite-latest",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-22",
+   "last_date": "2026-12-22",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "LuckyGames",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=38AneBA7DH0",
+     "title": "40ЛВЛ король слизней Butcher hero: hook'n'chew RPG #butcherhero #games",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  }
+ ],
+ "more": [
+  {
+   "card_id": "adc53b998526",
+   "headline": "40 ЛВЛ демонический берсерк Butcher hero: hook'n'chew RPG #butcherhero #games",
+   "url": "https://www.youtube.com/watch?v=Mu0FIi-h8PI",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-22",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "8fa4b28fd995",
+   "headline": "UPGRADING THE 2 BEST CAP - Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=HuG1sewIXrs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "469ba74920e6",
+   "headline": "FIRST DAILY EVENT IN VER. 2.2 - Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=UuyPpZgUlPs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "adff1d2bdfac",
+   "headline": "\"ELUSIVE PREY\" Perk - Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=7T3YrVm-lLA",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "715fcc5632e5",
+   "headline": "\"RISKY CRITS\" Perk & Event Rewards - Butcher Hero: Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=0EKKh9HwVBs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "53989393c6be",
+   "headline": "\"CRYSTAL AMULET\" Geodes From Enemies - Butcher Hero:Hook'n'Chew",
+   "url": "https://www.youtube.com/watch?v=F9LSjEPAybs",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  },
+  {
+   "card_id": "5e9f60785b40",
+   "headline": "Candyland Island Boss Defeating with 1 Weapon - Butcher Hero #gaming #butcherhero #games #shorts",
+   "url": "https://www.youtube.com/watch?v=CNBpHlGirOo",
+   "platforms": [
+    "YouTube"
+   ],
+   "date": "2026-12-23",
+   "count": 1,
+   "type": "ролик"
+  }
+ ],
+ "no_news": false,
+ "excluded": {
+  "duplicate": 5,
+  "homonym": 6,
+  "official": 6,
+  "stale": 1
+ }
+}
