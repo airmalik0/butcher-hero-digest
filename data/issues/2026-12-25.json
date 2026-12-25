@@ -1,0 +1,1887 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T11:56:47+00:00",
+ "runs": 1,
+ "mode": "live",
+ "sources": {
+  "reddit": {
+   "ok": true,
+   "error": "",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
+   "backend": "pullpush",
+   "found": 425,
+   "fresh_until": "2026-10-13T14:18:15+00:00",
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  },
+  "youtube": {
+   "ok": true,
+   "error": "",
+   "note": "найдено 174, новых с датой 32",
+   "backend": "youtube data api",
+   "found": 33,
+   "fresh_until": null,
+   "title": "YouTube",
+   "checked_ok_earlier": false
+  },
+  "news": {
+   "ok": true,
+   "error": "",
+   "note": "",
+   "backend": "google+bing rss",
+   "found": 17,
+   "fresh_until": null,
+   "title": "Игровые сайты и блоги",
+   "checked_ok_earlier": false
+  },
+  "steam": {
+   "ok": true,
+   "error": "",
+   "note": "обзоров нет: игра в Steam ещё не вышла",
+   "backend": "steamcommunity",
+   "found": 14,
+   "fresh_until": null,
+   "title": "Steam",
+   "checked_ok_earlier": false
+  },
+  "x": {
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ },
+ "unverified": [
+  {
+   "name": "x",
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ ],
+ "delayed": [
+  {
+   "name": "reddit",
+   "ok": true,
+   "error": "",
+   "note": "reddit.com без ключа: HTTP 404; без ответа запросов: 2 (HTTP 400)",
+   "backend": "pullpush",
+   "found": 425,
+   "fresh_until": "2026-10-13T14:18:15+00:00",
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  }
+ ],
+ "all_checked": false,
+ "first_issue": false,
+ "accumulated_since": null,
+ "ai": {
+  "provider": "generativelanguage.googleapis.com",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "live",
+  "ok": true,
+  "error": "",
+  "done": 20,
+  "by_model": {
+   "gemini-3.5-flash-lite": 20
+  },
+  "failed": 0,
+  "pending": 0
+ },
+ "cards": [
+  {
+   "card_id": "a6389bdd2db0",
+   "headline": "Ролики о взломе Butcher Hero и получении бесплатных гемов",
+   "type": "ролик",
+   "summary": "Авторы YouTube-роликов публикуют инструкции и обзоры якобы существующих хаков, мод-APK и промокодов на бесконечные гемы и монеты для iOS и Android. Часть блогеров заявляет, что бесплатную валюту можно получить через специальные промокоды от спонсоров, в то время как другие обещают быстрые методы взлома без рут-прав и джейлбрейка.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В материалах упоминается официальное название игры как Butcher Hero: Hook'n'Chew RPG",
+     "refs": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "text": "В описании геймплея одного из роликов упоминается цикл экшен-RPG с механиками hook-and-devour (зацепляй и пожирай), где улучшения вплетены в гринд охоты на монстров",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Авторы видео утверждают, что их методы получения бесплатных гемов легальны, гарантируют буст заработка и позволяют разблокировать апгрейды, оружие и героев без траты денег",
+     "refs": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Один из авторов отмечает, что используемый метод не является реальным хаком, но дает ощущение читерства, так как спонсоры канала закупили пакеты гемов для раздачи через коды",
+     "refs": [
+      1,
+      3
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-10-12",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "gdoulou60",
+     "date": "2026-10-12",
+     "url": "https://www.youtube.com/watch?v=JzFrwLelq8Y",
+     "title": "Butcher Hero Hack 2026 ✅ How to Get Unlimited Free Gems 🎁 Butcher Hero Promo Codes (iOS & Android)",
+     "excerpt": "Butcher Hero hack to get promo codes. Butcher Hero codes for free gems 2026. iOS & Android.\n\nYo guys, time to talk about how to get 900k free gems in butcher hero. I know i called it hack but i have to mention this is NOT a real hack. It just feels like cheating and that's why…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "BN Technique",
+     "date": "2026-11-04",
+     "url": "https://www.youtube.com/watch?v=QVjUJHToQns",
+     "title": "Butcher Hero Hack - Get Unlimited Gems In Butcher Hero . Butcher Hero Hack Ios & Android",
+     "excerpt": "Hi! Warm welcome to our channel. Are you finding the tricks to get Butcher Hero unlimited gems? How do you get them without paying anything. Today In my video tutorial, we will guide you on how to quickly and effortlessly how to get unlimited gems in Top Butcher Hero hack mod…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "kalabola1",
+     "date": "2026-12-06",
+     "url": "https://www.youtube.com/watch?v=7rhDobWngD8",
+     "title": "Butcher Hero Hack 2026 ✅ How to Get Unlimited Free Gems 🎁 Butcher Hero Promo Codes (iOS & Android)",
+     "excerpt": "Butcher Hero Hack 2026 ✅ How to Get Unlimited Free Gems 🎁 Butcher Hero Promo Codes (iOS & Android)\n\nYo guys, time to talk about how to get 900k free gems in butcher hero. I know i called it hack but i have to mention this is NOT a real hack. It just feels like cheating and…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "pandappletime26",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=eaaL20J_c58",
+     "title": "Butcher Hero: Hook’n’Chew Hack — Unlimited Gems?",
+     "excerpt": "Butcher Hero: Hook’n’Chew Hack — can the Unlimited Gems claim hold up? 💎 I tested the Gems method in gameplay and show what happened in my setup. Butcher Hero’s hook-and-devour action RPG loop makes upgrades part of the monster-hunting grind, so this test checks the Gems claim…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Go with Minc",
+     "date": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=Vp47On9LRv8",
+     "title": "Butcher Hero Hack - Mod ✅🔥 How I Got Unlimited FREE GEMS 💎 in Butcher Hero iOS - Android",
+     "excerpt": "Looking for the working Butcher Hero hack and mod? In this quick guide, I’ll show you how I got unlimited free gems and coins in Butcher Hero on both iOS and Android! 💎⚔️\n\nStop grinding for hours and unlock every upgrade, weapon, and hero today. This Butcher Hero mod works…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "MintMermaid",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=EeAS9-xQZVw",
+     "title": "Butcher Hero Hack 2026 💎 How to Get FREE Gems – Unlimited Gems? (iOS & Android)",
+     "excerpt": "Butcher Hero Hack 2026 💎 How to Get FREE Gems – Unlimited Gems? (iOS & Android)\n\nLooking for a Butcher Hero Hack 2026 and wondering how to get FREE Gems in Butcher Hero: Hook'n'Chew RPG on iOS and Android? In this video, we explore the latest gems methods, promo codes, rewards…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "REBELIN2DEEP",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=WV5ff6v4j3I",
+     "title": "Butcher Hero Hack | 🔥 How to Get Free Gems in 2026 !",
+     "excerpt": "Butcher Hero Hack | 🔥 How to Get Free Gems in 2026 !\n\nLooking for a Butcher Hero Hack to get free gems and rewards? In this video, I'll show you a step-by-step tutorial and explain how the process works.\n\nIf you're searching for Butcher Hero free gems, Butcher Hero unlimited…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maul Tv",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=B-2_R6HpXDI",
+     "title": "Butcher Hero Hack 2026 💎 How to Get Unlimited FREE Gems? (NEW UPDATE iOS & Android)",
+     "excerpt": "Butcher Hero Hack 2026 💎 How to Get Unlimited FREE Gems? (NEW UPDATE iOS & Android) Looking for the latest Butcher Hero Hack 2026? Today, we're exploring how to get FREE Gems in Butcher Hero: Hook'n'Chew RPG on iOS and Android!\n\nDiscover the latest Butcher Hero update, promo…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "MuziekRowwenHeze",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=6KuPd6ZPxnw",
+     "title": "Butcher Hero Hack / Mod for UNLIMITED FREE GEMS 🎁 Butcher Hero Promo Codes iOS & Android Glitch",
+     "excerpt": "Butcher Hero hack to get free gems. Butcher Hero codes for free gems 2026. iOS & Android.\n\nYo guys, time to talk about how to get 50k free gems in butcher hero. I know i called it hack but these are actually butcher hero codes that you can redeem for gems. It just feels like…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 10,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "luluberlu64",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=yMOXgwnCghA",
+     "title": "Butcher Hero Hack 2027 ✅ How to Get 900K Free Gems 🎁 NEW Butcher Hero Promo Codes (iOS & Android)",
+     "excerpt": "Butcher Hero hack for free promo codes. Butcher Hero codes for unlimited free gems iOS & Android.\n\nYo yo guys, 900k free gems in butcher hero sounds awesome, right? Well today is possible thanks to our great sponsors who bought HUGE amounts of gems for this game. And if you're…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 11,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "MintMermaid",
+     "date": "2026-12-19",
+     "url": "https://www.youtube.com/watch?v=lOle8r3BHtI",
+     "title": "Butcher Hero Hack 2026 ✅ How to Get Unlimited FREE Gems in Butcher Hero Hook N Chew (iOS & Android)",
+     "excerpt": "Butcher Hero Hack 2026 ✅ How to Get Unlimited FREE Gems in Butcher Hero Hook N Chew (iOS & Android) Looking for a Butcher Hero Hack 2026 and wondering how to get FREE Gems in Butcher Hero: Hook N Chew RPG? In today's video, we're exploring the 900K gems method and unlimited…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 12,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Gaw Jas",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=2Hi6uihDWpA",
+     "title": "Butcher Hero: Hook’n’Chew Hack — Unlimited Gems?",
+     "excerpt": "#ButcherHeroHack #ButcherHero #UnlimitedGems\nButcher Hero: Hook’n’Chew Hack — can the Unlimited Gems claim hold up? 💎 I tested the Gems method in gameplay and show what happened in my setup. Butcher Hero’s hook-and-devour action RPG loop makes upgrades part of the…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 13,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Knowlearn",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=rboejYGrPmE",
+     "title": "Butcher Hero Hook’n’Chew RPG Hack - Unlimited Free Gems (iPhone & Android)",
+     "excerpt": "#butcherherohooknchewrpg\nReady to dominate every boss and evolve into the ultimate titan in Butcher Hero Hook’n’Chew RPG? Learn how to unlock unlimited Gems instantly using this powerful Butcher Hero Hook’n’Chew RPG Hack!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 14,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Davis Remix",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=VW5GOBNMd7w",
+     "title": "Butcher Hero Hack - Butcher Hero Free Gems Unlimited MOD 💎 (iOS/Android) NEW HACK!",
+     "excerpt": "Butcher Hero Hack - Butcher Hero Free Gems Unlimited MOD 💎 (iOS/Android) NEW HACK!\n\nHi! Warm welcome to our channel. Are you finding the tricks to get Butcher Hero unlimited gems? How do you get them without paying anything. Today In my video tutorial, we will guide you on how…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 30.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "4e96bebfa6b5",
+   "headline": "Ролики о сторонних модификациях и взломе Butcher Hero",
+   "type": "ролик",
+   "summary": "На YouTube появилась серия роликов, авторы которых демонстрируют сторонние модификации, включая взлом игры для получения бесконечных кристаллов, режима бессмертия и VIP-статуса на iOS и Android. В видео показывают процесс установки модов и прохождение с их помощью.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Авторы роликов заявляют, что игроки часто устают от нехватки кристаллов и хотят быстрее продвигаться по сюжету без ожидания",
+     "refs": [
+      1,
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "text": "В видео утверждается, что модификации позволяют мгновенно получать бесконечные кристаллы, режим бессмертия и VIP-покупки",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-07",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YourSweetPrince",
+     "date": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=jjQJBJdwDUk",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Patrulla81commx",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=F7BnidLLK44",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "RETROMIND1",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=WZZtz1HAt54",
+     "title": "Butcher Hero Hack/MOD Menu Apk ✅ How to Get Unlimited Gems & VIP in Butcher Hero! (iOS/Android)",
+     "excerpt": "Butcher Hero Hack/MOD Menu APK ✅ How to Get Unlimited Gems, VIP Purchase in Butcher Hero (iOS/Android) 2026!\n\nAre you looking for a Butcher Hero Hack, MOD Menu APK or a way to get free gems in Butcher Hero? In this video, we take a look at Butcher Hero MOD Menu features,…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "papidobleu",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=WLv5-njnLkQ",
+     "title": "Butcher Hero Hack/Mod APK - How to Get Unlimited Gems & God Mode iOS & Android 2026",
+     "excerpt": "Explore the Butcher Hero Hack/Mod APK featured in this 2026 iOS and Android tutorial! 💎 This video walks through the setup shown, explores the mod menu, and demonstrates the featured gems and God Mode options.\n\nFollow along for a look at the installation process, available…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "internewsjp2",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=SLpv98ogyPg",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Explore Butcher Hero Hack/Mod APK for iOS and Android in 2026, with a walkthrough focused on unlimited gems and God Mode features. 💎 See the setup shown in the video, explore the mod menu, and follow the gameplay demonstration.\n\nWatch each step to understand the settings and…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YourSweetPrince",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=LMAWyZzvggI",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Desde5toPiso",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=_KeO386WNCU",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "okyanusyascan",
+     "date": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=hLFg6o6A548",
+     "title": "Butcher Hero Mod APK iOS & Android 2026 - Unlimited Gems & God Mode Walkthrough",
+     "excerpt": "In this walkthrough, I cover the Butcher Hero Mod APK setup for iOS and Android in 2026, focusing on unlimited gems, God Mode, and how the mod menu options look in gameplay.\n\nWhat's covered:\n- iOS and Android compatibility overview for Butcher Hero\n- Unlimited gems and God Mode…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "triviakl",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=jpOj4MA-7Ls",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2027",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2027\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2027 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 10,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YourSweetPrince",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=Ws6HOFCzDu0",
+     "title": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026",
+     "excerpt": "Butcher Hero Hack/Mod APK iOS & Android - How to Get Unlimited Gems & God Mode 2026\n\nHi guys, here is butcher hero hack ios android and butcher hero mod apk 2026 review. Many of you asked me how to get butcher hero unlimited gems and god mode free so I made this review.\n\nTired…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 22.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b530af6deb63",
+   "headline": "Серия обучающих видеороликов по прохождению Butcher Hero от автора G GBA",
+   "type": "ролик",
+   "summary": "Блогер G GBA выпустил серию видеоуроков и обзоров игрового прогресса по Butcher Hero. В роликах разбираются способы получения атрибутов, душ и предметов, тактики прохождения сложных островов и победы над боссами. Также автор демонстрирует свой прогресс с достижением 10 миллионов здоровья и делится эффективной игровой рутиной.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Автор показывает способы получения атрибутов, душ и предметов, а также прохождения сильных островов",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Блогер демонстрирует достижение 10 миллионов здоровья и текущую игровую илhy",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "В роликах показан результат умножения опыта аксессуаров в 2 раза и советы по победе над событием с боссом",
+     "refs": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Автор делится собственной повседневной рутиной для прокачки силы в игре",
+     "refs": [
+      6
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор записал подробные руководства и демонстрации игрового процесса с советами по прокачке и прохождению.",
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-11-29",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-11-29",
+     "url": "https://www.youtube.com/watch?v=9TMf-ZZFD5A",
+     "title": "TUTORIAL! Como ganhar mais ATRIBUTOS, ALMAS e ITENS no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo eu vou te ensinar a melhor forma de ganhar atributos, almas e itens, esse é um tutorial bem completo de butcher hero.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-03",
+     "url": "https://www.youtube.com/watch?v=kY55yDlH1Dk",
+     "title": "TUTORIAL! - Como enfrentar ILHAS mais fortes que você no BUTCHER HERO 2026?",
+     "excerpt": "Nesse vídeo vou te ensinar a enfrentar ilhas mais fortes que você no butcher hero, esse é um tutorial bem completo que te ensina passo a passo.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=gmKgzuy7_kA",
+     "title": "10 milhões de Vida! Meu progresso no BUTCHER HERO nos últimos dias",
+     "excerpt": "Nesse vídeo eu mostro o progresso que venho tendo no butcher hero, vou explicar como cheguei nos 10 milhões de vida e vou mostrar a ilha atual que estou.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=vkPEtxkjGQE",
+     "title": "Meus ACESSÓRIOS ganham 2X mais experiência! BUTCHER HERO RPG",
+     "excerpt": "Consegui multiplicar em 2x os meus acessórios, vou mostrar nesse vídeo o resultado dessa opção.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é importante aqui.\n\n\n\n#butcherhero #gameplay…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=q6Nw7S9wBLU",
+     "title": "COMO DERROTAR O EVENTO DO CHEFE NO BUTCHER HERO? TUTORIAL",
+     "excerpt": "Nesse vídeo vou mostrar como derrotar o evento do chefe, fique até o final para receber dicas legais.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é importante aqui.\n\n\n\n#butcherhero…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=6mKTZyZC07o",
+     "title": "TUDO QUE VOCÊ PRECISA SABER! - MINHA ROTINA PARA FICAR FORTE NO BUTCHER HERO",
+     "excerpt": "nesse vídeo vou mostrar a minha rotina no butcher hero.\n\n\n\nGostou do vídeo? Apoie o canal com qualquer quantia: https://livepix.gg/ggba\n\n\n\nDeixa o seu like para ajudar o canal, a sua interação é importante aqui.\n\n\n\n#butcherhero #gameplay #jogos",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 13.0
+  },
+  {
+   "card_id": "00d51e9a4f44",
+   "headline": "Новые промокоды для Butcher Hero: Hook'n'Chew",
+   "type": "ролик",
+   "summary": "Автор канала Cruz Control публикует видео с проверкой новых промокодов для игры. Он тестирует коды W4SF, WY76, VBKZ, ZKYU, ZECP и ZSQE. Сами коды у автора не активировались, так как на его аккаунте уже использован лимит промокодов, но они могут работать у других игроков.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре действует ограничение на использование промокодов: один код на аккаунт.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор предлагает зрителям проверить коды и отписаться в комментариях, сработали ли они.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-17",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=GqwjkpwtLRo",
+     "title": "Butcher Hero Codes Part 19 - W4SF, WY76, VBKZ December Codes 🎁 Hook'n'Chew #shorts",
+     "excerpt": "Testing W4SF, WY76 and VBKZ in Butcher Hero: Hook'n'Chew. Invalid for me because my account already used its 1 code (one code per account), so they may work for you! Comment if any worked 👇\n\n#butcherhero #hooknchew #butcherherocodes #promocode #mobilegames\nbutcher hero promo…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=mVMA_A7plIE",
+     "title": "Butcher Hero Codes Part 23 - ZKYU, ZECP, ZSQE Tested 🎄 Hook'n'Chew #shorts",
+     "excerpt": "Testing ZKYU, ZECP and ZSQE in Butcher Hero: Hook'n'Chew. Invalid for me because my account already used its 1 code (one code per account), so they may work for you! Comment if any worked 👇\n\n#butcherhero #hooknchew #butcherherocodes #promocode #mobilegames\nbutcher hero promo…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "f5d0371b5ef5",
+   "headline": "Геймплейные ролики с боссами Butcher Hero",
+   "type": "ролик",
+   "summary": "На YouTube опубликованы два коротких видеоролика с демонстрацией сражений против боссов: босса мертвецов и босса вампиров. Другие подробности в материалах отсутствуют.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре присутствуют боссы «dos mortos» и «dos vampiros».",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=tXnM4EZ7TiA",
+     "title": "butcher hero - boss dos mortos",
+     "excerpt": "#butcherhero #gameplay #shorts #shortvideo #short #butcherheroboss",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "G GBA",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=5AcTjWRhwvo",
+     "title": "butcher hero - boss dos vampiros",
+     "excerpt": "#butcherhero #gameplay #shorts #shortvideo #short #butcherheroboss",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "1526981e8243",
+   "headline": "Итоги события Boss Chest: сундуки с боссов и 10 копий оружия",
+   "type": "ролик",
+   "summary": "Автор демонстрирует новое внутриигровое событие Boss Chest в Butcher Hero: Hook'n'Chew. Убийство боссов на снежном острове приносит сундуки с крупными наградами, включая единовременное получение сразу 7 сундуков и рекордный дроп из 10 копий оружия.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В Butcher Hero: Hook'n'Chew проходит событие Boss Chest, в рамках которого за убийство боссов дают сундуки",
+     "refs": []
+    },
+    {
+     "text": "Боссы на снежном острове приносят игроку сундуки с наградами",
+     "refs": []
+    },
+    {
+     "text": "В ходе события зафиксированы серии наград: x4 сундука, 7 сундуков одновременно и дроп из 10 копий оружия",
+     "refs": []
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор считает выпадение 10 копий оружия в одном сундуке крупнейшим дропом, который у него был",
+     "refs": []
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор показал игровой процесс прохождения события на снежном острове и конкретные примеры получения крупных наград и сундуков.",
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=5rR5EPV1aQU",
+     "title": "+10 COPIES From One Chest?! Boss Chest Event 🔥 Butcher Hero: Hook'n'Chew #shorts",
+     "excerpt": "New boss chest event in Butcher Hero: Hook'n'Chew: every boss you kill gives you a chest! I got x4 chests, then 7 chests at once with huge rewards, then +6 copies… and finally +10 COPIES in one drop 🔥\n\n#butcherhero #hooknchew #butcherherohooknchew #weaponcopies #bosschest…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=JL2QmSEBqps",
+     "title": "Boss Chest Event: 7 Chests at Once + 10 COPIES! 🎁 | Butcher Hero: Hook'n'Chew",
+     "excerpt": "The boss chest event in Butcher Hero: Hook'n'Chew: kill bosses on the snow island to earn chests. x4 chests, 7 chests at once, and the biggest drop I've ever had: +10 weapon copies!\n\n0:00 Coming up\n0:08 Boss chest event\n1:06 Big bosses (x4 chests)\n1:52 7 chests at once\n2:08…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0
+  },
+  {
+   "card_id": "fa72e733c25a",
+   "headline": "Прохождение 74 этажа Вежі Босів в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор канала DarkGamePlay показал победу над Личем на 74 этаже Вежі Босів за 60 секунд с праздничными наградами под новогоднюю музыку.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Бой с Личом на 74 этаже Вежі Босів длился 60 секунд",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Игрок охарактеризовал победу как рождественский кошмар для босса",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор показал прохождение конкретного элитного этажа с новогодней тематикой и предложил посмотреть связанное видео по обновлению 2.2.1.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "DarkGamePlay",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=zbsNaoSQ4bg",
+     "title": "РІЗДВЯНИЙ РОЗНОС ЛІЧА НА 74 ПОВЕРСІ! 🎄💀 Вежа Босів | Butcher Hero #shorts",
+     "excerpt": "Влаштували Лічу на 74-му поверсі Вежі Босів справжній різдвяний кошмар під Jingle Bells у Butcher Hero! 🎄💀🔥\n\nЗалетіли на поверх без розкачки, рознесли боса рівно за 60 секунд і забрали святкові нагороди — навіть натовп скелетів не врятував старого некроманта! 🎅🪓\n\n👇 Хочеш знати…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0
+  },
+  {
+   "card_id": "3b6d6c719759",
+   "headline": "Разбор перка Golem Nest в Butcher Hero: Hook'n'Chew",
+   "type": "ролик",
+   "summary": "Автор видео рассматривает перк Golem Nest для Daily Events в игре Butcher Hero: Hook'n'Chew. По мнению создателя контента, это один из лучших или даже лучший перк в ежедневных событиях.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Перк Golem Nest является одним из лучших, если не лучшим перком в Daily Events.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-16",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=46rCuCmRiU0",
+     "title": "Butcher Hero: Hook'n'Chew - GOLEM NEST PERK",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=leEpIZZn6zk",
+     "title": "\"GOLEM NEST\" Perk - Butcher Hero: Hook'n'Chew",
+     "excerpt": "One of the best if not the best perk in Daily Events.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "24f83774ef00",
+   "headline": "Прохождение Butcher Hero: осталось победить нескольких боссов",
+   "type": "ролик",
+   "summary": "В десятом эпизоде прохождения герой значительно усилился и почти полностью зачистил текущую локацию. Автору видео осталось победить последних сильных боссов, чтобы открыть доступ к новой зоне.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero можно улучшать урон, здоровье, броню и способности",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Для разблокировки новой локации в текущей зоне осталось победить нескольких последних боссов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-23",
+   "last_date": "2026-12-23",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Maik Maiks",
+     "date": "2026-12-23",
+     "url": "https://www.youtube.com/watch?v=Ao_coaBSw-A",
+     "title": "🔥 Butcher Hero – ALMOST CONQUERED! 👹 Only a Few Bosses Left! | No Commentary Gameplay #10",
+     "excerpt": "🔥👹 **BUTCHER HERO – ALMOST CONQUERED! ONLY A FEW BOSSES LEFT!**\n\nWe're getting closer to total domination in Butcher Hero! ⚔️\n\nIn Episode 10, our hero has become much stronger, and most enemies can no longer stand in our way. But there's still one final challenge — **a few…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "50f10ac55061",
+   "headline": "Какое оружие прокачивается первым в пустыне в Butcher Hero?",
+   "type": "ролик",
+   "summary": "Короткий ролик демонстрирует прохождение пустыни в Butcher Hero с новым клинком и предлагает угадать, какое оружие получит уровень первым, перед тем как показать результат.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero есть локация пустыня, где игрок сражается с новым клинком",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Pocket Factory Floor",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=OEDR1xAMxBQ",
+     "title": "Which weapon levels up first? #Shorts",
+     "excerpt": "Fighting through the desert with a fresh blade, and then a level-up pops. Guess which weapon it is before the reveal in Butcher Hero!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b3ee128b7b73",
+   "headline": "Оптимизация экипировки и прохождение сложнейших боссов",
+   "type": "ролик",
+   "summary": "Автор видео анализирует механику боя и влияние выбора предметов на сражения с монстрами. В материале показан прогресс в的金ре и стратегии эффективного подъема на Башню Боссов.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео разбирается прогрессия предметов и выбор экипировки для борьбы с монстрами и боссами",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Демонстрируется прогресс в Золотой Лиге и прохождение Башни Боссов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Понимание комбинации атрибутов предметов критически важно для эволюции в игре и победы над сильными врагами",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор поделился стратегиями экипировки для сложных боссов, прохождением Золотой Лиги и Башни Боссов",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "JD Gamer",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=Tm_FxjecU6A",
+     "title": "Desisti do Pingente do Ferreiro! Mas por quê? | Butcher Hero",
+     "excerpt": "Dominando o Butcher Hero com as melhores estratégias de combate. Veja como otimizar seu equipamento para vencer chefes difíceis.\n\nNeste vídeo, exploramos a mecânica de combate de Butcher Hero, focando em como equipar seu personagem para enfrentar desafios maiores. Analisamos a…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "664cf8a52d24",
+   "headline": "Сравнение ORC Evolution и Butcher Hero",
+   "type": "ролик",
+   "summary": "В видеоролике автор рассматривает игру ORC Evolution и отмечает её сходство с Butcher Hero. Доступен только заголовок и краткое описание ролика.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "ORC Evolution похожа на Butcher Hero",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": "Автор указал на сходство ORC Evolution с Butcher Hero.",
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Arrauski  Jogos e sons ",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=UA_w3xNS3Ms",
+     "title": "ORC Evolution e parecido com butcher Hero ",
+     "excerpt": "ORC Evolution.\ne parcelado com o jogo butcher Hero.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0
+  },
+  {
+   "card_id": "6cc5d14c2115",
+   "headline": "Трансляция Butcher Hero от стримера Zayn Ch",
+   "type": "ролик",
+   "summary": "Доступна запись прямой трансляции по игре Butcher Hero. В описании к ролику автор прикрепил ссылку для скачивания игры через AppGallery.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Доступна ссылка на скачивание Butcher Hero через AppGallery для пользователей Android",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Zayn Ch【 HZ 】",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=XdO0-Vwcd84",
+     "title": "【🔴LIVE 】Butcher Hero #ECR #Echoria",
+     "excerpt": "ดาวน์โหลด Butcher Hero ผ่าน AppGallery สำหรับผู้ใช้ Android\nhttps://shorturl.asia/hkz24c\n\nสนับสนุนค่าบำรุงกองอัศวินได้ที่\nezdn.app/zayngloucester\n\nGeneral: #ZaynGloucester\nLive Tag: #ZaynGlouLive\nFanart Tag: #ZaynGlouArt\nSong Tag: #ZaynGlouSong\nMeme Tag:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "d564dacbe390",
+   "headline": "Новый видеоролик об игре Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала на YouTube, посвященного игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "new games",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=ORf-uctRJuI",
+     "title": "Butcher hero game",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "b73d3f929cff",
+   "headline": "Секретные пути на седьмом острове в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, в котором автор упоминает множество скрытых путей на седьмом острове.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Erdoel ",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=cQMJfFIi9ME",
+     "title": "I can’t believe how many secret ⁠⁠⁠paths are hidden on the seventh ⁠island! 🏝️🗺️✨ #butcherhero",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "f957670f1421",
+   "headline": "Секретный сусундук на седьмом острове в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала о поиске секретного сундука на седьмом острове.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Erdoel ",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=ajwi96Xlj3U",
+     "title": "Secret Chest on the 7th Island in Butcher Hero! 📦🔥 Did you miss this?!#ButcherHero #ButcherHeroRPG",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "6fa0dfc82373",
+   "headline": "Геймплей Butcher Hero в ролике",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала без детального описания содержания.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-24",
+   "last_date": "2026-12-24",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ULTRA<[]>GAMING",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=3g77VPv5wps",
+     "title": "BUTCHER HERO#gameplay#shortvideo#@ultra_gaming2-z8u",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "ed1804f14e7f",
+   "headline": "Видеообзор апгрейда Oak Round в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала от автора infini7y Gaming, посвященного улучшению предмета Oak Round в игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "infini7y Gaming",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=MSODj7ikNuM",
+     "title": "Butcher hero - Upgrading Oak Round",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "bc3b9691abd7",
+   "headline": "Механики наград ивент-босса в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, посвященного обновленным механикам получения наград за победу над боссом события в игре Butcher Hero: Hook'n'Chew.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=1XjEOsPmMyc",
+     "title": "Updated Event Boss Reward Mechanics - Butcher Hero: Hook'n'Chew",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "16b21e46973e",
+   "headline": "Ролик Butcher Hero 2.1.3 BOSS LV.90 log",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, демонстрирующего прохождение босса 90 уровня в версии 2.1.3.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-25",
+   "last_date": "2026-12-25",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Yi",
+     "date": "2026-12-25",
+     "url": "https://www.youtube.com/watch?v=YJNStEqWwO0",
+     "title": "Butcher Hero 2.1.3 BOSS LV.90 log",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  }
+ ],
+ "more": [],
+ "no_news": false,
+ "excluded": {
+  "duplicate": 3,
+  "homonym": 5,
+  "official": 6
+ }
+}
