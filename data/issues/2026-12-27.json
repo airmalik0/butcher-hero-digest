@@ -1,0 +1,2007 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T11:37:10+00:00",
+ "runs": 1,
+ "mode": "live",
+ "sources": {
+  "reddit": {
+   "ok": false,
+   "error": "reddit rss: HTTP 404 from https://www.reddit.com/search.rss?q=%22butcher+hero%22&sort=new&t=year&limit=100; pullpush: search('\"butcher hero\"',): HTTP 403 from https://api.pullpush.io/reddit/search/submission/?q=%22butcher+hero%22&size=100&sort=desc&sort_type=created_utc; search('\"hook n chew\"',): HTTP 403 from https://api.pullpush.io/reddit/search/submission/?q=%22hook+n+chew%22&size=100&sort=desc&sort_type=created_utc",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  },
+  "youtube": {
+   "ok": true,
+   "error": "",
+   "note": "найдено 165, новых с датой 36",
+   "backend": "youtube data api",
+   "found": 37,
+   "fresh_until": null,
+   "title": "YouTube",
+   "checked_ok_earlier": false
+  },
+  "news": {
+   "ok": true,
+   "error": "",
+   "note": "",
+   "backend": "google+bing rss",
+   "found": 16,
+   "fresh_until": null,
+   "title": "Игровые сайты и блоги",
+   "checked_ok_earlier": false
+  },
+  "steam": {
+   "ok": true,
+   "error": "",
+   "note": "обзоров нет: игра в Steam ещё не вышла",
+   "backend": "steamcommunity",
+   "found": 15,
+   "fresh_until": null,
+   "title": "Steam",
+   "checked_ok_earlier": false
+  },
+  "x": {
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ },
+ "unverified": [
+  {
+   "name": "reddit",
+   "ok": false,
+   "error": "reddit rss: HTTP 404 from https://www.reddit.com/search.rss?q=%22butcher+hero%22&sort=new&t=year&limit=100; pullpush: search('\"butcher hero\"',): HTTP 403 from https://api.pullpush.io/reddit/search/submission/?q=%22butcher+hero%22&size=100&sort=desc&sort_type=created_utc; search('\"hook n chew\"',): HTTP 403 from https://api.pullpush.io/reddit/search/submission/?q=%22hook+n+chew%22&size=100&sort=desc&sort_type=created_utc",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "Reddit",
+   "checked_ok_earlier": false
+  },
+  {
+   "name": "x",
+   "ok": false,
+   "error": "поиск X без входа недоступен; нужен X_BEARER_TOKEN (API v2)",
+   "note": "",
+   "backend": "",
+   "found": 0,
+   "fresh_until": null,
+   "title": "X (Twitter)",
+   "checked_ok_earlier": false
+  }
+ ],
+ "delayed": [],
+ "all_checked": false,
+ "first_issue": false,
+ "accumulated_since": null,
+ "ai": {
+  "provider": "generativelanguage.googleapis.com",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "live",
+  "ok": true,
+  "error": "",
+  "done": 24,
+  "by_model": {
+   "gemini-3.5-flash-lite": 24
+  },
+  "failed": 0,
+  "pending": 0
+ },
+ "cards": [
+  {
+   "card_id": "ce7240b6d4d7",
+   "headline": "Прогресс прохождения Butcher Hero в роликах игрока",
+   "type": "ролик",
+   "summary": "Автор на YouTube публикует серию видеороликов о ежедневном и поэтапном прохождении приключенческой idle RPG Butcher Hero. В материалах демонстрируется игровой процесс, описываемый как медленный прогресс.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Доступны видеоматериалы от автора New Gaming Zone R, демонстрирующие прохождение Butcher Hero по дням и этапам",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор характеризует игру как медленную в плане ежедневного прогресса",
+     "refs": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-09",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=PSfbJASgHKk",
+     "title": "Butcher Hero",
+     "excerpt": "Adventure Game _ day wise progress_ slow game_ daily new progress!!!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=S6bfvw6S6dg",
+     "title": "Butcher Hero",
+     "excerpt": "Adventure Game _ day wise progress_ slow game_ daily new progress!!!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=Q53mmNi2w2k",
+     "title": "Butcher Hero",
+     "excerpt": "Adventure Game _ day wise progress_ slow game_ daily new progress!!!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=LhuYBvSurDg",
+     "title": "BUTCHER HERO",
+     "excerpt": "adventure game _ stage wise _ day wise game _ daily updates",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=E7c1uoSJGfQ",
+     "title": "Butcher hero",
+     "excerpt": "kya bolti public garda uda Diya jaye_ checkmate",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=zDlgZWp-ZNw",
+     "title": "BUTCHER HERO",
+     "excerpt": "kya bolti public garda uda Diya jaye_",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=8nwzE4LP48E",
+     "title": "BUTCHER HERO",
+     "excerpt": "kya bolti public garda uda Diya jaye_",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=iv4nc3s2ewU",
+     "title": "BUTCHER HERO",
+     "excerpt": "kya bolti public garda uda Diya jaye_\nonline Game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=Ixu_zpyNIG4",
+     "title": "BUTCHER HERO",
+     "excerpt": "kya bolti public garda uda Diya jaye_\nonline Game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 10,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-19",
+     "url": "https://www.youtube.com/watch?v=_QzzI511HAA",
+     "title": "Butcher Hero",
+     "excerpt": "kya bolti public garda uda Diya jaye_\nonline Game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 11,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=Yl_gLLyDWjg",
+     "title": "Butcher Hero",
+     "excerpt": "kya bolti public garda uda Diya jaye_\nonline Game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 12,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "New Gaming Zone R",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=6CEJ7h30z-U",
+     "title": "Butcher Hero",
+     "excerpt": "kya bolti public garda uda Diya jaye_\nonline Game",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 20.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "56cb0361025a",
+   "headline": "Серия прохождений Butcher Hero от блогера KruMobile",
+   "type": "ролик",
+   "summary": "Блогер KruMobile выпустил серию видеороликов по игре Butcher Hero (Hook'n'Chew RPG). В материалах представлены прохождение локации Twisted Island, открытие сундуков, сражение с боссом Vampire King, общий геймплей, а также прохождение части 81 с новым обновлением.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Блогер KruMobile опубликовал видеоролики по прохождению Butcher Hero: Hook'n'Chew RPG, включая части прохождения Twisted Island с 78 по 82, открытие сундуков, битву с Vampire King и демонстрацию нового обновления.",
+     "refs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=q-c8ChUeMDs",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 78 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 78 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-10",
+     "url": "https://www.youtube.com/watch?v=C271cR8G5DE",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=qxGiXf-V2XA",
+     "title": "Butcher hero: hook'n'chew RPG - Open the chest (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Open the chest (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=gUJxqMm7JFs",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 79 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 79 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=yTgNYpzv5nE",
+     "title": "Butcher hero: hook'n'chew RPG - Vampire King (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Vampire King (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=6K0DIdEvEYQ",
+     "title": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 80 - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Gameplay Walkthrough Part 80 - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 7,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=FYCfk9NREvE",
+     "title": "Butcher hero: hook'n'chew RPG - New Update - Gameplay Walkthrough Part 81 (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - New Update - Gameplay Walkthrough Part 81 (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 8,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=OMYONBAyiEQ",
+     "title": "Butcher hero: hook'n'chew RPG - Twisted Island - Gameplay Walkthrough Part 82 (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Twisted Island - Gameplay Walkthrough Part 82 (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 9,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "KruMobile",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=C2KjdX-oC0s",
+     "title": "Butcher hero: hook'n'chew RPG - Open The Chest - Twisted Island (Android IOS)",
+     "excerpt": "Butcher hero: hook'n'chew RPG - Open The Chest - Twisted Island (Android IOS)\n\nAndroid: https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=en\nIOS: \n\nWalkthrough: https://www.youtube.com/playlist?list=PL5_X6itPA1Qbz35eK7qUECnpdXkbAmVb7\n\nNew Games:…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": true,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 18.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "3a3bdb1e11b5",
+   "headline": "Гайды и прохождение Boss Tower в Butcher Hero",
+   "type": "гайд",
+   "summary": "В видеоматериалах рассматриваются прохождение Boss Tower и способы победы над боссами: Primal Lava Crab, Slime King и Викингами. Автор одного из видео показывает свою попытку продвижения по уровням башни и застревает на шестом уровне.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В Boss Tower присутствуют такие боссы, как Primal Lava Crab, Slime King и Vikings.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Игрок может застрять на 6 уровне Boss Tower при использовании Primal Lava Crab.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор видео отмечает, что играет не очень долго и уже застрял на прохождении.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-15",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Game Hydro",
+     "date": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=1uBYh_0Eo6w",
+     "title": "Boss Tower Guide Part 1: Primal Lava Crab, SlimeKing , and Vikings! - Butcher Hero: Hook ‘n Chew RPG",
+     "excerpt": "We show you the best ways to deal with the Primal Lava Crab, Slime King, and Vikings in the Boss Tower in Butcher Hero!",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "AceVeles",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=MrHIS-ZXRS4",
+     "title": "Butcher Hero - Boss Tower - Primal Lava Crab LVL 7 and LVL 8",
+     "excerpt": "Hey guys! 👋\n\nI haven't been playing this game for very long, and I'm not gonna lie… I'm already stuck here! Haha. 😅\n\nHere's a look at my account and my attempt to push as far as possible in the Boss Tower using Primal Lava Corb.\n\nCurrently stuck on Level 6. Let's see how far we…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 5.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "e9f80c2777b2",
+   "headline": "Прохождение Босс-Тауэра против Лича в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор проходит подряд семь уровней босса Лича в Босс-Тауэре с прокачкой дерева навыков, но сталкивается с восьмым Личем, обладающим 219 миллионами HP.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре Butcher Hero: Hook'n'Chew есть Босс-Тауэр с боссом Личем",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "У Лича на 7-м уровне было 179 млн HP, а на 8-м уровне — 219 млн HP",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=v6Jh90f57Yk",
+     "title": "I Beat 7 Lich Bosses in a ROW… Then #8 Happened 💀 Butcher Hero: Hook'n'Chew #shorts",
+     "excerpt": "New Boss Tower boss in Butcher Hero: Hook'n'Chew: The Lich! I beat The Lich 1, 2, 3, 4, 5, 6 AND 7 back to back… then The Lich 8 (219M HP) said NO 💀\n\n#butcherhero #hooknchew #butcherherohooknchew #thelich #bosstower #mobilegames\n부처히어로 공략 · ブッチャーヒーロー · промокод · códigos",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cruz Control",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=eRTX5noNVJw",
+     "title": "7 Lich Bosses in a Row… Then The Lich 8 💀 | Butcher Hero: Hook'n'Chew",
+     "excerpt": "Full Boss Tower run against The Lich in Butcher Hero: Hook'n'Chew. Skill tree upgrades first, then The Lich 1 to 7 back to back (up to 179M HP)… and The Lich 8 with 219M HP 💀\n\n0:00 Coming up\n0:08 Skill tree upgrades\n0:29 The Lich 1\n0:46 The Lich 2\n1:03 The Lich 3\n1:20 The Lich…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 4.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "bfed17ce30ca",
+   "headline": "Отзывы игроков о монетизации Butcher Hero в Steam",
+   "type": "обсуждение",
+   "summary": "Игроки критикуют проект за агрессивную монетизацию и механику pay-to-win, а также обвиняют разработчиков в поддержке практик из прошлых игр.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Игра завязана на выманивание денег и вызывает ощущение изощрения, если ничего не платить",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Разработчики бросили предыдущую игру и используют дешевые механики для заработка",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Изменения в полной версии по сравнению с демо делают проект чисто pay-to-win",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": false,
+   "platforms": [
+    "Steam Community"
+   ],
+   "first_date": "2026-12-13",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "SG",
+     "date": "2026-12-13",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/580555047785882120/#c563676102144460781",
+     "title": "Same devs that abandoned previous game",
+     "excerpt": "Not to mention all the cheap cashgrab mechanics\nThe way the game scales and thrives on making you feel left out if you dont pay anything... its terrible.\n0/10 would not recommend.\nIts a very boring and flat game anyway.\nThey will just throw it under the bus at any point, copy…",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "comment",
+     "kind_label": "комментарий",
+     "source": "steam",
+     "platform": "Steam Community",
+     "author": "Ichabod",
+     "date": "2026-12-27",
+     "url": "https://steamcommunity.com/app/4744010/discussions/0/580555047785882120/#c415058507737636871",
+     "title": "Same devs that abandoned previous game",
+     "excerpt": "Yeah. I found a demo of this game that ended up being brainless fun (when looking to just kill a few minutes), so I downloaded it. Only took about 20 seconds to realize how scummy the changes to the full game are. Pure P2W.",
+     "only_title": false,
+     "is_thread_update": true,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 1,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a122d145e589",
+   "headline": "Получение 1000 алмазов в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео делится достижением и показывает получение награды в 1000 алмазов. Награда разблокирована за уничтожение 50 голмов в течение 30 дней.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В игре есть награда за убийство 50 голмов в течение 30 дней, равная 1000 алмазов",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=Fxkh6L9_fcQ",
+     "title": "I GOT 1,000 GEMS!!! - Butcher Hero: Hook'n'Chew",
+     "excerpt": "I unlocked the reward for killing 50 Golems for 30 days.",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "02fb9a01e41a",
+   "headline": "Видеообзор новой казуальной игры Butcher Hero от Akarri",
+   "type": "ролик",
+   "summary": "В ролике представлен игровой процесс казуальной RPG Butcher Hero. Автор оставил ссылку на загрузку игры через AppGallery.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Доступна ссылка на загрузку Butcher Hero через AppGallery",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Akarri",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=kpJ04bTQtKk",
+     "title": "[ BUTCHER HERO ] - COBAIN GAME CASUAL BARU LAGI!! #aggc",
+     "excerpt": "╭───────────────╮\n📥 Download Game: 🎮 BUTCHER HERO\nhttps://ug-dra.media.dbankcloud.cn/nsp-campaign-res-dra/campaignpreview/AppGallery-a34f2b7764004a0686e5110d4fb315a4/index.html?campaignId=380310&agChannel=001\n╰───────────────╯\n\nMembership :…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 3.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "d3d507805fac",
+   "headline": "Прохождение Boss Tower: Slime King и Viking в Butcher Hero",
+   "type": "ролик",
+   "summary": "Автор видео показывает состояние своего аккаунта и попытку пройти Boss Tower с использованием персонажей Slime King и Viking. Игрок застрял на 5 уровне башни и просит поделиться советами и стратегиями в комментариях.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "В видео демонстрируются сражения в Boss Tower на 6 и 7 уровнях с участием персонажей Slime King и Viking",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор играет не очень долго и уже застрял на 5 уровне Boss Tower",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "AceVeles",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=mG-LbEg637o",
+     "title": "Butcher Hero - Boss Tower - Slime King and Viking Lvl6 and Lvl7",
+     "excerpt": "Hey guys! 👋\n\nI haven't been playing this game for very long, and I'm not gonna lie… I'm already stuck here! Haha. 😅\n\nHere's a look at my account and my attempt to push as far as possible in the Boss Tower using Slime King and the Viking \n\nCurrently stuck on Level 5. Let's see…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "3be941e0a52e",
+   "headline": "Трансляция с обзором и рекомендацией игры Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок и описание трансляции на YouTube-канале CqueenNani, посвященной рекомендации игры Butcher Hero. В материале приведены правила поведения для зрителей во время стрима и ссылки на социальные сети автора.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "CqueenNani【BGP】",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=rGMDBJFxgSQ",
+     "title": "Live🔴 || แนะนำเกม || Butcher Hero",
+     "excerpt": "⇣⇣⇣สนับสนุนค่าชาไทยได้ที่นี้เลย⇣⇣⇣\n\n・୨・ https://ezdn.app/cqueennani ・୧・\n\n✎ ‧₊ ข้อตกลงในการรับชม\n\n✧┊ ไม่สแปมข้อความหรืออิโมจิต่างๆ\n✧┊ ไม่ใช้คำหยาบหรือเหยียดกันในไลฟ์สตรีม\n✧┊ ให้เกียรติ ไม่พูดถึงข้อมูลส่วนตัวของซี\n✧┊ ไม่สปอยล์เนื้อหา โดยที่ซีไม่ได้ขอความช่วยเหลือ\n✧┊…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "c57de304290b",
+   "headline": "Мировой рекорд: 37 волн в Гроссмейстерской лиге",
+   "type": "ролик",
+   "summary": "Автор видео прошёл 37 волн в Гроссмейстерской лиге и занял первое место среди 30 игроков в турнире. Никто другой не смог достичь более высокой волны.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Игрок завершил 37 волн в Гроссмейстерской лиге",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Игрок занял 1-е место в турнире среди 30 игроков",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [
+    {
+     "text": "Автор вызывает других игроков побить свой рекорд",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Abduvohid Toxirjonov",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=aMmLfO2HT78",
+     "title": "🥇 37 WAVES! WORLD TOP 1 TODAY! 👑 | Butcher Hero: Hook’n’Chew #Shorts",
+     "excerpt": "37 waves completed in Grandmaster League! 🔥\n\n🥇 1st Place — 30 Players\n👑 Nobody reached a higher wave than me in this tournament!\n\nCan anyone beat my record?\n\n#ButcherHero #Grandmaster #Gaming #MobileGaming #Shorts",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "840c1402074d",
+   "headline": "Прохождение Butcher Hero: выпуск 20 — Lamp Of The Depths",
+   "type": "ролик",
+   "summary": "На канале Qiff Gaming опубликована двадцатая часть игрового процесса Butcher Hero (Hook'n'Chew RPG) под названием Lamp Of The Depths для iOS и Android.",
+   "debate": null,
+   "facts": [
+    {
+     "text": "Вышло видео с прохождением Butcher Hero (Hook'n'Chew RPG) под названием Lamp Of The Depths для iOS и Android.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": false,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Qiff Gaming",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=A6YqTZeO5iY",
+     "title": "Butcher hero: hook'n'chew RPG – Gameplay Walkthrough part 20 -  Lamp Of The Depths (iOS, Android)",
+     "excerpt": "Butcher hero: hook'n'chew RPG – Gameplay Walkthrough part 20 -  Lamp Of The Depths (iOS, Android)\n\nQiff Gaming – Mobile Gameplay & Walkthroughs 🎮✨ \n\nWelcome to Qiff Gaming, your ultimate destination for exciting mobile game walkthroughs, tips, and high-quality gameplay…",
+     "only_title": false,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 2.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "c1431ac15124",
+   "headline": "Видеоролики об эволюции оружия в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступны только заголовки видеоматериалов автора ああああ, посвященные эволюции оружия и шлемов в игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-06",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ああああ",
+     "date": "2026-12-06",
+     "url": "https://www.youtube.com/watch?v=J7KeTOeJ2P8",
+     "title": "Butcher hero: An evolved weapon.",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ああああ",
+     "date": "2026-12-20",
+     "url": "https://www.youtube.com/watch?v=yiZVEPPlhMo",
+     "title": "Butcher hero: An evolved weapon.",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "ああああ",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=ZGRo_ZbEThU",
+     "title": "Butcher hero: An evolved weapon. 　ヘルメット",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 1.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "c3d9c0eb216f",
+   "headline": "Ролик по улучшению предметов в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, посвященного улучшению предметов в игре Butcher Hero: Hook'n'Chew.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Shin Igami",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=XTZxar1qZoI",
+     "title": "Upgrading Items - Butcher Hero: Hook'n'Chew",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 1.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "59ebc81e50f2",
+   "headline": "Видеоролики с сундуками регионов с 6 по 10",
+   "type": "ролик",
+   "summary": "Доступны только заголовки видеороликов автора tuna65 на YouTube, в которых демонстрируются сундуки с 6 по 10 регионы в игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": true,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-12",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=Gsf1JbrNuMQ",
+     "title": "Butcher hero 6. bölgenin sandıkları😁😲🤩",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 2,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-13",
+     "url": "https://www.youtube.com/watch?v=2OmOcdFxuH8",
+     "title": "Butcher hero 5. bölgenin sandıkları😃❤️😲",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 3,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-13",
+     "url": "https://www.youtube.com/watch?v=80t8JtGfKNw",
+     "title": "Butcher hero 7. bölgenin sandıkları🤩🙂🧡",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 4,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-16",
+     "url": "https://www.youtube.com/watch?v=Uu5e188sX5k",
+     "title": "Butcher hero 8. bölgenin sandıkları❤️😃🤩🧡",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": false,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 5,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=tg7mGgR8GFY",
+     "title": "butcher hero 9. bölgenin sandıkları",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    },
+    {
+     "n": 6,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "tuna65",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=K5NyM7cPBUU",
+     "title": "butcher hero 10. bölgenin sandıkları",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 2,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "ee72190f5ba0",
+   "headline": "Butcher hero: hook'n'chew RPG live",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика. Какое-либо описание или содержание материала отсутствует.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Manoj Jangir",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=V3am_T4s3Ug",
+     "title": "Butcher hero: hook'n'chew RPG live",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a23735e6c56c",
+   "headline": "Видео о кристальных монстрах в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоматериала от автора 路過的貓, посвященного способам прохождения и фарма кристальных монстров в игре.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "路過的貓",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=diwa15bl0rw",
+     "title": "Butcher Hero :屠夫英雄：水晶怪，一個偷懶摸魚的方式……",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "32480d5c86b0",
+   "headline": "Прохождение Дракона Острова 12 с клоном",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, в котором автор побеждает Дракона Острова 12, используя призрачного клона.",
+   "debate": null,
+   "facts": [],
+   "opinions": [
+    {
+     "text": "Для победы над Драконом Острова 12 можно успешно использовать призрачного клона",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "JD Gamer",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=TzSnJc78Zks",
+     "title": "Matei o Dragão da Ilha 12 usando um CLONE FANTASMA! | Butcher Hero",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "c12d791d7a8c",
+   "headline": "Короткое видео с боссом на 11 волне Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, демонстрирующего прохождение босса на 11 волне.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-26",
+   "last_date": "2026-12-26",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Cooper095kz",
+     "date": "2026-12-26",
+     "url": "https://www.youtube.com/watch?v=UMowwFwzyHA",
+     "title": "Butcher hero 11wawe boss short video((",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "6c61f79177ad",
+   "headline": "Новое видео по Butcher Hero на YouTube",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика по игре Butcher Hero на платформе YouTube.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "daniyaruspeh",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=zRRZVejIr2Y",
+     "title": "Butcher hero #butcherhero #youtubeshorts #youtube #youtuber #niceday #goodmorning",
+     "excerpt": "Butcher hero games....",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "d2ebcf7f2c44",
+   "headline": "Видеоролик по игре Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок ролика без дополнительного описания или содержания.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "VeraDinita",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=nV4WkpXI7KI",
+     "title": "#aggc #butcherhero",
+     "excerpt": "#minecraft #bakwan #vtuber #veradinita",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "a1364794d292",
+   "headline": "Прохождение 40 уровня с熔岩蟹 в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, в котором демонстрируется прохождение 40 уровня против熔岩蟹.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "路過的貓",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=cmjlxvkbK5s",
+     "title": "Butcher hero:屠夫英雄：40關熔岩蟹。",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "e8ba58c5c3db",
+   "headline": "Прохождение 49 уровня с боссом «Мелкая лава»",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, в котором автор проходит сорок девятый уровень игры Butcher Hero против лавового краба.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "路過的貓",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=BERayKe8HsI",
+     "title": "Butcher hero:屠夫英雄：49關，熔岩蟹。",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "7b91a0f3021a",
+   "headline": "Прохождение босса на Twisted Island в Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, демонстрирующего победу над боссом на локации Twisted Island в игре Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "YoungGunner",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=2XCaLSNV-Ns",
+     "title": "Defeating Twisted Island Boss - Butcher Hero #games #butcherhero #gaming #gamingshorts #bossfight",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  },
+  {
+   "card_id": "730c69cd568a",
+   "headline": "Короткое видео по Butcher Hero",
+   "type": "ролик",
+   "summary": "Доступен только заголовок видеоролика, содержащий хештеги об игровом процессе и поисках сокровищ в Butcher Hero.",
+   "debate": null,
+   "facts": [],
+   "opinions": [],
+   "bugs": [],
+   "added_by_author": null,
+   "key_refs": [
+    1
+   ],
+   "ai_status": "done",
+   "ai_model": "gemini-3.5-flash-lite",
+   "ai_error": "",
+   "stale_summary": false,
+   "is_update": false,
+   "only_title": true,
+   "platforms": [
+    "YouTube"
+   ],
+   "first_date": "2026-12-27",
+   "last_date": "2026-12-27",
+   "items": [
+    {
+     "n": 1,
+     "kind": "video",
+     "kind_label": "ролик",
+     "source": "youtube",
+     "platform": "YouTube",
+     "author": "Er macht Irgendwas",
+     "date": "2026-12-27",
+     "url": "https://www.youtube.com/watch?v=_oX41vzksQE",
+     "title": "#shorts butcher hero #treasurehunt #treasure #gameplaywalkthrough",
+     "excerpt": "",
+     "only_title": true,
+     "is_thread_update": false,
+     "new_today": true,
+     "duplicate": false,
+     "reacts_to": null,
+     "added_by_author": []
+    }
+   ],
+   "new_items": 1,
+   "thread_updates": 0,
+   "reacts_to": null,
+   "score": 0.0,
+   "added_by_author_raw": []
+  }
+ ],
+ "more": [],
+ "no_news": false,
+ "excluded": {
+  "duplicate": 2,
+  "homonym": 6,
+  "official": 6
+ }
+}
